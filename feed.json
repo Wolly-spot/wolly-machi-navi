@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T19:05:00+09:00",
+ "updatedAt": "2026-11-29T08:05:00+09:00",
  "events": [
   {
    "id": "e-thomas-skipcity",
@@ -24,19 +24,6 @@
    "src": "コクーンシティ",
    "url": "https://www.cocooncity.jp/event/detail/2906",
    "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
-   "ai": false,
-   "added": "2026-11-18T09:50:00+09:00"
-  },
-  {
-   "id": "e-ario-danball-maze",
-   "kind": "kids",
-   "title": "クリスマスだんぼーるめいろ（11/28〜29）",
-   "desc": "アリオ川口で段ボールの迷路に挑戦。1〜12歳、30分500円。",
-   "date": "2026-11-28",
-   "area": "川口市",
-   "src": "アリオ川口",
-   "url": "https://kawaguchi.ario.jp/event/1700012565",
-   "img": "https://kawaguchi.ario.jp/app/17/img/event/1700012565/img_3sb3uqk9bda8k.png",
    "ai": false,
    "added": "2026-11-18T09:50:00+09:00"
   },
@@ -221,6 +208,19 @@
    "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/60/l2/612960.jpg",
    "ai": false,
    "added": "2026-11-28T19:05:00+09:00"
+  },
+  {
+   "id": "e-yubin-shokugyo",
+   "kind": "kids",
+   "title": "郵便局でお手紙教室と職業体験（12/25・28）無料",
+   "desc": "小学生向け。新都心の郵便局などで、昼ごはん付き。申込みは〆12/6。",
+   "date": "2026-12-06",
+   "area": "さいたま市中央区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/003/002/018/chuo/p134422.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-yubin-shokugyo.jpg",
+   "ai": true,
+   "added": "2026-11-29T08:05:00+09:00"
   },
   {
    "id": "e-keyaki-xmas-market-2026",
