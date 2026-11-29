@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T19:20:00+09:00",
+ "updatedAt": "2026-11-30T08:10:00+09:00",
  "events": [
   {
    "id": "e-thomas-skipcity",
@@ -184,6 +184,19 @@
    "added": "2026-11-29T08:05:00+09:00"
   },
   {
+   "id": "e-tokamachi-2026",
+   "kind": "free",
+   "title": "大宮十日市・浦和十二日まち（12/10・12）",
+   "desc": "冬の縁日。氷川神社と調神社のまわりに屋台が並ぶよ。見るだけなら無料。",
+   "date": "2026-12-10",
+   "area": "さいたま市大宮区・浦和区",
+   "src": "さいたまイベント情報",
+   "url": "https://www.saitama-e.com/tokamachi-junichimachi/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/tokamachi-junichimachi-eyecatch-2026.jpg",
+   "ai": false,
+   "added": "2026-11-30T08:10:00+09:00"
+  },
+  {
    "id": "e-keyaki-xmas-market-2026",
    "kind": "free",
    "title": "けやきひろばクリスマスマーケット（12/11〜）",
@@ -195,6 +208,19 @@
    "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261118_1_1.jpg",
    "ai": false,
    "added": "2026-11-27T19:00:00+09:00"
+  },
+  {
+   "id": "e-hasuda-promenade",
+   "kind": "free",
+   "title": "ロビーで聞けるクリスマス演奏（12/13）無料",
+   "desc": "蓮田のハストピアのロビーで。申込みなしで気軽に聞けるよ。",
+   "date": "2026-12-13",
+   "area": "蓮田市",
+   "src": "さいたまイベント情報",
+   "url": "https://www.saitama-e.com/saitama-christmas-concert/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-christmas-concert-eye-1126.jpg",
+   "ai": false,
+   "added": "2026-11-30T08:10:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
@@ -214,7 +240,7 @@
   {
    "id": "s-motsuyaki-ban",
    "kind": "open",
-   "title": "大宮駅東口に「もつ焼きばん」11/28オープン予定",
+   "title": "大宮駅東口に「もつ焼きばん」オープン",
    "desc": "中目黒の老舗もつ焼き店が大宮に。レモンサワー発祥のお店。",
    "date": "2026-11-28",
    "src": "宮原大宮ドットコム",
@@ -244,17 +270,6 @@
    "src": "宮原大宮ドットコム",
    "url": "https://miyahara-kitaku.com/oasis-miyahara-open/",
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/10/IMG_3886.jpg",
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "s-crane-kiwami",
-   "kind": "open",
-   "title": "「クレーン横丁 極 大宮北店」12月オープン",
-   "desc": "クレーンゲームがたくさん並ぶお店。家族や友だちとのおでかけ先に。",
-   "date": "2026-12",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/crane-yokocho-kiwami-omiyakita-open/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/10/a5f2ec4f-5b27-4b05-88cf-34dff45f833a.png",
    "added": "2026-11-11T09:50:00+09:00"
   },
   {
@@ -387,6 +402,18 @@
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_4939.jpg",
    "ai": false,
    "added": "2026-11-26T19:00:00+09:00"
+  },
+  {
+   "id": "s-maratan-omiya",
+   "kind": "coupon",
+   "title": "大宮東口のマーラータン店 同額割引（〜12/6）",
+   "desc": "11/16オープン。配られたレシートを見せると麻辣湯が同じ額だけ割引に。",
+   "date": "2026-12-06",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/rishouchi-maratan-omiya-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_5247.jpg",
+   "ai": false,
+   "added": "2026-11-30T08:10:00+09:00"
   }
  ],
  "news": [
@@ -428,19 +455,6 @@
    "ai": false,
    "important": true,
    "added": "2026-11-24T09:55:00+09:00"
-  },
-  {
-   "id": "n-shinnyugaku-setsumeikai-r9",
-   "kind": "kosodate",
-   "title": "来春入学の保護者説明会 日程が出たよ",
-   "desc": "小・中学校の新入学説明会の日程表が公開。日程は学校のHPでも確かめてね。",
-   "date": "2026-11-19",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/002/011/p032765.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-shinnyugaku-setsumeikai-r9.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-19T19:45:00+09:00"
   },
   {
    "id": "n-minna-hiroba-r9",
@@ -520,18 +534,6 @@
    "added": "2026-11-22T09:37:38+09:00"
   },
   {
-   "id": "n-irodori-gakuen",
-   "kind": "kosodate",
-   "title": "いろどり学園 来年4月の転入学の案内",
-   "desc": "学校に通いにくい子の小中一貫校。見学会や個別相談の案内が出たよ。",
-   "date": "2026-11-20",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/002/001/p117896.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-irodori-gakuen.jpg",
-   "ai": true,
-   "added": "2026-11-22T09:37:38+09:00"
-  },
-  {
    "id": "n-kidsfes-binnuma",
    "kind": "kids",
    "title": "KIDS FES in さいたま びん沼で（12/19・20）",
@@ -544,17 +546,56 @@
    "added": "2026-11-22T09:37:38+09:00"
   },
   {
-   "id": "n-shinminuma-free",
-   "kind": "mama",
-   "title": "新見沼大橋が11/28から無料に",
-   "desc": "緑区の有料道路が28日0時から無料。回数券は払い戻しできるよ。",
-   "date": "2026-11-28",
+   "id": "n-nishiku-plaza-kasai",
+   "kind": "safety",
+   "title": "西区プラザで住宅火事（11/27）",
+   "desc": "木造の家の一部が焼けたよ。乾燥する季節、火の元に気をつけてね。",
+   "date": "2026-11-27",
    "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/shinminuma-ohashi-muryo/",
+   "url": "https://www.saitama-e.com/saitama-nishiku-plaza-kasai/",
    "important": false,
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/10/shinminuma-ohashi-muryo-eyecatch.png",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-nishiku-plaza-kasai-eyecatch.jpg",
    "ai": false,
-   "added": "2026-11-23T08:40:00+09:00"
+   "added": "2026-11-30T08:10:00+09:00"
+  },
+  {
+   "id": "n-hitorioya-kakei",
+   "kind": "mama",
+   "title": "ひとり親家庭の家計講習会（1/10）無料 〆12/17",
+   "desc": "南浦和で家計の管理を学べるよ。WEBかはがきで申込み。",
+   "date": "2026-12-17",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/002/003/005/p063927.html",
+   "important": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-hitorioya-kakei.jpg",
+   "ai": true,
+   "added": "2026-11-30T08:10:00+09:00"
+  },
+  {
+   "id": "n-yono-kodomo-hakubutsukan",
+   "kind": "kids",
+   "title": "与野の資料館でたこ作り（12/26）",
+   "desc": "小学生向けの冬の講座。先着6人・材料費150円、電話で申込みだよ。",
+   "date": "2026-12-26",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/004/005/004/005/yono/event/p135438.html",
+   "important": false,
+   "img": "",
+   "ai": false,
+   "added": "2026-11-30T08:10:00+09:00"
+  },
+  {
+   "id": "n-kyujitsu-madoguchi-1227",
+   "kind": "mama",
+   "title": "区役所の休日窓口（12/27）",
+   "desc": "日曜も引っ越し・出産の手続きができるよ。8:30〜17:15。",
+   "date": "2026-12-27",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/001/007/p016829.html",
+   "important": false,
+   "img": "",
+   "ai": false,
+   "added": "2026-11-30T08:10:00+09:00"
   }
  ]
 }
