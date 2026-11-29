@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:05:00+09:00",
+ "updatedAt": "2026-11-29T19:20:00+09:00",
  "events": [
   {
    "id": "e-thomas-skipcity",
@@ -41,19 +41,6 @@
    "added": "2026-11-19T09:50:00+09:00"
   },
   {
-   "id": "e-organic-city-fes",
-   "kind": "free",
-   "title": "オーガニック・シティ・フェス（11/28・29）",
-   "desc": "地元の有機野菜や新米のマルシェ。28日は浦和駅東口、29日は新都心公園。",
-   "date": "2026-11-28",
-   "area": "さいたま市浦和区／大宮区",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/saitama-organic-city-fes/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/10/saitama-organic-city-fes-eyecatch.png",
-   "ai": false,
-   "added": "2026-11-22T09:37:38+09:00"
-  },
-  {
    "id": "e-keyaki-illumi-2026",
    "kind": "free",
    "title": "けやきひろばのイルミネーション（〜1/24）無料",
@@ -65,32 +52,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-keyaki-illumi-2026.jpg",
    "ai": true,
    "added": "2026-11-26T08:05:00+09:00"
-  },
-  {
-   "id": "e-minuma-kosodate-fair",
-   "kind": "free",
-   "title": "第1回 見沼区子育てフェア（11/29）入場無料",
-   "desc": "マルシェ、プレイパーク、ワークショップなど。春おか広場で。",
-   "date": "2026-11-29",
-   "area": "さいたま市見沼区",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/611960",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1780429/normal.jpg?1793644462",
-   "ai": false,
-   "added": "2026-11-14T19:30:00+09:00"
-  },
-  {
-   "id": "e-misono-playpark",
-   "kind": "free",
-   "title": "1日プレーパーク（11/29 美園）無料",
-   "desc": "浦和美園4丁目公園で外遊び。赤ちゃんからだれでもOK、11〜14時。",
-   "date": "2026-11-29",
-   "area": "さいたま市緑区",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/001/016/005/p133353.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-misono-playpark.jpg",
-   "ai": true,
-   "added": "2026-11-18T09:50:00+09:00"
   },
   {
    "id": "e-kawaguchi-planet-kids",
@@ -234,6 +195,19 @@
    "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261118_1_1.jpg",
    "ai": false,
    "added": "2026-11-27T19:00:00+09:00"
+  },
+  {
+   "id": "e-minna-app-yonyon",
+   "kind": "point",
+   "title": "みんなのアプリで最大4万pt当たる（〜1/15）",
+   "desc": "さいコイン加盟店で4,000円使うごとに抽選に応募。はずれてもたまポン40pt。",
+   "date": "2027-01-15",
+   "area": "さいたま市",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/154/009/002/p135012.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-minna-app.jpg",
+   "ai": true,
+   "added": "2026-11-29T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -292,18 +266,6 @@
    "src": "ウォーカープラス",
    "url": "https://www.walkerplus.com/event/ar0311e621639/",
    "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/39/l2/621639.jpg",
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "s-minna-app",
-   "kind": "coupon",
-   "title": "みんなのアプリ よんよん感謝キャンペーン（〜1/15）",
-   "desc": "さいコイン加盟店で使うと抽選に。お店でのお買いものがおトクに。",
-   "date": "2026-11-09",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/154/009/002/p135012.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-minna-app.jpg",
-   "ai": true,
    "added": "2026-11-11T09:50:00+09:00"
   },
   {
@@ -516,18 +478,6 @@
    "url": "https://www.city.saitama.lg.jp/001/011/015/004/002/p134482.html",
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-bousai-leak.jpg",
    "important": true,
-   "ai": true,
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "n-holiday-window",
-   "kind": "mama",
-   "title": "区役所の休日窓口 次回は11/29（日）",
-   "desc": "平日に行けない手続きを日曜日にできます。8:30〜17:15。",
-   "date": "2026-11-29",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/001/007/p016829.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-holiday-window.jpg",
    "ai": true,
    "added": "2026-11-11T09:50:00+09:00"
   },
