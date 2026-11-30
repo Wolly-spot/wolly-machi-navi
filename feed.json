@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T19:50:00+09:00",
+ "updatedAt": "2026-12-01T08:10:00+09:00",
  "events": [
   {
    "id": "e-thomas-skipcity",
@@ -65,32 +65,6 @@
    "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/34/l2/622034.jpg",
    "ai": false,
    "added": "2026-11-28T19:05:00+09:00"
-  },
-  {
-   "id": "e-gakudo-r9",
-   "kind": "deadline",
-   "title": "学童（放課後児童クラブ）4月入室 〆11/30",
-   "desc": "来年4月の1次申込みは11/13から。区役所支援課へ。11/29（日）も受付。",
-   "date": "2026-11-30",
-   "area": "さいたま市",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/001/013/p115480.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-gakudo-r9.jpg",
-   "ai": true,
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "e-nyugaku-junbikin-r9",
-   "kind": "deadline",
-   "title": "小学校の入学準備金 申請〆11/30",
-   "desc": "来春入学の子の家庭に64,300円を入学前に支給。所得の条件あり。",
-   "date": "2026-11-30",
-   "area": "さいたま市",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/002/003/p061055.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-nyugaku-junbikin-r9.jpg",
-   "ai": true,
-   "added": "2026-11-23T08:40:00+09:00"
   },
   {
    "id": "e-hikawa-kagaribi",
@@ -221,6 +195,19 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-christmas-concert-eye-1126.jpg",
    "ai": false,
    "added": "2026-11-30T08:10:00+09:00"
+  },
+  {
+   "id": "e-kawagoe-gakudo-r9",
+   "kind": "deadline",
+   "title": "川越市の学童 4月入室の一次申込 〆12/14",
+   "desc": "電子申請か窓口で。はじめての家庭は説明会への出席が必要だよ。",
+   "date": "2026-12-14",
+   "area": "川越市",
+   "src": "川越市",
+   "url": "https://www.city.kawagoe.saitama.jp/kosodate/azukeru/1004394/1022055.html",
+   "img": "https://www.city.kawagoe.saitama.jp/_template_/_site_/_default_/_res/images/sns/ogimage.png",
+   "ai": false,
+   "added": "2026-12-01T08:10:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
@@ -482,19 +469,6 @@
    "added": "2026-11-12T09:45:00+09:00"
   },
   {
-   "id": "n-bousai-leak",
-   "kind": "safety",
-   "title": "防災情報の配信システムに不正アクセス",
-   "desc": "登録していた人の個人情報が漏れたおそれ。市からのお知らせと問い合わせ先をチェック。",
-   "date": "2026-11",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/011/015/004/002/p134482.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-bousai-leak.jpg",
-   "important": true,
-   "ai": true,
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
    "id": "n-madoguchi-jikan-r9",
    "kind": "mama",
    "title": "区役所の窓口受付 1/4から9時〜16時半に",
@@ -545,19 +519,6 @@
    "added": "2026-11-22T09:37:38+09:00"
   },
   {
-   "id": "n-nishiku-plaza-kasai",
-   "kind": "safety",
-   "title": "西区プラザで住宅火事（11/27）",
-   "desc": "木造の家の一部が焼けたよ。乾燥する季節、火の元に気をつけてね。",
-   "date": "2026-11-27",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/saitama-nishiku-plaza-kasai/",
-   "important": false,
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-nishiku-plaza-kasai-eyecatch.jpg",
-   "ai": false,
-   "added": "2026-11-30T08:10:00+09:00"
-  },
-  {
    "id": "n-hitorioya-kakei",
    "kind": "mama",
    "title": "ひとり親家庭の家計講習会（1/10）無料 〆12/17",
@@ -591,8 +552,8 @@
    "date": "2026-12-13",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/001/010/014/007/p131359.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-minecraft-award-2026.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-11-30T19:50:00+09:00"
   },
@@ -608,6 +569,31 @@
    "ai": false,
    "important": true,
    "added": "2026-11-30T19:50:00+09:00"
+  },
+  {
+   "id": "n-nishiku-madoware",
+   "kind": "safety",
+   "title": "西区で寝ている間の窓破り被害（11/21夜）",
+   "desc": "二ツ宮・土屋で複数件。補助錠やセンサーライトで備えよう。",
+   "date": "2026-11-22",
+   "src": "さいたまイーコム",
+   "url": "https://www.saitama-e.com/nishi-ku-futatsumiya-tsuchiya-burglary/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/nishi-ku-futatsumiya-burglary-eyecatch.jpg",
+   "ai": false,
+   "important": true,
+   "added": "2026-12-01T08:10:00+09:00"
+  },
+  {
+   "id": "n-gakudo-niji-r9",
+   "kind": "kosodate",
+   "title": "学童の4月入室 二次申込が始まったよ（〆2/5）",
+   "desc": "一次に間に合わなかった家庭は12/1〜2/5に申込みを。",
+   "date": "2027-02-05",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/003/001/013/p115480.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-01T08:10:00+09:00"
   }
  ]
 }
