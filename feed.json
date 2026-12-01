@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T19:50:00+09:00",
+ "updatedAt": "2026-12-02T08:05:00+09:00",
  "events": [
   {
    "id": "e-thomas-skipcity",
@@ -573,13 +573,13 @@
   {
    "id": "n-system-teishi-php",
    "kind": "safety",
-   "title": "市のサイト・システムが順に再開中",
-   "desc": "安全のため止めていたシステムを順に再開中。一部はまだ止まっているよ。",
+   "title": "市のサイト・システムはほぼ再開",
+   "desc": "止めていたシステムはほぼ再開。盆栽美術館のサイトはまだ止まっているよ。",
    "date": "2026-11-30",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/001/011/001/p134706.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-system-teishi-php.jpg",
+   "ai": true,
    "important": true,
    "added": "2026-11-30T19:50:00+09:00"
   },
