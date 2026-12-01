@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T08:10:00+09:00",
+ "updatedAt": "2026-12-01T19:50:00+09:00",
  "events": [
   {
    "id": "e-thomas-skipcity",
@@ -169,6 +169,19 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/tokamachi-junichimachi-eyecatch-2026.jpg",
    "ai": false,
    "added": "2026-11-30T08:10:00+09:00"
+  },
+  {
+   "id": "e-hoiku-jan-2027",
+   "kind": "deadline",
+   "title": "保育園 1月から入る申込み 〆12/10",
+   "desc": "さいたま市の保育施設、1月利用の申込みは12/10まで。電子申請は17時までだよ。",
+   "date": "2026-12-10",
+   "area": "さいたま市",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/003/001/015/001/p100639.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-hoiku-jan-2027.jpg",
+   "ai": true,
+   "added": "2026-12-01T19:50:00+09:00"
   },
   {
    "id": "e-keyaki-xmas-market-2026",
