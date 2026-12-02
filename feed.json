@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T08:05:00+09:00",
+ "updatedAt": "2026-12-02T20:55:00+09:00",
  "events": [
   {
    "id": "e-thomas-skipcity",
@@ -238,6 +238,30 @@
  ],
  "shops": [
   {
+   "id": "s-kura-urawa-corso",
+   "kind": "open",
+   "title": "浦和コルソに「くら寿司」12/3オープン",
+   "desc": "浦和駅西口から歩いてすぐ。席が多くて家族でも入りやすそう。",
+   "date": "2026-12-03",
+   "src": "さいたマガジン",
+   "url": "https://www.saitama-e.com/kura-urawa-corso/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/12/kura-urawa-corso-eyecatch.jpg",
+   "ai": false,
+   "added": "2026-12-02T20:55:00+09:00"
+  },
+  {
+   "id": "s-mcd-higashiurawa-ekimae",
+   "kind": "open",
+   "title": "東浦和駅前にマクドナルドの新店 12月下旬",
+   "desc": "東浦和駅前に新しいお店ができる予定。開店は12月下旬だよ。",
+   "date": "2026-12",
+   "src": "さいたマガジン",
+   "url": "https://www.saitama-e.com/mcdonalds-higashi-urawa-ekimae/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/mcdonalds-higashi-urawa-eye.jpg",
+   "ai": false,
+   "added": "2026-12-02T20:55:00+09:00"
+  },
+  {
    "id": "s-motsuyaki-ban",
    "kind": "open",
    "title": "大宮駅東口に「もつ焼きばん」オープン",
@@ -252,9 +276,9 @@
   {
    "id": "s-tomochin-omiya",
    "kind": "open",
-   "title": "大宮駅東口に「新橋ニューともちんラーメン」11月下旬",
-   "desc": "チャーシューたっぷりの中華そばのお店。すずらん通り沿いです。",
-   "date": "2026-11",
+   "title": "大宮駅東口に「新橋ニューともちゃんラーメン」12/2",
+   "desc": "つくば本店の跡地にラーメン店。12/2にオープンしたよ。",
+   "date": "2026-12-02",
    "src": "宮原大宮ドットコム",
    "url": "https://miyahara-kitaku.com/new-tomochin-ramen-omiya-open/",
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_5113.jpg",
@@ -308,18 +332,6 @@
    "added": "2026-11-11T09:50:00+09:00"
   },
   {
-   "id": "s-petit-marche",
-   "kind": "event",
-   "title": "市内でとれた農産物のプチマルシェ（11/16・30）",
-   "desc": "中央区役所などで地元の新鮮な野菜を販売。",
-   "date": "2026-11-30",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/004/001/003/002/p086011.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-petit-marche.jpg",
-   "ai": true,
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
    "id": "s-randoseru-keyholder",
    "kind": "event",
    "title": "ランドセルの端材でキーホルダー作り（〜1/31）",
@@ -346,9 +358,9 @@
   {
    "id": "s-torikizoku-kitaurawa",
    "kind": "open",
-   "title": "鳥貴族 北浦和店が12/16オープン予定",
-   "desc": "北浦和駅西口から歩いて1分。全品410円の焼鳥のお店だよ。",
-   "date": "2026-12-16",
+   "title": "鳥貴族 北浦和店が12/23オープン予定",
+   "desc": "北浦和駅西口のすぐ近く。開店日が12/16から12/23に変わったよ。",
+   "date": "2026-12-23",
    "src": "さいたまイベント情報",
    "url": "https://www.saitama-e.com/torikizoku-kitaurawa/",
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/torikizoku-kitaurawa-eyecatch.jpg",
@@ -392,18 +404,6 @@
    "added": "2026-11-26T08:05:00+09:00"
   },
   {
-   "id": "s-menya-gen-shintoshin",
-   "kind": "open",
-   "title": "さいたま新都心に「麺家 玄」オープン（11/18）",
-   "desc": "新都心に新しい麺のお店ができたよ。",
-   "date": "2026-11-18",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/menya-gen-saitama-shintoshin-open/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_4939.jpg",
-   "ai": false,
-   "added": "2026-11-26T19:00:00+09:00"
-  },
-  {
    "id": "s-maratan-omiya",
    "kind": "coupon",
    "title": "大宮東口のマーラータン店 同額割引（〜12/6）",
@@ -429,6 +429,19 @@
   }
  ],
  "news": [
+  {
+   "id": "n-kamiochiai-koekake",
+   "kind": "safety",
+   "title": "中央区上落合で小学生に声かけ（11/19朝）",
+   "desc": "登校の時間に男2人が女の子に声をかけたよ。通学路の見守りを。",
+   "date": "2026-11-19",
+   "src": "さいたマガジン",
+   "url": "https://www.saitama-e.com/kamiochiai-suspicious-men/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/kamiochiai-suspicious-men-eyecatch.jpg",
+   "ai": false,
+   "important": true,
+   "added": "2026-12-02T20:55:00+09:00"
+  },
   {
    "id": "n-kids-english-xmas",
    "kind": "kids",
@@ -568,19 +581,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-minecraft-award-2026.jpg",
    "ai": true,
    "important": false,
-   "added": "2026-11-30T19:50:00+09:00"
-  },
-  {
-   "id": "n-system-teishi-php",
-   "kind": "safety",
-   "title": "市のサイト・システムはほぼ再開",
-   "desc": "止めていたシステムはほぼ再開。盆栽美術館のサイトはまだ止まっているよ。",
-   "date": "2026-11-30",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/011/001/p134706.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-system-teishi-php.jpg",
-   "ai": true,
-   "important": true,
    "added": "2026-11-30T19:50:00+09:00"
   },
   {
