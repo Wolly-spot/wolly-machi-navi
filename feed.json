@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-02T20:55:00+09:00",
+ "updatedAt": "2026-12-03T08:10:00+09:00",
  "events": [
-  {
-   "id": "e-thomas-skipcity",
-   "kind": "facility",
-   "title": "きかんしゃトーマスの世界展（〜12/13）",
-   "desc": "SKIPシティで開催中。未就学児は無料、小中学生260円。月曜は休み。",
-   "date": "2026-11-23",
-   "area": "川口市",
-   "src": "埼玉県",
-   "url": "https://www.pref.saitama.lg.jp/a0802/news/page/news2026110601.html",
-   "img": "https://www.pref.saitama.lg.jp/shared/images/sns/logo.png",
-   "ai": false,
-   "added": "2026-11-22T09:37:38+09:00"
-  },
   {
    "id": "e-cocoon-shimajiro",
    "kind": "mall",
@@ -208,6 +195,19 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-christmas-concert-eye-1126.jpg",
    "ai": false,
    "added": "2026-11-30T08:10:00+09:00"
+  },
+  {
+   "id": "e-sankaku-xmas-concert",
+   "kind": "kids",
+   "title": "0歳からのクリスマスコンサート（12/13）",
+   "desc": "浦和のカフェでピアノとクラリネット。リトミックも。要予約",
+   "date": "2026-12-13",
+   "area": "さいたま市浦和区",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/611150",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1778272/normal.png?1793218034",
+   "ai": false,
+   "added": "2026-12-03T08:10:00+09:00"
   },
   {
    "id": "e-kawagoe-gakudo-r9",
@@ -604,9 +604,22 @@
    "date": "2027-02-05",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/003/001/013/p115480.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-gakudo-niji-r9.jpg",
+   "ai": true,
+   "added": "2026-12-01T08:10:00+09:00"
+  },
+  {
+   "id": "n-seiboryoku-boushi",
+   "kind": "kosodate",
+   "title": "こども性暴力防止法が12/25から始まるよ",
+   "desc": "学校や保育などで子どもを守るしくみ。市のページで内容を確かめてね",
+   "date": "2026-12-25",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/003/001/009/p132838.html",
    "img": "",
    "ai": false,
-   "added": "2026-12-01T08:10:00+09:00"
+   "important": false,
+   "added": "2026-12-03T08:10:00+09:00"
   }
  ]
 }
