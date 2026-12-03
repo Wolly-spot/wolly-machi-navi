@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T08:10:00+09:00",
+ "updatedAt": "2026-12-03T19:00:00+09:00",
  "events": [
   {
    "id": "e-cocoon-shimajiro",
@@ -430,19 +430,6 @@
  ],
  "news": [
   {
-   "id": "n-kamiochiai-koekake",
-   "kind": "safety",
-   "title": "中央区上落合で小学生に声かけ（11/19朝）",
-   "desc": "登校の時間に男2人が女の子に声をかけたよ。通学路の見守りを。",
-   "date": "2026-11-19",
-   "src": "さいたマガジン",
-   "url": "https://www.saitama-e.com/kamiochiai-suspicious-men/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/kamiochiai-suspicious-men-eyecatch.jpg",
-   "ai": false,
-   "important": true,
-   "added": "2026-12-02T20:55:00+09:00"
-  },
-  {
    "id": "n-kids-english-xmas",
    "kind": "kids",
    "title": "小学生のキッズ英語クリスマス会（12/19）",
@@ -616,8 +603,8 @@
    "date": "2026-12-25",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/003/001/009/p132838.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-seiboryoku-boushi.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-03T08:10:00+09:00"
   }
