@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:00:00+09:00",
+ "updatedAt": "2026-12-05T08:05:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -130,6 +130,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-yubin-shokugyo.jpg",
    "ai": true,
    "added": "2026-11-29T08:05:00+09:00"
+  },
+  {
+   "id": "e-happy-xmas-warabi-2026",
+   "kind": "kids",
+   "title": "Happy Christmas in WARABI（12/6）",
+   "desc": "下蕨公民館でスタンプラリーやお菓子のプレゼント、工作も。雨でもあるよ",
+   "date": "2026-12-06",
+   "area": "蕨市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/event_lites/detail/39065",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_lite_event_photos/photos/normal/10490804c6ea891722eaea7130eebe2a9a9189ebfa7932.jpg?1794007588",
+   "ai": false,
+   "added": "2026-12-05T08:05:00+09:00"
   },
   {
    "id": "e-haihai-race-kawaguchi",
@@ -426,6 +439,18 @@
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/10/a5f2ec4f-5b27-4b05-88cf-34dff45f833a.png",
    "ai": false,
    "added": "2026-12-04T08:10:00+09:00"
+  },
+  {
+   "id": "s-menya-gen-shintoshin",
+   "kind": "open",
+   "title": "さいたま新都心にラーメン「麺家 玄」オープン",
+   "desc": "北袋町の紫極のあとに11/18オープン。新都心駅から歩いて10分くらい",
+   "date": "2026-11-18",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/menya-gen-saitama-shintoshin-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_4939.jpg",
+   "ai": false,
+   "added": "2026-12-05T08:05:00+09:00"
   }
  ],
  "news": [
@@ -603,8 +628,8 @@
    "date": "2026-12-25",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/001/013/005/p135418.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-jishu-space-fuyuyasumi.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-04T08:10:00+09:00"
   }
