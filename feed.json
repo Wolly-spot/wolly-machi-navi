@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:10:00+09:00",
+ "updatedAt": "2026-12-04T19:00:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -75,9 +75,22 @@
    "area": "さいたま市浦和区",
    "src": "さいたま市青少年宇宙科学館",
    "url": "https://www.city.saitama.lg.jp/kagakukan/planetarium/p096661.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-hajimete-planetarium.jpg",
+   "ai": true,
    "added": "2026-12-04T08:10:00+09:00"
+  },
+  {
+   "id": "e-lalaport-licca-2026",
+   "kind": "mall",
+   "title": "ららぽーと富士見にリカちゃん（12/5・6）",
+   "desc": "リカちゃんと撮影会（インスタのフォローで参加）。各回50組の整理券制だよ。",
+   "date": "2026-12-05",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701276.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701276/image1.jpg",
+   "ai": false,
+   "added": "2026-12-04T19:00:00+09:00"
   },
   {
    "id": "e-orchestra-0sai",
@@ -182,19 +195,6 @@
    "img": "https://prcdn.freetls.fastly.net/release_image/96737/142/96737-142-d45db1573900b0876ecc9d22f3e21b10-796x1146.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "ai": false,
    "added": "2026-12-04T08:10:00+09:00"
-  },
-  {
-   "id": "e-hasuda-promenade",
-   "kind": "free",
-   "title": "ロビーで聞けるクリスマス演奏（12/13）無料",
-   "desc": "蓮田のハストピアのロビーで。申込みなしで気軽に聞けるよ。",
-   "date": "2026-12-13",
-   "area": "蓮田市",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/saitama-christmas-concert/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-christmas-concert-eye-1126.jpg",
-   "ai": false,
-   "added": "2026-11-30T08:10:00+09:00"
   },
   {
    "id": "e-sankaku-xmas-concert",
