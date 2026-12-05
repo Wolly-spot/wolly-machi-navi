@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T08:05:00+09:00",
+ "updatedAt": "2026-12-05T20:20:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -28,19 +28,6 @@
    "added": "2026-11-26T19:00:00+09:00"
   },
   {
-   "id": "e-reds-kids-play-park",
-   "kind": "kids",
-   "title": "埼スタ前でキッズプレイパーク（12/5）",
-   "desc": "パトカーやはしご車の展示・乗車、ふわふわ遊具も。申込みいらず。",
-   "date": "2026-12-05",
-   "area": "さいたま市緑区",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/out-of-kidzania-urawa-reds/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/out-of-kidzania-urawa-reds-eye-1119.jpg",
-   "ai": false,
-   "added": "2026-11-22T09:37:38+09:00"
-  },
-  {
    "id": "e-harenoterasu-noel",
    "kind": "free",
    "title": "ハレノテラスdeノエル（12/5・6）入場無料",
@@ -52,32 +39,6 @@
    "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/48/l2/622948.jpg",
    "ai": false,
    "added": "2026-11-28T19:05:00+09:00"
-  },
-  {
-   "id": "e-shobo-fair-yono",
-   "kind": "mall",
-   "title": "イオンモール与野で消防ふれあいフェア（12/5）",
-   "desc": "子ども用の防火服や消防車の乗車体験。9:30〜13:30。",
-   "date": "2026-12-05",
-   "area": "さいたま市中央区",
-   "src": "イオンモール与野",
-   "url": "https://www.aeon.jp/sc/yono/event/event_e96663_as.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-shobo-fair-yono.jpg",
-   "ai": true,
-   "added": "2026-12-04T08:10:00+09:00"
-  },
-  {
-   "id": "e-hajimete-planetarium",
-   "kind": "facility",
-   "title": "青少年宇宙科学館 はじめてのプラネタリウム（12/5）",
-   "desc": "小さな子と見られる回。泣いても大丈夫。12時から、子ども200円。",
-   "date": "2026-12-05",
-   "area": "さいたま市浦和区",
-   "src": "さいたま市青少年宇宙科学館",
-   "url": "https://www.city.saitama.lg.jp/kagakukan/planetarium/p096661.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-hajimete-planetarium.jpg",
-   "ai": true,
-   "added": "2026-12-04T08:10:00+09:00"
   },
   {
    "id": "e-lalaport-licca-2026",
@@ -143,6 +104,19 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_lite_event_photos/photos/normal/10490804c6ea891722eaea7130eebe2a9a9189ebfa7932.jpg?1794007588",
    "ai": false,
    "added": "2026-12-05T08:05:00+09:00"
+  },
+  {
+   "id": "e-pawpatrol-misono-2026",
+   "kind": "mall",
+   "title": "浦和美園にパウ・パトロールのお店（〜12/6）",
+   "desc": "イオンモール浦和美園に期間限定のポップアップショップ。グッズを見に行こう。",
+   "date": "2026-12-06",
+   "area": "さいたま市緑区",
+   "src": "レッツエンジョイ東京",
+   "url": "https://www.enjoytokyo.jp/event/2015531/",
+   "img": "https://rstatic.enjoytokyo.jp/assets/images/event/32/2015531/img_1.jpg?1794806891&p=t&w=1200",
+   "ai": false,
+   "added": "2026-12-05T20:20:00+09:00"
   },
   {
    "id": "e-haihai-race-kawaguchi",
@@ -417,18 +391,6 @@
    "added": "2026-11-30T08:10:00+09:00"
   },
   {
-   "id": "s-smile-hotel-omiya",
-   "kind": "open",
-   "title": "大宮駅西口にスマイルホテル 12/1オープン",
-   "desc": "長く続いたホテルが新しい名前でリニューアルオープン。",
-   "date": "2026-12-01",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/smile-hotel-omiya-nishiguchi-open/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_4880.jpg",
-   "ai": false,
-   "added": "2026-11-30T19:50:00+09:00"
-  },
-  {
    "id": "s-crane-yokocho-omiyakita",
    "kind": "open",
    "title": "北区役所前に「クレーン横丁 極」12月オープン予定",
@@ -518,19 +480,6 @@
    "ai": true,
    "important": false,
    "added": "2026-11-17T19:15:00+09:00"
-  },
-  {
-   "id": "n-wakata-kouen",
-   "kind": "kids",
-   "title": "若田光一さんの講演会（12/19）無料 〆12/5",
-   "desc": "宇宙飛行士のお話。小学生以上、申込みが多いと抽選だよ。",
-   "date": "2026-12-19",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/kagakukan/category/006/p134438.html",
-   "important": false,
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-wakata-kouen.jpg",
-   "ai": true,
-   "added": "2026-11-18T09:50:00+09:00"
   },
   {
    "id": "n-kodomo-kankyo-ws",
