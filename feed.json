@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T20:20:00+09:00",
+ "updatedAt": "2026-12-06T08:05:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -581,6 +581,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-04T08:10:00+09:00"
+  },
+  {
+   "id": "n-fuyu-koutsu-anzen-r8",
+   "kind": "safety",
+   "title": "冬の交通事故防止運動（〜12/14）",
+   "desc": "年末は事故が増えるよ。自転車はヘルメットを、夕方は明るい服でね。",
+   "date": "2026-12-14",
+   "src": "埼玉県",
+   "url": "https://www.pref.saitama.lg.jp/a0311/undou/08huyuundou.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-fuyu-koutsu-anzen-r8.jpg",
+   "ai": true,
+   "important": true,
+   "added": "2026-12-06T08:05:00+09:00"
   }
  ]
 }
