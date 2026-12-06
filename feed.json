@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T08:05:00+09:00",
+ "updatedAt": "2026-12-06T18:55:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -15,71 +15,6 @@
    "added": "2026-11-23T08:40:00+09:00"
   },
   {
-   "id": "e-kawaguchi-nabe-2026",
-   "kind": "free",
-   "title": "川口の鍋祭り（12/4〜6）入場無料",
-   "desc": "川口駅東口のキュポ・ラ広場で、いろいろな鍋が楽しめるよ。",
-   "date": "2026-12-04",
-   "area": "川口市",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/kawaguchi-nabe-matsuri/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/kawaguchi-nabe-matsuri-eyecatch-1122.jpg",
-   "ai": false,
-   "added": "2026-11-26T19:00:00+09:00"
-  },
-  {
-   "id": "e-harenoterasu-noel",
-   "kind": "free",
-   "title": "ハレノテラスdeノエル（12/5・6）入場無料",
-   "desc": "サンタと写真やワークショップ、スタンプラリーも。雨の日は中止のことも。",
-   "date": "2026-12-05",
-   "area": "さいたま市見沼区",
-   "src": "ウォーカープラス",
-   "url": "https://www.walkerplus.com/event/ar0311e622948/",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/48/l2/622948.jpg",
-   "ai": false,
-   "added": "2026-11-28T19:05:00+09:00"
-  },
-  {
-   "id": "e-lalaport-licca-2026",
-   "kind": "mall",
-   "title": "ららぽーと富士見にリカちゃん（12/5・6）",
-   "desc": "リカちゃんと撮影会（インスタのフォローで参加）。各回50組の整理券制だよ。",
-   "date": "2026-12-05",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701276.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701276/image1.jpg",
-   "ai": false,
-   "added": "2026-12-04T19:00:00+09:00"
-  },
-  {
-   "id": "e-orchestra-0sai",
-   "kind": "kids",
-   "title": "0歳からのクリスマスオーケストラ（12/6）",
-   "desc": "南浦和の文化センターで親子コンサート。開演前に楽器あそびも。",
-   "date": "2026-12-06",
-   "area": "さいたま市南区",
-   "src": "レッツエンジョイ東京",
-   "url": "https://www.enjoytokyo.jp/event/2091359/",
-   "img": "https://rstatic.enjoytokyo.jp/assets/images/event_draft/a0/2091359/img_1.jpg?1794210312&p=t&w=1200",
-   "ai": false,
-   "added": "2026-11-22T09:37:38+09:00"
-  },
-  {
-   "id": "e-precure-sonic",
-   "kind": "kids",
-   "title": "プリキュアのショーが大宮に（12/6）",
-   "desc": "ソニックシティで2回公演。3歳以上は有料、前売4,000円。",
-   "date": "2026-12-06",
-   "area": "さいたま市大宮区",
-   "src": "ウォーカープラス",
-   "url": "https://www.walkerplus.com/event/ar0311e612960/",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/60/l2/612960.jpg",
-   "ai": false,
-   "added": "2026-11-28T19:05:00+09:00"
-  },
-  {
    "id": "e-yubin-shokugyo",
    "kind": "kids",
    "title": "郵便局でお手紙教室と職業体験（12/25・28）無料",
@@ -91,32 +26,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-yubin-shokugyo.jpg",
    "ai": true,
    "added": "2026-11-29T08:05:00+09:00"
-  },
-  {
-   "id": "e-happy-xmas-warabi-2026",
-   "kind": "kids",
-   "title": "Happy Christmas in WARABI（12/6）",
-   "desc": "下蕨公民館でスタンプラリーやお菓子のプレゼント、工作も。雨でもあるよ",
-   "date": "2026-12-06",
-   "area": "蕨市",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/event_lites/detail/39065",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_lite_event_photos/photos/normal/10490804c6ea891722eaea7130eebe2a9a9189ebfa7932.jpg?1794007588",
-   "ai": false,
-   "added": "2026-12-05T08:05:00+09:00"
-  },
-  {
-   "id": "e-pawpatrol-misono-2026",
-   "kind": "mall",
-   "title": "浦和美園にパウ・パトロールのお店（〜12/6）",
-   "desc": "イオンモール浦和美園に期間限定のポップアップショップ。グッズを見に行こう。",
-   "date": "2026-12-06",
-   "area": "さいたま市緑区",
-   "src": "レッツエンジョイ東京",
-   "url": "https://www.enjoytokyo.jp/event/2015531/",
-   "img": "https://rstatic.enjoytokyo.jp/assets/images/event/32/2015531/img_1.jpg?1794806891&p=t&w=1200",
-   "ai": false,
-   "added": "2026-12-05T20:20:00+09:00"
   },
   {
    "id": "e-haihai-race-kawaguchi",
@@ -184,6 +93,32 @@
    "added": "2026-12-04T08:10:00+09:00"
   },
   {
+   "id": "e-cocoon-xmas-ws-2026",
+   "kind": "mall",
+   "title": "コクーンでクリスマス工作（12/12・19）",
+   "desc": "木のオーナメントやツリー作り。500円〜、3歳から楽しめるよ",
+   "date": "2026-12-12",
+   "area": "さいたま市大宮区",
+   "src": "コクーンシティ",
+   "url": "https://www.cocooncity.jp/event/detail/2930",
+   "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
+   "id": "e-cocoon-paypay-2026",
+   "kind": "point",
+   "title": "コクーンの飲食でPayPay最大50%戻し（12/12〜21）",
+   "desc": "対象の飲食店で払うとポイントが戻るよ。上限500pt",
+   "date": "2026-12-12",
+   "area": "さいたま市大宮区",
+   "src": "コクーンシティ",
+   "url": "https://www.cocooncity.jp/event/detail/2898",
+   "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
    "id": "e-sankaku-xmas-concert",
    "kind": "kids",
    "title": "0歳からのクリスマスコンサート（12/13）",
@@ -197,6 +132,19 @@
    "added": "2026-12-03T08:10:00+09:00"
   },
   {
+   "id": "e-kawagoe-lib-nishi-xmas",
+   "kind": "facility",
+   "title": "川越・西図書館のおはなし会（12/13）無料",
+   "desc": "クリスマス前の絵本と紙芝居。申込みなしで参加できるよ",
+   "date": "2026-12-13",
+   "area": "川越市",
+   "src": "川越市立図書館",
+   "url": "https://www.kawagoe-lib.jp/event/?id=93",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-kawagoe-lib-nishi-xmas.jpg",
+   "ai": true,
+   "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
    "id": "e-kawagoe-gakudo-r9",
    "kind": "deadline",
    "title": "川越市の学童 4月入室の一次申込 〆12/14",
@@ -208,6 +156,45 @@
    "img": "https://www.city.kawagoe.saitama.jp/_template_/_site_/_default_/_res/images/sns/ogimage.png",
    "ai": false,
    "added": "2026-12-01T08:10:00+09:00"
+  },
+  {
+   "id": "e-cocoon-shimajiro-ws-2026",
+   "kind": "mall",
+   "title": "しまじろうのクリスマス工作（12/19・20）",
+   "desc": "コクーン2で親子ワークショップ。当日の整理券制、500円",
+   "date": "2026-12-19",
+   "area": "さいたま市大宮区",
+   "src": "コクーンシティ",
+   "url": "https://www.cocooncity.jp/event/detail/2926",
+   "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
+   "id": "e-lalaport-doraemon-2026",
+   "kind": "mall",
+   "title": "ららぽーと富士見でドラえもん工作（12/19・20）",
+   "desc": "おなまえキーホルダー作り。館内スタンプラリーもあるよ",
+   "date": "2026-12-19",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751/image1.jpg",
+   "ai": false,
+   "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
+   "id": "e-kawagoe-lib-takashina-xmas",
+   "kind": "facility",
+   "title": "高階図書館のクリスマスおはなし会（12/20）無料",
+   "desc": "10時半から30分。申込みなし、小さい子もいっしょにどうぞ",
+   "date": "2026-12-20",
+   "area": "川越市",
+   "src": "川越市立図書館",
+   "url": "https://www.kawagoe-lib.jp/event/?id=98",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-06T18:55:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
@@ -377,18 +364,6 @@
    "img": "https://www.ryutsuu.biz/main/images/2026/05/20260525thumbnail_yaoko.jpg",
    "ai": false,
    "added": "2026-11-26T08:05:00+09:00"
-  },
-  {
-   "id": "s-maratan-omiya",
-   "kind": "coupon",
-   "title": "大宮東口のマーラータン店 同額割引（〜12/6）",
-   "desc": "11/16オープン。配られたレシートを見せると麻辣湯が同じ額だけ割引に。",
-   "date": "2026-12-06",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/rishouchi-maratan-omiya-open/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_5247.jpg",
-   "ai": false,
-   "added": "2026-11-30T08:10:00+09:00"
   },
   {
    "id": "s-crane-yokocho-omiyakita",
