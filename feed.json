@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T18:55:00+09:00",
+ "updatedAt": "2026-12-07T07:58:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -13,19 +13,6 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-event-december-eye-1119.jpg",
    "ai": false,
    "added": "2026-11-23T08:40:00+09:00"
-  },
-  {
-   "id": "e-yubin-shokugyo",
-   "kind": "kids",
-   "title": "郵便局でお手紙教室と職業体験（12/25・28）無料",
-   "desc": "小学生向け。新都心の郵便局などで、昼ごはん付き。申込みは〆12/6。",
-   "date": "2026-12-06",
-   "area": "さいたま市中央区",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/002/018/chuo/p134422.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-yubin-shokugyo.jpg",
-   "ai": true,
-   "added": "2026-11-29T08:05:00+09:00"
   },
   {
    "id": "e-haihai-race-kawaguchi",
@@ -192,9 +179,22 @@
    "area": "川越市",
    "src": "川越市立図書館",
    "url": "https://www.kawagoe-lib.jp/event/?id=98",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-kawagoe-lib-takashina-xmas.jpg",
+   "ai": true,
    "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
+   "id": "e-minuma-xmas-photo",
+   "kind": "kids",
+   "title": "見沼の森でクリスマス撮影会（12/21）",
+   "desc": "お花とツリーのフォトブースで子どもを撮ってもらえるよ。要予約",
+   "date": "2026-12-21",
+   "area": "さいたま市北区",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/610809",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1777395/normal.jpg?1793104560",
+   "ai": false,
+   "added": "2026-12-07T07:58:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
