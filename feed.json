@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:58:00+09:00",
+ "updatedAt": "2026-12-07T20:55:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -211,6 +211,18 @@
   }
  ],
  "shops": [
+  {
+   "id": "s-maratan-omiya",
+   "kind": "open",
+   "title": "大宮駅東口に麻辣湯の専門店がオープン（11/16）",
+   "desc": "具材も辛さも自分で選べるスープのお店。",
+   "date": "2026-11-16",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/rishouchi-maratan-omiya-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_5247.jpg",
+   "ai": false,
+   "added": "2026-12-07T20:55:00+09:00"
+  },
   {
    "id": "s-kura-urawa-corso",
    "kind": "open",
