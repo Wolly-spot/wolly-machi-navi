@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T20:55:00+09:00",
+ "updatedAt": "2026-12-08T08:05:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -104,6 +104,19 @@
    "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
    "ai": false,
    "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
+   "id": "e-sakuratown-xmas-marche",
+   "kind": "free",
+   "title": "サクラタウンのクリスマスマルシェ（12/12・13）",
+   "desc": "赤ちゃんミニマルシェやスタンプラリーは無料。13日はキャラクターも来るよ。",
+   "date": "2026-12-12",
+   "area": "所沢市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/615858",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1789581/normal.jpg?1795144000",
+   "ai": false,
+   "added": "2026-12-08T08:05:00+09:00"
   },
   {
    "id": "e-sankaku-xmas-concert",
