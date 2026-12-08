@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T08:05:00+09:00",
+ "updatedAt": "2026-12-08T18:58:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -13,19 +13,6 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-event-december-eye-1119.jpg",
    "ai": false,
    "added": "2026-11-23T08:40:00+09:00"
-  },
-  {
-   "id": "e-haihai-race-kawaguchi",
-   "kind": "mall",
-   "title": "イオンモール川口でハイハイレース（12/8）無料",
-   "desc": "歩く前の赤ちゃんが対象。申込みが必要だよ。",
-   "date": "2026-12-08",
-   "area": "川口市",
-   "src": "イオンモール川口",
-   "url": "https://kawaguchi.aeonmall.jp/event/d3d76e31-af50-4868-966c-19280faf9002",
-   "img": "https://image-cdn.aeonmall.jp/uploads/78cb167e-6730-4214-8748-1cded707c43a.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
-   "ai": false,
-   "added": "2026-12-04T08:10:00+09:00"
   },
   {
    "id": "e-tokamachi-2026",
@@ -225,18 +212,6 @@
  ],
  "shops": [
   {
-   "id": "s-maratan-omiya",
-   "kind": "open",
-   "title": "大宮駅東口に麻辣湯の専門店がオープン（11/16）",
-   "desc": "具材も辛さも自分で選べるスープのお店。",
-   "date": "2026-11-16",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/rishouchi-maratan-omiya-open/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_5247.jpg",
-   "ai": false,
-   "added": "2026-12-07T20:55:00+09:00"
-  },
-  {
    "id": "s-kura-urawa-corso",
    "kind": "open",
    "title": "浦和コルソに「くら寿司」12/3オープン",
@@ -413,6 +388,18 @@
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_4939.jpg",
    "ai": false,
    "added": "2026-12-05T08:05:00+09:00"
+  },
+  {
+   "id": "s-smile-hotel-omiya-nishi",
+   "kind": "open",
+   "title": "大宮駅西口に「スマイルホテル」12/1オープン",
+   "desc": "大宮駅西口に新しいホテル。家族の帰省やお出かけの泊まり先に。",
+   "date": "2026-12-01",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/smile-hotel-omiya-nishiguchi-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_4880.jpg",
+   "ai": false,
+   "added": "2026-12-08T18:58:00+09:00"
   }
  ],
  "news": [
@@ -594,6 +581,19 @@
    "ai": true,
    "important": true,
    "added": "2026-12-06T08:05:00+09:00"
+  },
+  {
+   "id": "n-seihanzai-seminar-r9",
+   "kind": "mama",
+   "title": "性犯罪の被害を防ぐセミナー（1/22）無料",
+   "desc": "大宮区役所で。もしもの時の相談先も学べるよ。先着30人・〆1/15。",
+   "date": "2027-01-22",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/011/016/p133738.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-seihanzai-seminar-r9.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-08T18:58:00+09:00"
   }
  ]
 }
