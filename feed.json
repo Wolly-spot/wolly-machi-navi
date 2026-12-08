@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:58:00+09:00",
+ "updatedAt": "2026-12-09T07:58:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -104,6 +104,19 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1789581/normal.jpg?1795144000",
    "ai": false,
    "added": "2026-12-08T08:05:00+09:00"
+  },
+  {
+   "id": "e-metsa-xmas-market-2026",
+   "kind": "free",
+   "title": "メッツァの湖畔クリスマスマーケット（12/12・13・19・20）",
+   "desc": "北欧雑貨のお店が並ぶよ。入場無料、13日は子どものルシア合唱も。",
+   "date": "2026-12-12",
+   "area": "飯能市",
+   "src": "メッツァ",
+   "url": "https://metsa-hanno.com/event/47389/",
+   "img": "https://metsa-hanno.com/wp-content/uploads/2024/07/ogp.jpg",
+   "ai": false,
+   "added": "2026-12-09T07:58:00+09:00"
   },
   {
    "id": "e-sankaku-xmas-concert",
