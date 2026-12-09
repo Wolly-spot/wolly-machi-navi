@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T07:58:00+09:00",
+ "updatedAt": "2026-12-09T19:05:00+09:00",
  "events": [
   {
    "id": "e-hikawa-kagaribi",
@@ -182,6 +182,32 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751/image1.jpg",
    "ai": false,
    "added": "2026-12-06T18:55:00+09:00"
+  },
+  {
+   "id": "e-hatogaya-oyako-ongakukai",
+   "kind": "kids",
+   "title": "鳩ケ谷で親子のクリスマス音楽会（12/19）",
+   "desc": "0歳から楽しめる参加型コンサート。小学生以下は無料、要申込み。",
+   "date": "2026-12-19",
+   "area": "川口市",
+   "src": "こくちーずプロ",
+   "url": "https://www.kokuchpro.com/event/2ab1838c3a31f9c193a0315670d00cb8",
+   "img": "https://www.kokuchpro.com/upload/event/1332881/751b1be3277b0ffd7dec8375c6f271f7_original.jpg",
+   "ai": false,
+   "added": "2026-12-09T19:05:00+09:00"
+  },
+  {
+   "id": "e-minamiyono-first-sign",
+   "kind": "kids",
+   "title": "赤ちゃんとママのファーストサイン（12/19）無料",
+   "desc": "南与野の保育園で、おすわり期・あんよ期の親子向け。各回5組、〆12/14。",
+   "date": "2026-12-19",
+   "area": "さいたま市中央区",
+   "src": "こくちーずプロ",
+   "url": "https://www.kokuchpro.com/event/56550c38ebce0103c5900f059455330d",
+   "img": "https://www.kokuchpro.com/upload/event/1319232/9cf7edc794d8eb98c382e08d1f57ab8f_original.jpg",
+   "ai": false,
+   "added": "2026-12-09T19:05:00+09:00"
   },
   {
    "id": "e-kawagoe-lib-takashina-xmas",
@@ -428,19 +454,6 @@
    "ai": true,
    "important": false,
    "added": "2026-11-27T09:45:00+09:00"
-  },
-  {
-   "id": "n-3nin-jitensha-r8",
-   "kind": "kosodate",
-   "title": "3人乗り自転車の購入費補助 〆12/9",
-   "desc": "幼児2人以上の家庭に半額（最大3万円）。80名、多いと抽選だよ。",
-   "date": "2026-12-09",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/010/018/001/001/p090182.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-3nin-jitensha-r8.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-24T09:55:00+09:00"
   },
   {
    "id": "n-minna-hiroba-r9",
