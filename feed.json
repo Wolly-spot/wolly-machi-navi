@@ -603,8 +603,8 @@
    "date": "2026-12-27",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/001/001/007/p016829.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-kyujitsu-madoguchi-1227.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-10T08:45:00+09:00"
   }
