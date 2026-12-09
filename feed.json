@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-09T19:05:00+09:00",
+ "updatedAt": "2026-12-10T08:45:00+09:00",
  "events": [
-  {
-   "id": "e-hikawa-kagaribi",
-   "kind": "free",
-   "title": "氷川神社 大湯祭のかがり火（11/30〜12/9）",
-   "desc": "毎晩19時半ごろ、境内でかがり火がたかれるよ。見学は無料。",
-   "date": "2026-11-30",
-   "area": "さいたま市大宮区",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/saitama-event-december/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/saitama-event-december-eye-1119.jpg",
-   "ai": false,
-   "added": "2026-11-23T08:40:00+09:00"
-  },
   {
    "id": "e-tokamachi-2026",
    "kind": "free",
@@ -545,19 +532,6 @@
    "added": "2026-11-30T08:10:00+09:00"
   },
   {
-   "id": "n-minecraft-award-2026",
-   "kind": "kids",
-   "title": "小中高生のさいたまマイクラ大会 〆12/13",
-   "desc": "マイクラで未来のさいたま市を作って応募しよう。市内の小中高生が対象だよ。",
-   "date": "2026-12-13",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/010/014/007/p131359.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-minecraft-award-2026.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-30T19:50:00+09:00"
-  },
-  {
    "id": "n-gakudo-niji-r9",
    "kind": "kosodate",
    "title": "学童の4月入室 二次申込が始まったよ（〆2/5）",
@@ -620,6 +594,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-08T18:58:00+09:00"
+  },
+  {
+   "id": "n-kyujitsu-madoguchi-1227",
+   "kind": "mama",
+   "title": "区役所の休日窓口が12/27（日）に開くよ",
+   "desc": "住民票や戸籍の手続きが日曜もできるよ。8:30〜17:15。",
+   "date": "2026-12-27",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/001/007/p016829.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-10T08:45:00+09:00"
   }
  ]
 }
