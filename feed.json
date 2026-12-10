@@ -1,32 +1,6 @@
 {
- "updatedAt": "2026-12-10T08:45:00+09:00",
+ "updatedAt": "2026-12-10T19:05:00+09:00",
  "events": [
-  {
-   "id": "e-tokamachi-2026",
-   "kind": "free",
-   "title": "大宮十日市・浦和十二日まち（12/10・12）",
-   "desc": "冬の縁日。氷川神社と調神社のまわりに屋台が並ぶよ。見るだけなら無料。",
-   "date": "2026-12-10",
-   "area": "さいたま市大宮区・浦和区",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/tokamachi-junichimachi/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/tokamachi-junichimachi-eyecatch-2026.jpg",
-   "ai": false,
-   "added": "2026-11-30T08:10:00+09:00"
-  },
-  {
-   "id": "e-hoiku-jan-2027",
-   "kind": "deadline",
-   "title": "保育園 1月から入る申込み 〆12/10",
-   "desc": "さいたま市の保育施設、1月利用の申込みは12/10まで。電子申請は17時までだよ。",
-   "date": "2026-12-10",
-   "area": "さいたま市",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/001/015/001/p100639.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-hoiku-jan-2027.jpg",
-   "ai": true,
-   "added": "2026-12-01T19:50:00+09:00"
-  },
   {
    "id": "e-keyaki-xmas-market-2026",
    "kind": "free",
@@ -39,6 +13,19 @@
    "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261118_1_1.jpg",
    "ai": false,
    "added": "2026-11-27T19:00:00+09:00"
+  },
+  {
+   "id": "e-tokamachi-2026",
+   "kind": "free",
+   "title": "浦和十二日まち（12/12）",
+   "desc": "浦和・調神社のまわりに屋台が並ぶ冬の縁日。見るだけなら無料。",
+   "date": "2026-12-12",
+   "area": "さいたま市大宮区・浦和区",
+   "src": "さいたまイベント情報",
+   "url": "https://www.saitama-e.com/tokamachi-junichimachi/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/tokamachi-junichimachi-eyecatch-2026.jpg",
+   "ai": false,
+   "added": "2026-11-30T08:10:00+09:00"
   },
   {
    "id": "e-kidsfes-yumesugito",
@@ -221,6 +208,19 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1777395/normal.jpg?1793104560",
    "ai": false,
    "added": "2026-12-07T07:58:00+09:00"
+  },
+  {
+   "id": "e-amanuma-winter-fes",
+   "kind": "facility",
+   "title": "天沼児童センターの冬のお楽しみ会（12/21）",
+   "desc": "小学生向けのゲームやビンゴ大会。先着40人、電話か窓口で〆12/18",
+   "date": "2026-12-21",
+   "area": "さいたま市大宮区",
+   "src": "さいたま市 大宮区 区報",
+   "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-amanuma-winter-fes.jpg",
+   "ai": true,
+   "added": "2026-12-10T19:05:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
@@ -430,19 +430,6 @@
  ],
  "news": [
   {
-   "id": "n-kids-english-xmas",
-   "kind": "kids",
-   "title": "小学生のキッズ英語クリスマス会（12/19）",
-   "desc": "浦和のコムナーレで留学生と英語で楽しもう。500円・先着20名、〆12/9。",
-   "date": "2026-12-19",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/002/018/urawa/p134861.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-kids-english-xmas.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-27T09:45:00+09:00"
-  },
-  {
    "id": "n-minna-hiroba-r9",
    "kind": "kosodate",
    "title": "放課後みんなのひろば 4月分の申込み（〆12/28）",
@@ -607,6 +594,32 @@
    "ai": true,
    "important": false,
    "added": "2026-12-10T08:45:00+09:00"
+  },
+  {
+   "id": "n-uetake-kakizome",
+   "kind": "kids",
+   "title": "植竹公民館で冬休みの書初め教室（12/25）",
+   "desc": "北区の公民館で子ども向けの書初め。くわしくは公民館だよりで",
+   "date": "2026-12-25",
+   "src": "さいたま市 植竹公民館",
+   "url": "https://www.city.saitama.lg.jp/kita/001/001/005/004/p134764.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-uetake-kakizome.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-10T19:05:00+09:00"
+  },
+  {
+   "id": "n-uetake-okazari",
+   "kind": "mama",
+   "title": "お正月のお飾りを作る教室（12/15）",
+   "desc": "北区・植竹公民館で、お正月用のお飾りづくり。10時から",
+   "date": "2026-12-15",
+   "src": "さいたま市 植竹公民館",
+   "url": "https://www.city.saitama.lg.jp/kita/001/001/005/004/p134764.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-uetake-okazari.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-10T19:05:00+09:00"
   }
  ]
 }
