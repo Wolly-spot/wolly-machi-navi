@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T09:55:00+09:00",
+ "updatedAt": "2026-12-11T18:55:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -184,19 +184,6 @@
    "added": "2026-12-09T19:05:00+09:00"
   },
   {
-   "id": "e-kawagoe-lib-takashina-xmas",
-   "kind": "facility",
-   "title": "高階図書館のクリスマスおはなし会（12/20）無料",
-   "desc": "10時半から30分。申込みなし、小さい子もいっしょにどうぞ",
-   "date": "2026-12-20",
-   "area": "川越市",
-   "src": "川越市立図書館",
-   "url": "https://www.kawagoe-lib.jp/event/?id=98",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-kawagoe-lib-takashina-xmas.jpg",
-   "ai": true,
-   "added": "2026-12-06T18:55:00+09:00"
-  },
-  {
    "id": "e-minuma-xmas-photo",
    "kind": "kids",
    "title": "見沼の森でクリスマス撮影会（12/21）",
@@ -221,6 +208,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-amanuma-winter-fes.jpg",
    "ai": true,
    "added": "2026-12-10T19:05:00+09:00"
+  },
+  {
+   "id": "e-omiya2-xmas-photo",
+   "kind": "kids",
+   "title": "クリスマス当日の子ども撮影会（12/25）",
+   "desc": "大宮第二公園の会議室で。プレゼントを持って記念写真を撮れるよ（有料・予約制）。",
+   "date": "2026-12-25",
+   "area": "さいたま市大宮区",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/610810",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1777400/normal.jpg?1793104653",
+   "ai": false,
+   "added": "2026-12-11T18:55:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
