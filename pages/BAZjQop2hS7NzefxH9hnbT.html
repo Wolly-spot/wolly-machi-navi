@@ -1057,6 +1057,7 @@ mo=new MutationObserver(ms=>{const R=new Set();for(const m of ms){if(m.type==="c
 const go=()=>{run(document.body);mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true})};
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script><!--/jbreak-all-->
 
+
 <!--wolly-totop-->
 <style>
 .wtotop{position:fixed;z-index:60;right:max(22px,env(safe-area-inset-right,0px));bottom:calc(var(--wtb,24px) + env(safe-area-inset-bottom,0px));
@@ -1123,8 +1124,7 @@ b.addEventListener("click",function(){window.scrollTo({top:0,behavior:matchMedia
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
   new MutationObserver(later).observe(document.documentElement,{childList:true,subtree:true});
 })();
-</script><!--/wolly-icons-->
-<!--wolly-tel2--><script>/* 電話番号はタップでかけられるように（tel_links.py） */
+</script><!--/wolly-icons--><!--wolly-tel2--><script>/* 電話番号はタップでかけられるように（tel_links.py） */
 (function(){
 var Z="0-9０-９",H="\\-‐－−ー―",RE=new RegExp("(0["+Z+"]{1,4}\\s?["+H+"(（]\\s?["+Z+"]{1,4}\\s?["+H+")）]\\s?["+Z+"]{3,5}(?!["+Z+"])|0[12]["+Z+"]0["+H+"]?["+Z+"]{2,3}["+H+"]?["+Z+"]{3}|[#＃](?:8000|７１１９|7119|８０００)|1[19][09]番)","g");
 var SKIP="a,button,script,style,textarea,input,select,option,title,svg,.maplibregl-map,[data-notel],[contenteditable]";

@@ -543,8 +543,7 @@ b.addEventListener("click",function(){window.scrollTo({top:0,behavior:matchMedia
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
   new MutationObserver(later).observe(document.documentElement,{childList:true,subtree:true});
 })();
-</script><!--/wolly-icons-->
-<!--wolly-tel2--><script>/* 電話番号はタップでかけられるように（tel_links.py） */
+</script><!--/wolly-icons--><!--wolly-tel2--><script>/* 電話番号はタップでかけられるように（tel_links.py） */
 (function(){
 var Z="0-9０-９",H="\\-‐－−ー―",RE=new RegExp("(0["+Z+"]{1,4}\\s?["+H+"(（]\\s?["+Z+"]{1,4}\\s?["+H+")）]\\s?["+Z+"]{3,5}(?!["+Z+"])|0[12]["+Z+"]0["+H+"]?["+Z+"]{2,3}["+H+"]?["+Z+"]{3}|[#＃](?:8000|７１１９|7119|８０００)|1[19][09]番)","g");
 var SKIP="a,button,script,style,textarea,input,select,option,title,svg,.maplibregl-map,[data-notel],[contenteditable]";
