@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T10:55:00+09:00",
+ "updatedAt": "2026-12-13T19:05:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -28,19 +28,6 @@
    "added": "2026-11-27T19:00:00+09:00"
   },
   {
-   "id": "e-kidsfes-yumesugito",
-   "kind": "free",
-   "title": "KIDS FES 道の駅ゆめすぎとで（12/12・13）無料",
-   "desc": "わたがし作りなど体験ブースがいっぱい。キッチンカーも来るよ。",
-   "date": "2026-12-12",
-   "area": "杉戸町",
-   "src": "PR TIMES",
-   "url": "https://prtimes.jp/main/html/rd/p/000000142.000096737.html",
-   "img": "https://prcdn.freetls.fastly.net/release_image/96737/142/96737-142-d45db1573900b0876ecc9d22f3e21b10-796x1146.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "ai": false,
-   "added": "2026-12-04T08:10:00+09:00"
-  },
-  {
    "id": "e-cocoon-paypay-2026",
    "kind": "point",
    "title": "コクーンの飲食でPayPay最大50%戻し（12/12〜21）",
@@ -52,58 +39,6 @@
    "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
    "ai": false,
    "added": "2026-12-06T18:55:00+09:00"
-  },
-  {
-   "id": "e-sakuratown-xmas-marche",
-   "kind": "free",
-   "title": "サクラタウンのクリスマスマルシェ（12/12・13）",
-   "desc": "赤ちゃんミニマルシェやスタンプラリーは無料。13日はキャラクターも来るよ。",
-   "date": "2026-12-12",
-   "area": "所沢市",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/615858",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1789581/normal.jpg?1795144000",
-   "ai": false,
-   "added": "2026-12-08T08:05:00+09:00"
-  },
-  {
-   "id": "e-kawagoe-lib-nishi-xmas",
-   "kind": "facility",
-   "title": "川越・西図書館のおはなし会（12/13）無料",
-   "desc": "クリスマス前の絵本と紙芝居。申込みなしで参加できるよ",
-   "date": "2026-12-13",
-   "area": "川越市",
-   "src": "川越市立図書館",
-   "url": "https://www.kawagoe-lib.jp/event/?id=93",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-kawagoe-lib-nishi-xmas.jpg",
-   "ai": true,
-   "added": "2026-12-06T18:55:00+09:00"
-  },
-  {
-   "id": "e-skipcity-thomas",
-   "kind": "kids",
-   "title": "SKIPシティでトーマスの世界展（〜12/13）",
-   "desc": "きかんしゃトーマスの企画展がこの週末まで。電車好きの子と行ってみてね。",
-   "date": "2026-12-13",
-   "area": "川口市",
-   "src": "ウォーカープラス",
-   "url": "https://www.walkerplus.com/event/ar0311e615217/",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/17/l2/615217.jpg",
-   "ai": false,
-   "added": "2026-12-12T08:05:00+09:00"
-  },
-  {
-   "id": "e-koshigaya-mochitsuki-hanabi",
-   "kind": "free",
-   "title": "越谷で餅つき大会と花火（12/13）無料",
-   "desc": "お昼から餅つき、夜は花火も。入場無料で親子で行けるよ。",
-   "date": "2026-12-13",
-   "area": "越谷市",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/618458",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1795090/normal.jpg?1796282429",
-   "ai": false,
-   "added": "2026-12-12T19:00:00+09:00"
   },
   {
    "id": "e-uchukan-doboku-ten",
@@ -223,6 +158,19 @@
    "added": "2026-12-11T18:55:00+09:00"
   },
   {
+   "id": "e-laketown-xmas-market-2026",
+   "kind": "mall",
+   "title": "レイクタウンのクリスマスマーケット（〜12/25）",
+   "desc": "大きなツリーと小屋が並ぶよ。ドイツ風のごはんも楽しめるね。",
+   "date": "2026-12-25",
+   "area": "越谷市",
+   "src": "共同通信PRワイヤー",
+   "url": "https://kyodonewsprwire.jp/release/202611250931",
+   "img": "https://kyodonewsprwire.jp/prwfile/release/M103689/202611250931/_prw_PI1fl_Cc4khR5G.png",
+   "ai": false,
+   "added": "2026-12-13T19:05:00+09:00"
+  },
+  {
    "id": "e-minna-app-yonyon",
    "kind": "point",
    "title": "みんなのアプリで最大4万pt当たる（〜1/15）",
@@ -234,6 +182,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-minna-app.jpg",
    "ai": true,
    "added": "2026-11-29T19:20:00+09:00"
+  },
+  {
+   "id": "e-cocoon-illumination-2026",
+   "kind": "free",
+   "title": "コクーンシティのイルミネーション（〜2/14）",
+   "desc": "東口のデッキが夕方から光るよ。見るのは無料。",
+   "date": "2027-02-14",
+   "area": "さいたま市大宮区",
+   "src": "いこーよ",
+   "url": "https://report.iko-yo.net/articles/36042",
+   "img": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36365/normal.jpg?1796168086",
+   "ai": false,
+   "added": "2026-12-13T19:05:00+09:00"
   }
  ],
  "shops": [
@@ -585,19 +546,6 @@
    "added": "2026-12-10T19:05:00+09:00"
   },
   {
-   "id": "n-hitorioya-cf-r8",
-   "kind": "kosodate",
-   "title": "ひとり親家庭の入学準備をふるさと納税で応援",
-   "desc": "市がクラウドファンディングを実施中（〜2/28）。入学のお祝い金にあてるよ。",
-   "date": "2026-12-01",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135286.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-hitorioya-cf-r8.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-12T08:05:00+09:00"
-  },
-  {
    "id": "n-bousai-mail-roei-saiho",
    "kind": "safety",
    "title": "防災メールの情報漏れ 調べた結果が出たよ",
@@ -609,6 +557,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-13T10:55:00+09:00"
+  },
+  {
+   "id": "n-kosodate-kyokuin-r9",
+   "kind": "mama",
+   "title": "子育て情報局員を募集中（〆1/26）",
+   "desc": "ママ・パパ目線で取材して子育てWEBで発信するよ。5人くらい。",
+   "date": "2027-01-26",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/001/003/p006151.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-kosodate-kyokuin-r9.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-13T19:05:00+09:00"
   }
  ]
 }
