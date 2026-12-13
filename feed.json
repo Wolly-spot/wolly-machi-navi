@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T19:00:00+09:00",
+ "updatedAt": "2026-12-13T10:55:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -67,19 +67,6 @@
    "added": "2026-12-08T08:05:00+09:00"
   },
   {
-   "id": "e-sankaku-xmas-concert",
-   "kind": "kids",
-   "title": "0歳からのクリスマスコンサート（12/13）",
-   "desc": "浦和のカフェでピアノとクラリネット。リトミックも。要予約",
-   "date": "2026-12-13",
-   "area": "さいたま市浦和区",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/611150",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1778272/normal.png?1793218034",
-   "ai": false,
-   "added": "2026-12-03T08:10:00+09:00"
-  },
-  {
    "id": "e-kawagoe-lib-nishi-xmas",
    "kind": "facility",
    "title": "川越・西図書館のおはなし会（12/13）無料",
@@ -117,6 +104,19 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1795090/normal.jpg?1796282429",
    "ai": false,
    "added": "2026-12-12T19:00:00+09:00"
+  },
+  {
+   "id": "e-uchukan-doboku-ten",
+   "kind": "facility",
+   "title": "宇宙科学館で土木の科学展（〜2/7）無料",
+   "desc": "紙の橋づくりなど、見て・さわって学べる展示。月曜休館だよ。",
+   "date": "2026-12-13",
+   "area": "さいたま市浦和区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135328.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-uchukan-doboku-ten.jpg",
+   "ai": true,
+   "added": "2026-12-13T10:55:00+09:00"
   },
   {
    "id": "e-kawagoe-gakudo-r9",
@@ -260,18 +260,6 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/mcdonalds-higashi-urawa-eye.jpg",
    "ai": false,
    "added": "2026-12-02T20:55:00+09:00"
-  },
-  {
-   "id": "s-motsuyaki-ban",
-   "kind": "open",
-   "title": "大宮駅東口に「もつ焼きばん」オープン",
-   "desc": "中目黒の老舗もつ焼き店が大宮に。レモンサワー発祥のお店。",
-   "date": "2026-11-28",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/motsuyaki-ban-omiya-open/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/11/IMG_5171.jpg",
-   "ai": false,
-   "added": "2026-11-12T09:45:00+09:00"
   },
   {
    "id": "s-tomochin-omiya",
@@ -426,6 +414,18 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1787406/normal.jpg?1794804930",
    "ai": false,
    "added": "2026-12-12T19:00:00+09:00"
+  },
+  {
+   "id": "s-sweets-meguri-2027",
+   "kind": "coupon",
+   "title": "さいたまスイーツめぐり アプリ割は〆12/27",
+   "desc": "30店で使える6枚つづり券。みんなのアプリなら1,000円だよ。",
+   "date": "2026-12-27",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135546.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-sweets-meguri-2027.jpg",
+   "ai": true,
+   "added": "2026-12-13T10:55:00+09:00"
   }
  ],
  "news": [
@@ -585,19 +585,6 @@
    "added": "2026-12-10T19:05:00+09:00"
   },
   {
-   "id": "n-uetake-okazari",
-   "kind": "mama",
-   "title": "お正月のお飾りを作る教室（12/15）",
-   "desc": "北区・植竹公民館で、お正月用のお飾りづくり。10時から",
-   "date": "2026-12-15",
-   "src": "さいたま市 植竹公民館",
-   "url": "https://www.city.saitama.lg.jp/kita/001/001/005/004/p134764.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-uetake-okazari.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-10T19:05:00+09:00"
-  },
-  {
    "id": "n-hitorioya-cf-r8",
    "kind": "kosodate",
    "title": "ひとり親家庭の入学準備をふるさと納税で応援",
@@ -609,6 +596,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-12T08:05:00+09:00"
+  },
+  {
+   "id": "n-bousai-mail-roei-saiho",
+   "kind": "safety",
+   "title": "防災メールの情報漏れ 調べた結果が出たよ",
+   "desc": "外に出た跡は見つからなかったと市が最終報告。登録者には連絡ずみ。",
+   "date": "2026-12-09",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135573.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-bousai-mail-roei-saiho.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-13T10:55:00+09:00"
   }
  ]
 }
