@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T19:05:00+09:00",
+ "updatedAt": "2026-12-15T08:05:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -117,6 +117,19 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1782258/normal.jpg?1793903744",
    "ai": false,
    "added": "2026-12-14T19:05:00+09:00"
+  },
+  {
+   "id": "e-sakuratown-teletama-market",
+   "kind": "free",
+   "title": "サクラタウンで冬のマーケット（12/19・20）無料",
+   "desc": "埼玉グルメやライブ、ライトアップも楽しめるよ。14時〜20時。",
+   "date": "2026-12-19",
+   "area": "所沢市",
+   "src": "ジョルダン イルミネーション特集",
+   "url": "https://sp.jorudan.co.jp/illumi/news/jrd_261201_3.html",
+   "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261201_3_1.jpg",
+   "ai": false,
+   "added": "2026-12-15T08:05:00+09:00"
   },
   {
    "id": "e-minuma-xmas-photo",
