@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:05:00+09:00",
+ "updatedAt": "2026-12-15T19:00:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -400,6 +400,18 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-sweets-meguri-2027.jpg",
    "ai": true,
    "added": "2026-12-13T10:55:00+09:00"
+  },
+  {
+   "id": "s-chiikawa-sogo-omiya",
+   "kind": "event",
+   "title": "そごう大宮にちいかわのお店（12/18〜1/12）",
+   "desc": "7階の催事場に期間限定で登場。混む日は整理券が出るよ。",
+   "date": "2026-12-18",
+   "src": "そごう大宮店",
+   "url": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-chiikawa-sogo-omiya.jpg",
+   "ai": true,
+   "added": "2026-12-15T19:00:00+09:00"
   }
  ],
  "news": [
