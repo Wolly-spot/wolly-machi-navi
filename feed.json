@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:05:00+09:00",
+ "updatedAt": "2026-12-16T19:05:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -132,6 +132,19 @@
    "added": "2026-12-15T08:05:00+09:00"
   },
   {
+   "id": "e-skipcity-anpanman-2026",
+   "kind": "kids",
+   "title": "SKIPシティでアンパンマン映画会（12/19）",
+   "desc": "明るめの会場で62分。映画館デビューにぴったり。",
+   "date": "2026-12-19",
+   "area": "川口市",
+   "src": "さいたマガジン",
+   "url": "https://www.saitama-e.com/skipcity-anpanman/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/10/skipcity-anpanman.png",
+   "ai": false,
+   "added": "2026-12-16T19:05:00+09:00"
+  },
+  {
    "id": "e-minuma-xmas-photo",
    "kind": "kids",
    "title": "見沼の森でクリスマス撮影会（12/21）",
@@ -182,6 +195,19 @@
    "img": "https://kyodonewsprwire.jp/prwfile/release/M103689/202611250931/_prw_PI1fl_Cc4khR5G.png",
    "ai": false,
    "added": "2026-12-13T19:05:00+09:00"
+  },
+  {
+   "id": "e-kadomachi-kodomo-ws-2026",
+   "kind": "free",
+   "title": "大宮門街で子どもワークショップ（12/26・27）無料",
+   "desc": "アクセサリー作りやホイップデコなど。冬休みの親子おでかけに。",
+   "date": "2026-12-26",
+   "area": "さいたま市大宮区",
+   "src": "さいたマガジン",
+   "url": "https://www.saitama-e.com/omiya-kadomachi-kodomo-workshop-fes/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/12/kodomo-workshop-fes-omiya-eyecatch-2.jpg",
+   "ai": false,
+   "added": "2026-12-16T19:05:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
