@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T19:05:00+09:00",
+ "updatedAt": "2026-12-17T08:05:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -106,19 +106,6 @@
    "added": "2026-12-09T19:05:00+09:00"
   },
   {
-   "id": "e-fresa-yoshimi-illumi-2026",
-   "kind": "kids",
-   "title": "フレサよしみのイルミネーション（〜12/25）",
-   "desc": "約8万球の光とツリー。19日はクリスマス会、20日は無料コンサートも。",
-   "date": "2026-12-19",
-   "area": "吉見町",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/612710",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1782258/normal.jpg?1793903744",
-   "ai": false,
-   "added": "2026-12-14T19:05:00+09:00"
-  },
-  {
    "id": "e-sakuratown-teletama-market",
    "kind": "free",
    "title": "サクラタウンで冬のマーケット（12/19・20）無料",
@@ -208,6 +195,19 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/12/kodomo-workshop-fes-omiya-eyecatch-2.jpg",
    "ai": false,
    "added": "2026-12-16T19:05:00+09:00"
+  },
+  {
+   "id": "e-higashiomiya-magic-2026",
+   "kind": "kids",
+   "title": "東大宮で冬休みマジック教室（12/27）",
+   "desc": "小学生と楽しむ少人数のマジック教室。1,800円・前売りのみ（〆12/26）。",
+   "date": "2026-12-27",
+   "area": "さいたま市見沼区",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/604664",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1763790/normal.jpg?1790831487",
+   "ai": false,
+   "added": "2026-12-17T08:05:00+09:00"
   },
   {
    "id": "e-minna-app-yonyon",
@@ -596,6 +596,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-13T19:05:00+09:00"
+  },
+  {
+   "id": "n-omiya-3sai-kussetsu",
+   "kind": "kosodate",
+   "title": "大宮区で3歳児の目の検査（1/14）",
+   "desc": "屈折検査を大宮区役所で。申込みは12/21から市HPで先着順。",
+   "date": "2026-12-21",
+   "src": "市報さいたま 大宮区版",
+   "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-omiya-3sai-kussetsu.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-17T08:05:00+09:00"
   }
  ]
 }
