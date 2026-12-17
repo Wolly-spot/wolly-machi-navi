@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:05:00+09:00",
+ "updatedAt": "2026-12-17T18:55:00+09:00",
  "events": [
   {
    "id": "e-aeon-misono-xmas-market",
@@ -52,6 +52,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-uchukan-doboku-ten.jpg",
    "ai": true,
    "added": "2026-12-13T10:55:00+09:00"
+  },
+  {
+   "id": "e-magosodate-kouza-r9",
+   "kind": "deadline",
+   "title": "祖父母向け「孫育て講座」〆12/18 無料",
+   "desc": "1/28に浦和で、幼児〜低学年の孫との関わり方を学ぶよ。抽選50名。",
+   "date": "2026-12-18",
+   "area": "さいたま市浦和区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/007/002/012/p067064.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-magosodate-kouza-r9.jpg",
+   "ai": true,
+   "added": "2026-12-17T18:55:00+09:00"
   },
   {
    "id": "e-cocoon-shimajiro-ws-2026",
@@ -467,19 +480,6 @@
    "ai": true,
    "important": false,
    "added": "2026-11-17T19:15:00+09:00"
-  },
-  {
-   "id": "n-hitorioya-kakei",
-   "kind": "mama",
-   "title": "ひとり親家庭の家計講習会（1/10）無料 〆12/17",
-   "desc": "南浦和で家計の管理を学べるよ。WEBかはがきで申込み。",
-   "date": "2026-12-17",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/002/003/005/p063927.html",
-   "important": false,
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-hitorioya-kakei.jpg",
-   "ai": true,
-   "added": "2026-11-30T08:10:00+09:00"
   },
   {
    "id": "n-yono-kodomo-hakubutsukan",
