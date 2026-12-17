@@ -1,32 +1,6 @@
 {
- "updatedAt": "2026-12-17T18:55:00+09:00",
+ "updatedAt": "2026-12-18T08:10:00+09:00",
  "events": [
-  {
-   "id": "e-aeon-misono-xmas-market",
-   "kind": "mall",
-   "title": "浦和美園のイオンでクリスマスマーケット（〜12/25）",
-   "desc": "クリスマスのフードやスイーツ、雑貨がならぶよ。お買いものついでに寄ってみてね。",
-   "date": "2026-12-10",
-   "area": "さいたま市緑区",
-   "src": "イオンモール（共同通信PRワイヤー）",
-   "url": "https://kyodonewsprwire.jp/release/202611250931",
-   "img": "https://kyodonewsprwire.jp/prwfile/release/M103689/202611250931/_prw_PI1fl_Cc4khR5G.png",
-   "ai": false,
-   "added": "2026-12-11T09:55:00+09:00"
-  },
-  {
-   "id": "e-keyaki-xmas-market-2026",
-   "kind": "free",
-   "title": "けやきひろばクリスマスマーケット（12/11〜）",
-   "desc": "新都心に大きなツリーが登場。入場無料でワークショップもあるよ",
-   "date": "2026-12-11",
-   "area": "さいたま市中央区",
-   "src": "ジョルダン",
-   "url": "https://sp.jorudan.co.jp/illumi/news/jrd_261118_1.html",
-   "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261118_1_1.jpg",
-   "ai": false,
-   "added": "2026-11-27T19:00:00+09:00"
-  },
   {
    "id": "e-cocoon-paypay-2026",
    "kind": "point",
@@ -145,17 +119,43 @@
    "added": "2026-12-16T19:05:00+09:00"
   },
   {
-   "id": "e-minuma-xmas-photo",
-   "kind": "kids",
-   "title": "見沼の森でクリスマス撮影会（12/21）",
-   "desc": "お花とツリーのフォトブースで子どもを撮ってもらえるよ。要予約",
-   "date": "2026-12-21",
-   "area": "さいたま市北区",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/610809",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1777395/normal.jpg?1793104560",
+   "id": "e-kitatoda-papamama-festa",
+   "kind": "mall",
+   "title": "北戸田のイオンでパパママフェスタ（12/19・20）",
+   "desc": "赤ちゃん連れOKの親子イベント。ハイハイレースは事前申込だよ。",
+   "date": "2026-12-19",
+   "area": "戸田市",
+   "src": "パパママフェスタ",
+   "url": "https://papamama-festa.jp/detail-2026-december-19-20/",
+   "img": "https://papamama-festa.jp/wp-content/uploads/2017/08/category-booth1-2h3-1.png",
    "ai": false,
-   "added": "2026-12-07T07:58:00+09:00"
+   "added": "2026-12-18T08:10:00+09:00"
+  },
+  {
+   "id": "e-ario-kawaguchi-stamp-quiz",
+   "kind": "free",
+   "title": "アリオ川口でスタンプラリークイズ（12/19・20）無料",
+   "desc": "4問正解でスタンプが完成、抽選でグッズも。各日先着150名。",
+   "date": "2026-12-19",
+   "area": "川口市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/615410",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1788642/normal.JPG?1794982221",
+   "ai": false,
+   "added": "2026-12-18T08:10:00+09:00"
+  },
+  {
+   "id": "e-kawagoe-suijo-flea",
+   "kind": "free",
+   "title": "川越水上公園のビッグフリマ（12/20・27）入場無料",
+   "desc": "家族で宝さがし気分。雨の日は中止、駐車場も広いよ。",
+   "date": "2026-12-20",
+   "area": "川越市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/605792",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1766179/normal.jpg?1791225220",
+   "ai": false,
+   "added": "2026-12-18T08:10:00+09:00"
   },
   {
    "id": "e-amanuma-winter-fes",
@@ -169,19 +169,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-amanuma-winter-fes.jpg",
    "ai": true,
    "added": "2026-12-10T19:05:00+09:00"
-  },
-  {
-   "id": "e-omiya2-xmas-photo",
-   "kind": "kids",
-   "title": "クリスマス当日の子ども撮影会（12/25）",
-   "desc": "大宮第二公園の会議室で。プレゼントを持って記念写真を撮れるよ（有料・予約制）。",
-   "date": "2026-12-25",
-   "area": "さいたま市大宮区",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/610810",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1777400/normal.jpg?1793104653",
-   "ai": false,
-   "added": "2026-12-11T18:55:00+09:00"
   },
   {
    "id": "e-laketown-xmas-market-2026",
@@ -295,17 +282,6 @@
    "src": "宮原大宮ドットコム",
    "url": "https://miyahara-kitaku.com/oasis-miyahara-open/",
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/10/IMG_3886.jpg",
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "s-cocoon-xmas",
-   "kind": "event",
-   "title": "コクーンシティ クリスマスマーケット（〜12/25）",
-   "desc": "さいたま新都心に屋台とイルミネーション。夕方からの雰囲気がすてき。入場無料。",
-   "date": "2026-11-07",
-   "src": "ウォーカープラス",
-   "url": "https://www.walkerplus.com/event/ar0311e621639/",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/39/l2/621639.jpg",
    "added": "2026-11-11T09:50:00+09:00"
   },
   {
@@ -439,6 +415,18 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-chiikawa-sogo-omiya.jpg",
    "ai": true,
    "added": "2026-12-15T19:00:00+09:00"
+  },
+  {
+   "id": "s-subway-omiya-soniccity",
+   "kind": "open",
+   "title": "大宮駅西口にサブウェイの新店 1月下旬予定",
+   "desc": "大宮サクラスクエアモールに出店。サンドイッチのお店だよ。",
+   "date": "2027-01",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/subway-omiya-soniccity-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/77e79a343f2fb8a936c48b542829551e-768x616.png",
+   "ai": false,
+   "added": "2026-12-18T08:10:00+09:00"
   }
  ],
  "news": [
