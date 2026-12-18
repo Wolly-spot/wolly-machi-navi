@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:10:00+09:00",
+ "updatedAt": "2026-12-18T18:55:00+09:00",
  "events": [
   {
    "id": "e-cocoon-paypay-2026",
@@ -26,19 +26,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-uchukan-doboku-ten.jpg",
    "ai": true,
    "added": "2026-12-13T10:55:00+09:00"
-  },
-  {
-   "id": "e-magosodate-kouza-r9",
-   "kind": "deadline",
-   "title": "祖父母向け「孫育て講座」〆12/18 無料",
-   "desc": "1/28に浦和で、幼児〜低学年の孫との関わり方を学ぶよ。抽選50名。",
-   "date": "2026-12-18",
-   "area": "さいたま市浦和区",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/007/002/012/p067064.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-magosodate-kouza-r9.jpg",
-   "ai": true,
-   "added": "2026-12-17T18:55:00+09:00"
   },
   {
    "id": "e-cocoon-shimajiro-ws-2026",
@@ -119,19 +106,6 @@
    "added": "2026-12-16T19:05:00+09:00"
   },
   {
-   "id": "e-kitatoda-papamama-festa",
-   "kind": "mall",
-   "title": "北戸田のイオンでパパママフェスタ（12/19・20）",
-   "desc": "赤ちゃん連れOKの親子イベント。ハイハイレースは事前申込だよ。",
-   "date": "2026-12-19",
-   "area": "戸田市",
-   "src": "パパママフェスタ",
-   "url": "https://papamama-festa.jp/detail-2026-december-19-20/",
-   "img": "https://papamama-festa.jp/wp-content/uploads/2017/08/category-booth1-2h3-1.png",
-   "ai": false,
-   "added": "2026-12-18T08:10:00+09:00"
-  },
-  {
    "id": "e-ario-kawaguchi-stamp-quiz",
    "kind": "free",
    "title": "アリオ川口でスタンプラリークイズ（12/19・20）無料",
@@ -184,6 +158,32 @@
    "added": "2026-12-13T19:05:00+09:00"
   },
   {
+   "id": "e-misono-xmas-market-2026",
+   "kind": "mall",
+   "title": "浦和美園のクリスマスマーケット（〜12/25）入場無料",
+   "desc": "イオンモール浦和美園で12時〜20時。冬のごはんや雑貨を親子で楽しめるよ。",
+   "date": "2026-12-25",
+   "area": "さいたま市緑区",
+   "src": "イオンモール浦和美園",
+   "url": "https://www.aeon.jp/sc/urawamisono/special/2026christmas-market/",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-misono-xmas-market-2026.jpg",
+   "ai": true,
+   "added": "2026-12-18T18:55:00+09:00"
+  },
+  {
+   "id": "e-omiya-lib-akachan-1",
+   "kind": "deadline",
+   "title": "大宮図書館の赤ちゃんおはなし会 〆12/25",
+   "desc": "1月のあかちゃんおはなし会の申込みは12/25の15時まで。無料だよ。",
+   "date": "2026-12-25",
+   "area": "さいたま市大宮区",
+   "src": "大宮区報（さいたま市）",
+   "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-omiya-lib-akachan-1.jpg",
+   "ai": true,
+   "added": "2026-12-18T18:55:00+09:00"
+  },
+  {
    "id": "e-kadomachi-kodomo-ws-2026",
    "kind": "free",
    "title": "大宮門街で子どもワークショップ（12/26・27）無料",
@@ -210,6 +210,19 @@
    "added": "2026-12-17T08:05:00+09:00"
   },
   {
+   "id": "e-kawaguchi-kakekko-1228",
+   "kind": "kids",
+   "title": "冬休みのかけっこ教室（12/28）小学生",
+   "desc": "川口幸町で走り方を習えるよ。各回6人・予約制、〆12/27。",
+   "date": "2026-12-28",
+   "area": "川口市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/614322",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1785949/normal.jpg?1794465003",
+   "ai": false,
+   "added": "2026-12-18T18:55:00+09:00"
+  },
+  {
    "id": "e-minna-app-yonyon",
    "kind": "point",
    "title": "みんなのアプリで最大4万pt当たる（〜1/15）",
@@ -221,19 +234,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-minna-app.jpg",
    "ai": true,
    "added": "2026-11-29T19:20:00+09:00"
-  },
-  {
-   "id": "e-cocoon-illumination-2026",
-   "kind": "free",
-   "title": "コクーンシティのイルミネーション（〜2/14）",
-   "desc": "東口のデッキが夕方から光るよ。見るのは無料。",
-   "date": "2027-02-14",
-   "area": "さいたま市大宮区",
-   "src": "いこーよ",
-   "url": "https://report.iko-yo.net/articles/36042",
-   "img": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36365/normal.jpg?1796168086",
-   "ai": false,
-   "added": "2026-12-13T19:05:00+09:00"
   }
  ],
  "shops": [
