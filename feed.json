@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T18:55:00+09:00",
+ "updatedAt": "2026-12-19T08:05:00+09:00",
  "events": [
   {
    "id": "e-cocoon-paypay-2026",
@@ -54,32 +54,6 @@
    "added": "2026-12-06T18:55:00+09:00"
   },
   {
-   "id": "e-hatogaya-oyako-ongakukai",
-   "kind": "kids",
-   "title": "鳩ケ谷で親子のクリスマス音楽会（12/19）",
-   "desc": "0歳から楽しめる参加型コンサート。小学生以下は無料、要申込み。",
-   "date": "2026-12-19",
-   "area": "川口市",
-   "src": "こくちーずプロ",
-   "url": "https://www.kokuchpro.com/event/2ab1838c3a31f9c193a0315670d00cb8",
-   "img": "https://www.kokuchpro.com/upload/event/1332881/751b1be3277b0ffd7dec8375c6f271f7_original.jpg",
-   "ai": false,
-   "added": "2026-12-09T19:05:00+09:00"
-  },
-  {
-   "id": "e-minamiyono-first-sign",
-   "kind": "kids",
-   "title": "赤ちゃんとママのファーストサイン（12/19）無料",
-   "desc": "南与野の保育園で、おすわり期・あんよ期の親子向け。各回5組、〆12/14。",
-   "date": "2026-12-19",
-   "area": "さいたま市中央区",
-   "src": "こくちーずプロ",
-   "url": "https://www.kokuchpro.com/event/56550c38ebce0103c5900f059455330d",
-   "img": "https://www.kokuchpro.com/upload/event/1319232/9cf7edc794d8eb98c382e08d1f57ab8f_original.jpg",
-   "ai": false,
-   "added": "2026-12-09T19:05:00+09:00"
-  },
-  {
    "id": "e-sakuratown-teletama-market",
    "kind": "free",
    "title": "サクラタウンで冬のマーケット（12/19・20）無料",
@@ -119,6 +93,19 @@
    "added": "2026-12-18T08:10:00+09:00"
   },
   {
+   "id": "e-kawaguchi-kagakukan-nou-ten",
+   "kind": "facility",
+   "title": "川口市立科学館で「脳のフシギ」展（〜2/7）",
+   "desc": "錯覚や思いこみを体験して学べる特別展。小中学生150円だよ。",
+   "date": "2026-12-19",
+   "area": "川口市",
+   "src": "ウォーカープラス",
+   "url": "https://www.walkerplus.com/event/ar0311e625600/",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/00/l2/625600.jpg",
+   "ai": false,
+   "added": "2026-12-19T08:05:00+09:00"
+  },
+  {
    "id": "e-kawagoe-suijo-flea",
    "kind": "free",
    "title": "川越水上公園のビッグフリマ（12/20・27）入場無料",
@@ -143,6 +130,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-amanuma-winter-fes.jpg",
    "ai": true,
    "added": "2026-12-10T19:05:00+09:00"
+  },
+  {
+   "id": "e-saidai-lantern-2026",
+   "kind": "free",
+   "title": "埼玉大学のランタンのイルミ（平日〜12/25）無料",
+   "desc": "大学の構内と前の公園がランタンの光に。17時〜19時半、土日はお休みだよ。",
+   "date": "2026-12-21",
+   "area": "さいたま市桜区",
+   "src": "ウォーカープラス",
+   "url": "https://www.walkerplus.com/event/ar0311e210630/",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/30/l2/210630_4.jpg",
+   "ai": false,
+   "added": "2026-12-19T08:05:00+09:00"
   },
   {
    "id": "e-laketown-xmas-market-2026",
