@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:05:00+09:00",
+ "updatedAt": "2026-12-19T18:55:00+09:00",
  "events": [
   {
    "id": "e-cocoon-paypay-2026",
@@ -65,19 +65,6 @@
    "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261201_3_1.jpg",
    "ai": false,
    "added": "2026-12-15T08:05:00+09:00"
-  },
-  {
-   "id": "e-skipcity-anpanman-2026",
-   "kind": "kids",
-   "title": "SKIPシティでアンパンマン映画会（12/19）",
-   "desc": "明るめの会場で62分。映画館デビューにぴったり。",
-   "date": "2026-12-19",
-   "area": "川口市",
-   "src": "さいたマガジン",
-   "url": "https://www.saitama-e.com/skipcity-anpanman/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/10/skipcity-anpanman.png",
-   "ai": false,
-   "added": "2026-12-16T19:05:00+09:00"
   },
   {
    "id": "e-ario-kawaguchi-stamp-quiz",
@@ -223,6 +210,19 @@
    "added": "2026-12-18T18:55:00+09:00"
   },
   {
+   "id": "e-omiya-lib-oshogatsu-2027",
+   "kind": "facility",
+   "title": "大宮図書館のお正月 謎ときとボードゲーム",
+   "desc": "大みそか17時に親子で謎とき、1/3はボードゲーム大会。申込みなし。",
+   "date": "2026-12-31",
+   "area": "さいたま市大宮区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135638.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-omiya-lib-oshogatsu-2027.jpg",
+   "ai": true,
+   "added": "2026-12-19T18:55:00+09:00"
+  },
+  {
    "id": "e-minna-app-yonyon",
    "kind": "point",
    "title": "みんなのアプリで最大4万pt当たる（〜1/15）",
@@ -238,16 +238,16 @@
  ],
  "shops": [
   {
-   "id": "s-kura-urawa-corso",
+   "id": "s-parc-de-vague",
    "kind": "open",
-   "title": "浦和コルソに「くら寿司」12/3オープン",
-   "desc": "浦和駅西口から歩いてすぐ。席が多くて家族でも入りやすそう。",
-   "date": "2026-12-03",
-   "src": "さいたマガジン",
-   "url": "https://www.saitama-e.com/kura-urawa-corso/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/12/kura-urawa-corso-eyecatch.jpg",
+   "title": "与野公園のパン屋の新店がコクーン2に11/27",
+   "desc": "北海道産小麦のパンとソフトクリームのお店。コクーン2の1階外側に。",
+   "date": "2026-11-27",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/cocoon2-parc-de-vague-petit-open-2026/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/08/ed6fda18b29c5d5ec05e0bd613c8e126.png",
    "ai": false,
-   "added": "2026-12-02T20:55:00+09:00"
+   "added": "2026-11-11T09:50:00+09:00"
   },
   {
    "id": "s-mcd-higashiurawa-ekimae",
@@ -262,6 +262,30 @@
    "added": "2026-12-02T20:55:00+09:00"
   },
   {
+   "id": "s-crane-yokocho-omiyakita",
+   "kind": "open",
+   "title": "北区役所前に「クレーン横丁 極」12月オープン予定",
+   "desc": "クレーンゲームの専門店。くわしい日はこれから発表。",
+   "date": "2026-12",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/crane-yokocho-kiwami-omiyakita-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/10/a5f2ec4f-5b27-4b05-88cf-34dff45f833a.png",
+   "ai": false,
+   "added": "2026-12-04T08:10:00+09:00"
+  },
+  {
+   "id": "s-burgerking-homes-yono",
+   "kind": "open",
+   "title": "ホームズ与野にバーガーキング 12月下旬",
+   "desc": "中央区新中里のホームズ与野1階に新しくオープン予定だよ。",
+   "date": "2026-12",
+   "src": "PR TIMES",
+   "url": "https://prtimes.jp/main/html/rd/p/000000446.000038980.html",
+   "img": "https://prcdn.freetls.fastly.net/release_image/38980/446/38980-446-312c1b892d9247748190029f9852ad63-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "ai": false,
+   "added": "2026-12-12T08:05:00+09:00"
+  },
+  {
    "id": "s-tomochin-omiya",
    "kind": "open",
    "title": "大宮駅東口に「新橋ニューともちゃんラーメン」12/2",
@@ -274,6 +298,18 @@
    "added": "2026-11-11T09:50:00+09:00"
   },
   {
+   "id": "s-kura-urawa-corso",
+   "kind": "open",
+   "title": "浦和コルソに「くら寿司」12/3オープン",
+   "desc": "浦和駅西口から歩いてすぐ。席が多くて家族でも入りやすそう。",
+   "date": "2026-12-03",
+   "src": "さいたマガジン",
+   "url": "https://www.saitama-e.com/kura-urawa-corso/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/12/kura-urawa-corso-eyecatch.jpg",
+   "ai": false,
+   "added": "2026-12-02T20:55:00+09:00"
+  },
+  {
    "id": "s-oasis",
    "kind": "open",
    "title": "宮原に「ビストロ＆ワイン Oasis」12/5オープン予定",
@@ -283,42 +319,6 @@
    "url": "https://miyahara-kitaku.com/oasis-miyahara-open/",
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/10/IMG_3886.jpg",
    "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "s-parc-de-vague",
-   "kind": "open",
-   "title": "与野公園のパン屋の新店がコクーン2に11/27",
-   "desc": "北海道産小麦のパンとソフトクリームのお店。コクーン2の1階外側に。",
-   "date": "2026-11-27",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/cocoon2-parc-de-vague-petit-open-2026/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/08/ed6fda18b29c5d5ec05e0bd613c8e126.png",
-   "ai": false,
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "s-randoseru-keyholder",
-   "kind": "event",
-   "title": "ランドセルの端材でキーホルダー作り（〜1/31）",
-   "desc": "大宮のランドセルのショールームで無料の工作体験。予約制です。",
-   "date": "2027-01-31",
-   "src": "いこーよ",
-   "url": "https://report.iko-yo.net/articles/33865",
-   "img": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/33837/normal.jpg?1790803287",
-   "ai": false,
-   "added": "2026-11-11T09:50:00+09:00"
-  },
-  {
-   "id": "s-torikizoku-kitaurawa",
-   "kind": "open",
-   "title": "鳥貴族 北浦和店が12/23オープン予定",
-   "desc": "北浦和駅西口のすぐ近く。開店日が12/16から12/23に変わったよ。",
-   "date": "2026-12-23",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/torikizoku-kitaurawa/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/torikizoku-kitaurawa-eyecatch.jpg",
-   "ai": false,
-   "added": "2026-11-23T08:40:00+09:00"
   },
   {
    "id": "s-belc-saitama-tajima",
@@ -333,28 +333,28 @@
    "added": "2026-11-23T08:40:00+09:00"
   },
   {
-   "id": "s-yaoko-kita-yoshino",
-   "kind": "open",
-   "title": "北区吉野町にヤオコーの新店 11/28予定（届出）",
-   "desc": "大宮の市場あとにスーパーができる予定。駐車場は64台だよ。",
-   "date": "2026-11-28",
-   "src": "流通ニュース",
-   "url": "https://www.ryutsuu.biz/store/s0525011.html",
-   "img": "https://www.ryutsuu.biz/main/images/2026/05/20260525thumbnail_yaoko.jpg",
-   "ai": false,
-   "added": "2026-11-26T08:05:00+09:00"
+   "id": "s-chiikawa-sogo-omiya",
+   "kind": "event",
+   "title": "そごう大宮にちいかわのお店（12/18〜1/12）",
+   "desc": "7階の催事場に期間限定で登場。混む日は整理券が出るよ。",
+   "date": "2026-12-18",
+   "src": "そごう大宮店",
+   "url": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-chiikawa-sogo-omiya.jpg",
+   "ai": true,
+   "added": "2026-12-15T19:00:00+09:00"
   },
   {
-   "id": "s-crane-yokocho-omiyakita",
+   "id": "s-torikizoku-kitaurawa",
    "kind": "open",
-   "title": "北区役所前に「クレーン横丁 極」12月オープン予定",
-   "desc": "クレーンゲームの専門店。くわしい日はこれから発表。",
-   "date": "2026-12",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/crane-yokocho-kiwami-omiyakita-open/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/10/a5f2ec4f-5b27-4b05-88cf-34dff45f833a.png",
+   "title": "鳥貴族 北浦和店が12/23オープン予定",
+   "desc": "北浦和駅西口のすぐ近く。開店日が12/16から12/23に変わったよ。",
+   "date": "2026-12-23",
+   "src": "さいたまイベント情報",
+   "url": "https://www.saitama-e.com/torikizoku-kitaurawa/",
+   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/torikizoku-kitaurawa-eyecatch.jpg",
    "ai": false,
-   "added": "2026-12-04T08:10:00+09:00"
+   "added": "2026-11-23T08:40:00+09:00"
   },
   {
    "id": "s-menya-musashi-urawa",
@@ -365,18 +365,6 @@
    "src": "PR TIMES",
    "url": "https://prtimes.jp/main/html/rd/p/000000002.000192192.html",
    "img": "https://prcdn.freetls.fastly.net/release_image/192192/2/192192-2-c7eba69ad356c6aa23cfb1784e98f3f7-3900x2041.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "ai": false,
-   "added": "2026-12-12T08:05:00+09:00"
-  },
-  {
-   "id": "s-burgerking-homes-yono",
-   "kind": "open",
-   "title": "ホームズ与野にバーガーキング 12月下旬",
-   "desc": "中央区新中里のホームズ与野1階に新しくオープン予定だよ。",
-   "date": "2026-12",
-   "src": "PR TIMES",
-   "url": "https://prtimes.jp/main/html/rd/p/000000446.000038980.html",
-   "img": "https://prcdn.freetls.fastly.net/release_image/38980/446/38980-446-312c1b892d9247748190029f9852ad63-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "ai": false,
    "added": "2026-12-12T08:05:00+09:00"
   },
@@ -393,6 +381,18 @@
    "added": "2026-12-12T19:00:00+09:00"
   },
   {
+   "id": "s-omiya-shijo-nenmatsu-2026",
+   "kind": "event",
+   "title": "大宮市場の年末大開放（12/26〜30）",
+   "desc": "北区吉野町の市場で年末の食材が買えるよ。朝8時半から、お昼ごろ閉まるお店が多め。",
+   "date": "2026-12-26",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135666.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-19T18:55:00+09:00"
+  },
+  {
    "id": "s-sweets-meguri-2027",
    "kind": "coupon",
    "title": "さいたまスイーツめぐり アプリ割は〆12/27",
@@ -405,18 +405,6 @@
    "added": "2026-12-13T10:55:00+09:00"
   },
   {
-   "id": "s-chiikawa-sogo-omiya",
-   "kind": "event",
-   "title": "そごう大宮にちいかわのお店（12/18〜1/12）",
-   "desc": "7階の催事場に期間限定で登場。混む日は整理券が出るよ。",
-   "date": "2026-12-18",
-   "src": "そごう大宮店",
-   "url": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-chiikawa-sogo-omiya.jpg",
-   "ai": true,
-   "added": "2026-12-15T19:00:00+09:00"
-  },
-  {
    "id": "s-subway-omiya-soniccity",
    "kind": "open",
    "title": "大宮駅西口にサブウェイの新店 1月下旬予定",
@@ -427,6 +415,18 @@
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/77e79a343f2fb8a936c48b542829551e-768x616.png",
    "ai": false,
    "added": "2026-12-18T08:10:00+09:00"
+  },
+  {
+   "id": "s-randoseru-keyholder",
+   "kind": "event",
+   "title": "ランドセルの端材でキーホルダー作り（〜1/31）",
+   "desc": "大宮のランドセルのショールームで無料の工作体験。予約制です。",
+   "date": "2027-01-31",
+   "src": "いこーよ",
+   "url": "https://report.iko-yo.net/articles/33865",
+   "img": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/33837/normal.jpg?1790803287",
+   "ai": false,
+   "added": "2026-11-11T09:50:00+09:00"
   }
  ],
  "news": [
@@ -457,42 +457,17 @@
    "added": "2026-11-12T09:45:00+09:00"
   },
   {
-   "id": "n-madoguchi-jikan-r9",
-   "kind": "mama",
-   "title": "区役所の窓口受付 1/4から9時〜16時半に",
-   "desc": "区役所・市税事務所の受付時間が短くなる試行。手続きは早めにね。",
-   "date": "2027-01-04",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/007/014/020/p133609.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-madoguchi-jikan-r9.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-17T19:15:00+09:00"
-  },
-  {
-   "id": "n-yono-kodomo-hakubutsukan",
-   "kind": "kids",
-   "title": "与野の資料館でたこ作り（12/26）",
-   "desc": "小学生向けの冬の講座。先着6人・材料費150円、電話で申込みだよ。",
-   "date": "2026-12-26",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/004/005/004/005/yono/event/p135438.html",
-   "important": false,
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-yono-kodomo-hakubutsukan.jpg",
-   "ai": true,
-   "added": "2026-11-30T08:10:00+09:00"
-  },
-  {
-   "id": "n-gakudo-niji-r9",
+   "id": "n-omiya-3sai-kussetsu",
    "kind": "kosodate",
-   "title": "学童の4月入室 二次申込が始まったよ（〆2/5）",
-   "desc": "一次に間に合わなかった家庭は12/1〜2/5に申込みを。",
-   "date": "2027-02-05",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/001/013/p115480.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-gakudo-niji-r9.jpg",
+   "title": "大宮区で3歳児の目の検査（1/14）",
+   "desc": "屈折検査を大宮区役所で。申込みは12/21から市HPで先着順。",
+   "date": "2026-12-21",
+   "src": "市報さいたま 大宮区版",
+   "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-omiya-3sai-kussetsu.jpg",
    "ai": true,
-   "added": "2026-12-01T08:10:00+09:00"
+   "important": false,
+   "added": "2026-12-17T08:05:00+09:00"
   },
   {
    "id": "n-seiboryoku-boushi",
@@ -521,17 +496,30 @@
    "added": "2026-12-04T08:10:00+09:00"
   },
   {
-   "id": "n-seihanzai-seminar-r9",
-   "kind": "mama",
-   "title": "性犯罪の被害を防ぐセミナー（1/22）無料",
-   "desc": "大宮区役所で。もしもの時の相談先も学べるよ。先着30人・〆1/15。",
-   "date": "2027-01-22",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/011/016/p133738.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-seihanzai-seminar-r9.jpg",
+   "id": "n-uetake-kakizome",
+   "kind": "kids",
+   "title": "植竹公民館で冬休みの書初め教室（12/25）",
+   "desc": "北区の公民館で子ども向けの書初め。くわしくは公民館だよりで",
+   "date": "2026-12-25",
+   "src": "さいたま市 植竹公民館",
+   "url": "https://www.city.saitama.lg.jp/kita/001/001/005/004/p134764.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-uetake-kakizome.jpg",
    "ai": true,
    "important": false,
-   "added": "2026-12-08T18:58:00+09:00"
+   "added": "2026-12-10T19:05:00+09:00"
+  },
+  {
+   "id": "n-yono-kodomo-hakubutsukan",
+   "kind": "kids",
+   "title": "与野の資料館でたこ作り（12/26）",
+   "desc": "小学生向けの冬の講座。先着6人・材料費150円、電話で申込みだよ。",
+   "date": "2026-12-26",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/004/005/004/005/yono/event/p135438.html",
+   "important": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-yono-kodomo-hakubutsukan.jpg",
+   "ai": true,
+   "added": "2026-11-30T08:10:00+09:00"
   },
   {
    "id": "n-kyujitsu-madoguchi-1227",
@@ -547,30 +535,56 @@
    "added": "2026-12-10T08:45:00+09:00"
   },
   {
-   "id": "n-uetake-kakizome",
-   "kind": "kids",
-   "title": "植竹公民館で冬休みの書初め教室（12/25）",
-   "desc": "北区の公民館で子ども向けの書初め。くわしくは公民館だよりで",
-   "date": "2026-12-25",
-   "src": "さいたま市 植竹公民館",
-   "url": "https://www.city.saitama.lg.jp/kita/001/001/005/004/p134764.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-uetake-kakizome.jpg",
+   "id": "n-madoguchi-jikan-r9",
+   "kind": "mama",
+   "title": "区役所の窓口受付 1/4から9時〜16時半に",
+   "desc": "区役所・市税事務所の受付時間が短くなる試行。手続きは早めにね。",
+   "date": "2027-01-04",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/007/014/020/p133609.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-madoguchi-jikan-r9.jpg",
    "ai": true,
    "important": false,
-   "added": "2026-12-10T19:05:00+09:00"
+   "added": "2026-11-17T19:15:00+09:00"
   },
   {
-   "id": "n-bousai-mail-roei-saiho",
+   "id": "n-kita-oyako-bouhan-2027",
    "kind": "safety",
-   "title": "防災メールの情報漏れ 調べた結果が出たよ",
-   "desc": "外に出た跡は見つからなかったと市が最終報告。登録者には連絡ずみ。",
-   "date": "2026-12-09",
+   "title": "北区で親子の防犯・交通安全教室（1/16）〆1/4",
+   "desc": "4歳〜小1と保護者向け。不審者から逃げる練習や道の歩き方を学べるよ。",
+   "date": "2027-01-16",
    "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135573.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-bousai-mail-roei-saiho.jpg",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135360.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-19T18:55:00+09:00"
+  },
+  {
+   "id": "n-seihanzai-seminar-r9",
+   "kind": "mama",
+   "title": "性犯罪の被害を防ぐセミナー（1/22）無料",
+   "desc": "大宮区役所で。もしもの時の相談先も学べるよ。先着30人・〆1/15。",
+   "date": "2027-01-22",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/011/016/p133738.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-seihanzai-seminar-r9.jpg",
    "ai": true,
    "important": false,
-   "added": "2026-12-13T10:55:00+09:00"
+   "added": "2026-12-08T18:58:00+09:00"
+  },
+  {
+   "id": "n-midori-kodomo-kaiga-2027",
+   "kind": "kids",
+   "title": "緑区役所で子ども絵画教室（1/24）無料",
+   "desc": "小学生55人まで先着順。電子申請で受付中、絵の具などを持っていってね。",
+   "date": "2027-01-24",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p134824.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-19T18:55:00+09:00"
   },
   {
    "id": "n-kosodate-kyokuin-r9",
@@ -586,17 +600,16 @@
    "added": "2026-12-13T19:05:00+09:00"
   },
   {
-   "id": "n-omiya-3sai-kussetsu",
+   "id": "n-gakudo-niji-r9",
    "kind": "kosodate",
-   "title": "大宮区で3歳児の目の検査（1/14）",
-   "desc": "屈折検査を大宮区役所で。申込みは12/21から市HPで先着順。",
-   "date": "2026-12-21",
-   "src": "市報さいたま 大宮区版",
-   "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-omiya-3sai-kussetsu.jpg",
+   "title": "学童の4月入室 二次申込が始まったよ（〆2/5）",
+   "desc": "一次に間に合わなかった家庭は12/1〜2/5に申込みを。",
+   "date": "2027-02-05",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/003/001/013/p115480.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-gakudo-niji-r9.jpg",
    "ai": true,
-   "important": false,
-   "added": "2026-12-17T08:05:00+09:00"
+   "added": "2026-12-01T08:10:00+09:00"
   }
  ]
 }
