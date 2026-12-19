@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T18:55:00+09:00",
+ "updatedAt": "2026-12-20T08:05:00+09:00",
  "events": [
   {
    "id": "e-cocoon-paypay-2026",
@@ -26,19 +26,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-uchukan-doboku-ten.jpg",
    "ai": true,
    "added": "2026-12-13T10:55:00+09:00"
-  },
-  {
-   "id": "e-cocoon-shimajiro-ws-2026",
-   "kind": "mall",
-   "title": "しまじろうのクリスマス工作（12/19・20）",
-   "desc": "コクーン2で親子ワークショップ。当日の整理券制、500円",
-   "date": "2026-12-19",
-   "area": "さいたま市大宮区",
-   "src": "コクーンシティ",
-   "url": "https://www.cocooncity.jp/event/detail/2926",
-   "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
-   "ai": false,
-   "added": "2026-12-06T18:55:00+09:00"
   },
   {
    "id": "e-lalaport-doraemon-2026",
@@ -182,6 +169,19 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/12/kodomo-workshop-fes-omiya-eyecatch-2.jpg",
    "ai": false,
    "added": "2026-12-16T19:05:00+09:00"
+  },
+  {
+   "id": "e-cocoon-winter-bargain-2027",
+   "kind": "mall",
+   "title": "コクーンの冬のバーゲン（12/26〜1/11）",
+   "desc": "約100店が参加。1/3はポムポムプリンのステージもあるよ",
+   "date": "2026-12-26",
+   "area": "さいたま市大宮区",
+   "src": "コクーンシティ",
+   "url": "https://www.cocooncity.jp/winter-bargain_2027/",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-cocoon-winter-bargain-2027.jpg",
+   "ai": true,
+   "added": "2026-12-20T08:05:00+09:00"
   },
   {
    "id": "e-higashiomiya-magic-2026",
@@ -444,17 +444,17 @@
    "added": "2026-11-12T19:30:00+09:00"
   },
   {
-   "id": "n-soccer-festa",
-   "kind": "kids",
-   "title": "さいたまサッカーフェスタ（12/20）入場無料",
-   "desc": "NACK5スタジアム大宮で小学生サッカー教室など。教室は抽選の申込制。",
-   "date": "2026-12-20",
+   "id": "n-bousai-mail-rouei",
+   "kind": "safety",
+   "title": "防災メールの登録情報 漏れたおそれ（最終報）",
+   "desc": "業者への不正アクセス。持ち出しは見つかっていないよ",
+   "date": "2026-12-09",
    "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/008/p134348.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-soccer-festa.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-12T09:45:00+09:00"
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135573.html",
+   "img": "",
+   "ai": false,
+   "important": true,
+   "added": "2026-12-20T08:05:00+09:00"
   },
   {
    "id": "n-omiya-3sai-kussetsu",
