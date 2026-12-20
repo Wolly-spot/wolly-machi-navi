@@ -349,8 +349,8 @@
    "date": "2026-12-26",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135666.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-omiya-shijo-nenmatsu-2026.jpg",
+   "ai": true,
    "added": "2026-12-19T18:55:00+09:00"
   },
   {
