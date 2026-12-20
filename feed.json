@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T08:05:00+09:00",
+ "updatedAt": "2026-12-20T23:20:00+09:00",
  "events": [
   {
    "id": "e-cocoon-paypay-2026",
@@ -26,45 +26,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-uchukan-doboku-ten.jpg",
    "ai": true,
    "added": "2026-12-13T10:55:00+09:00"
-  },
-  {
-   "id": "e-lalaport-doraemon-2026",
-   "kind": "mall",
-   "title": "ららぽーと富士見でドラえもん工作（12/19・20）",
-   "desc": "おなまえキーホルダー作り。館内スタンプラリーもあるよ",
-   "date": "2026-12-19",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751/image1.jpg",
-   "ai": false,
-   "added": "2026-12-06T18:55:00+09:00"
-  },
-  {
-   "id": "e-sakuratown-teletama-market",
-   "kind": "free",
-   "title": "サクラタウンで冬のマーケット（12/19・20）無料",
-   "desc": "埼玉グルメやライブ、ライトアップも楽しめるよ。14時〜20時。",
-   "date": "2026-12-19",
-   "area": "所沢市",
-   "src": "ジョルダン イルミネーション特集",
-   "url": "https://sp.jorudan.co.jp/illumi/news/jrd_261201_3.html",
-   "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261201_3_1.jpg",
-   "ai": false,
-   "added": "2026-12-15T08:05:00+09:00"
-  },
-  {
-   "id": "e-ario-kawaguchi-stamp-quiz",
-   "kind": "free",
-   "title": "アリオ川口でスタンプラリークイズ（12/19・20）無料",
-   "desc": "4問正解でスタンプが完成、抽選でグッズも。各日先着150名。",
-   "date": "2026-12-19",
-   "area": "川口市",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/615410",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1788642/normal.JPG?1794982221",
-   "ai": false,
-   "added": "2026-12-18T08:10:00+09:00"
   },
   {
    "id": "e-kawaguchi-kagakukan-nou-ten",
