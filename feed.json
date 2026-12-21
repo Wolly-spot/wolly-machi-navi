@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-21T19:30:00+09:00",
+ "updatedAt": "2026-12-22T07:56:00+09:00",
  "events": [
-  {
-   "id": "e-uchukan-doboku-ten",
-   "kind": "facility",
-   "title": "宇宙科学館で土木の科学展（〜2/7）無料",
-   "desc": "紙の橋づくりなど、見て・さわって学べる展示。月曜休館だよ。",
-   "date": "2026-12-13",
-   "area": "さいたま市浦和区",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135328.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-uchukan-doboku-ten.jpg",
-   "ai": true,
-   "added": "2026-12-13T10:55:00+09:00"
-  },
   {
    "id": "e-kawaguchi-kagakukan-nou-ten",
    "kind": "facility",
@@ -30,28 +17,15 @@
   {
    "id": "e-kawagoe-suijo-flea",
    "kind": "free",
-   "title": "川越水上公園のビッグフリマ（12/20・27）入場無料",
+   "title": "川越水上公園のビッグフリマ（12/27）入場無料",
    "desc": "家族で宝さがし気分。雨の日は中止、駐車場も広いよ。",
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "area": "川越市",
    "src": "いこーよ",
    "url": "https://iko-yo.net/events/605792",
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1766179/normal.jpg?1791225220",
    "ai": false,
    "added": "2026-12-18T08:10:00+09:00"
-  },
-  {
-   "id": "e-saidai-lantern-2026",
-   "kind": "free",
-   "title": "埼玉大学のランタンのイルミ（平日〜12/25）無料",
-   "desc": "大学の構内と前の公園がランタンの光に。17時〜19時半、土日はお休みだよ。",
-   "date": "2026-12-21",
-   "area": "さいたま市桜区",
-   "src": "ウォーカープラス",
-   "url": "https://www.walkerplus.com/event/ar0311e210630/",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/30/l2/210630_4.jpg",
-   "ai": false,
-   "added": "2026-12-19T08:05:00+09:00"
   },
   {
    "id": "e-kurashi-plaza-okane-1222",
@@ -390,21 +364,35 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-minna-app.jpg",
    "ai": true,
    "added": "2026-11-29T19:20:00+09:00"
+  },
+  {
+   "id": "e-railway-toretanzu-2026",
+   "kind": "facility",
+   "title": "鉄道博物館でとれたんず10周年フェス（〜1/11）",
+   "desc": "ヘッドマークの車両やキーワードラリーでステッカーがもらえるよ。参加無料（入館料は別）",
+   "date": "2026-12-22",
+   "area": "さいたま市大宮区",
+   "src": "鉄道博物館",
+   "url": "https://www.railway-museum.jp/",
+   "img": "https://www.railway-museum.jp/img/common/ogp_image.jpg",
+   "ai": false,
+   "added": "2026-12-22T07:55:00+09:00"
+  },
+  {
+   "id": "e-yoshikawaminami-marche-1226",
+   "kind": "mall",
+   "title": "イオンタウン吉川美南で冬休みマルシェ（12/26・27）",
+   "desc": "手づくり雑貨の販売や、ケーキライト作りなどのワークショップがあるよ",
+   "date": "2026-12-26",
+   "area": "吉川市",
+   "src": "イオンタウン吉川美南",
+   "url": "https://www.aeontown.co.jp/yoshikawaminami/event/detail/261219_4.html",
+   "img": "https://www.aeontown.co.jp/assets-common/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-22T07:56:00+09:00"
   }
  ],
  "shops": [
-  {
-   "id": "s-kura-urawa-corso",
-   "kind": "open",
-   "title": "くら寿司 浦和コルソ店がオープン（12/3）",
-   "desc": "浦和駅西口すぐの7階。ベビーカーOKでオムツ替え台もあるよ",
-   "date": "2026-12-03",
-   "src": "さいたま浦和大宮グルメなび",
-   "url": "https://saitama-omiya-urawa.blog.jp/1084596384",
-   "img": "https://livedoor.blogimg.jp/bbookk20112012-saitama/imgs/6/2/62c424aa-s.jpg",
-   "ai": false,
-   "added": "2026-12-21T19:30:00+09:00"
-  },
   {
    "id": "s-nenrinya-ecute-omiya",
    "kind": "event",
@@ -562,18 +550,6 @@
    "added": "2026-12-18T08:10:00+09:00"
   },
   {
-   "id": "s-tempura-shuhei-close",
-   "kind": "info",
-   "title": "東大宮の「天ぷら周平」が1/11で閉店",
-   "desc": "東大宮駅西口から歩いて8分。行きたい人はお早めにね。",
-   "date": "2027-01-11",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/tempura-shuhei-higashiomiya-close/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/IMG_6574-768x549.jpeg",
-   "ai": false,
-   "added": "2026-12-21T08:20:00+09:00"
-  },
-  {
    "id": "s-musaura-marche-0116",
    "kind": "event",
    "title": "むさうら駅前マルシェ（1/16・17）",
@@ -584,6 +560,30 @@
    "img": "https://livedoor.blogimg.jp/bbookk20112012-saitama/imgs/4/4/440cdcdc-s.jpg",
    "ai": false,
    "added": "2026-12-21T19:30:00+09:00"
+  },
+  {
+   "id": "s-chiikawa-sogo-omiya",
+   "kind": "event",
+   "title": "そごう大宮にちいかわのお店（〜1/12）",
+   "desc": "7階で期間限定のポップアップ。1会計でステッカー1枚、混むと整理券だよ",
+   "date": "2026-12-18",
+   "src": "そごう大宮店",
+   "url": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-22T07:55:00+09:00"
+  },
+  {
+   "id": "s-amarin-ecute-omiya-2027",
+   "kind": "event",
+   "title": "大宮駅で「あまりん」スイーツ22品（1/12〜）",
+   "desc": "埼玉のいちごあまりんのケーキや大福がエキュート大宮にそろうよ",
+   "date": "2027-01-12",
+   "src": "エキュート大宮",
+   "url": "https://www.ecute.jp/omiya",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-22T07:55:00+09:00"
   }
  ],
  "news": [
@@ -599,32 +599,6 @@
    "ai": true,
    "important": false,
    "added": "2026-11-12T19:30:00+09:00"
-  },
-  {
-   "id": "n-hitorioya-chugaku-shitaku",
-   "kind": "kosodate",
-   "title": "ひとり親家庭の中学入学に1万円の支度金",
-   "desc": "春に中学に入る子がいる、住民税非課税のひとり親家庭が対象だよ。",
-   "date": "2026-12-01",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135286.html",
-   "img": "",
-   "ai": false,
-   "important": false,
-   "added": "2026-12-21T08:20:00+09:00"
-  },
-  {
-   "id": "n-kawagoesen-illust-2027",
-   "kind": "kids",
-   "title": "川越線のこどもイラスト募集（〆2/5）",
-   "desc": "小学生以下が対象。最優秀賞は鉄道博物館のペア券つき",
-   "date": "2026-12-14",
-   "src": "さいたま市 報道発表",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135649.html",
-   "important": false,
-   "img": "",
-   "ai": false,
-   "added": "2026-12-21T19:30:00+09:00"
   },
   {
    "id": "n-hitorioya-kakei-0110",
@@ -767,6 +741,32 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-gakudo-niji-r9.jpg",
    "ai": true,
    "added": "2026-12-01T08:10:00+09:00"
+  },
+  {
+   "id": "n-madoguchi-jikan-0104",
+   "kind": "mama",
+   "title": "1/4から区役所の窓口は9時〜16時30分",
+   "desc": "1年間ためしに受付時間が短くなるよ。コンビニ交付やオンラインも使えるよ",
+   "date": "2027-01-04",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/007/014/020/p133609.html",
+   "important": true,
+   "img": "",
+   "ai": false,
+   "added": "2026-12-22T07:55:00+09:00"
+  },
+  {
+   "id": "n-mynaportal-shogai-1222",
+   "kind": "safety",
+   "title": "マイナポータルの一部が使えない状態（12/22）",
+   "desc": "一部の申請・照会ができないみたい。最新の状況は公式で確かめてね",
+   "date": "2026-12-22",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/915/017/p136035.html",
+   "important": false,
+   "img": "",
+   "ai": false,
+   "added": "2026-12-22T07:55:00+09:00"
   }
  ]
 }
