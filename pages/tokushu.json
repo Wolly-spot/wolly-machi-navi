@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T00:35:00+09:00",
+ "at": "2026-12-22T01:58:00+09:00",
  "list": [
   {
    "id": "suito",
@@ -41,11 +41,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "使えない"
       ],
       [
@@ -96,11 +96,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -150,11 +150,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "使えない"
       ],
       [
@@ -204,11 +204,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "使えない"
       ],
       [
@@ -258,11 +258,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "使えない"
       ],
       [
@@ -312,11 +312,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "使えない"
       ],
       [
@@ -367,11 +367,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -419,11 +419,11 @@
        "OK"
       ],
       [
-       "🫧 炭酸",
+       "🥤 炭酸",
        "入れないで（メーカーの注意）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "使えない"
       ],
       [
@@ -504,62 +504,11 @@
    "guide_t": "国のめやす",
    "items": [
     {
-     "name": "Ciela 防犯ブザー（Ciela-001）",
-     "maker": "Ciela",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0CW1QTK63",
-     "src_name": "",
-     "tags": [
-      "90dB",
-      "優良防犯ブザー"
-     ],
-     "spec": [
-      [
-       "🔊 音量",
-       "90dB"
-      ],
-      [
-       "🔋 電池",
-       "単4形×2（付属）"
-      ],
-      [
-       "⏳ 電池のもち",
-       "150分以上続けて鳴らせる"
-      ],
-      [
-       "👆 鳴らし方",
-       "引っ張るとピンが抜けて鳴る（ピンは本体から抜け落ちない）"
-      ],
-      [
-       "📍 GPS・見守り",
-       "なし"
-      ],
-      [
-       "⚖️ 重さ",
-       "60g"
-      ],
-      [
-       "✨ その他",
-       "電池が減ると『ピピピッ』＋LED点滅でお知らせ、全国防犯協会の優良防犯ブザー認定（2024年）と記載、ドライバー・反射シール・取り付けベルト付き、6色"
-      ],
-      [
-       "💴 値段",
-       "Amazon表示 ￥1,080（12/22）。メーカー公式ページは見つからず"
-      ]
-     ],
-     "rank": [
-      "Amazon セキュリティホーン・サイレン 6位（2026-12-22）"
-     ],
-     "fit": "電池切れが心配なおうちに（電池が減ると音と光で知らせる）",
-     "cap": "",
-     "no": "Amazon 6位"
-    },
-    {
      "name": "軽くて丈夫な防犯ブザー リアナティアラ（GS-7034）",
      "maker": "ソニック",
-     "img": "",
+     "img": "https://www.sonic-s.co.jp/wp/wp-content/uploads/2026/08/GS-7034-V1000px.jpg",
      "url": "https://www.sonic-s.co.jp/product/gs-7034/",
-     "src_name": "",
+     "src_name": "ソニック",
      "tags": [
       "91dB",
       "優良防犯ブザー"
@@ -608,9 +557,9 @@
     {
      "name": "プリンセス防犯ブザー パフューム（GE086）",
      "maker": "アスカ（アスミックス）",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0DP6R23RD",
-     "src_name": "",
+     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE086P_A.jpg",
+     "url": "https://www.asmix.co.jp/iteminfo/ge086p/",
+     "src_name": "アスカ（アスミックス）",
      "tags": [
       "85dB"
      ],
@@ -658,9 +607,9 @@
     {
      "name": "防犯ブザー ポンポン（GE084）",
      "maker": "アスカ（アスミックス）",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0CLL9YHVR",
-     "src_name": "",
+     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE084P_A.jpg",
+     "url": "https://www.asmix.co.jp/iteminfo/ge084p/",
+     "src_name": "アスカ（アスミックス）",
      "tags": [
       "85dB"
      ],
@@ -767,9 +716,9 @@
     {
      "name": "カラビナ型 防犯ブザー カラビーナ（EBB1511）",
      "maker": "レイメイ藤井",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0HPSM1RG1",
-     "src_name": "",
+     "img": "https://www.raymay-store.jp/upload/save_image/items/EBB1511/img01.jpg",
+     "url": "https://www.raymay-store.jp/products/detail/718",
+     "src_name": "レイメイ藤井",
      "tags": [],
      "spec": [
       [
@@ -878,9 +827,9 @@
     {
      "name": "ラク軽弁当箱 L 720ml（XPM5）",
      "maker": "スケーター",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B084T6J6YT",
-     "src_name": "",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/xpm5_black.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307496288/",
+     "src_name": "スケーター",
      "tags": [
       "720ml",
       "1段",
@@ -901,7 +850,7 @@
        "OK"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -944,7 +893,7 @@
        "フタを外してOK"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "全パーツOK"
       ],
       [
@@ -966,9 +915,9 @@
     {
      "name": "弁当箱 530ml 1段 汁漏れしにくい4点ロック（PFLB6AG）",
      "maker": "スケーター",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B09SG418WZ",
-     "src_name": "",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/20_63379-9-pflb6ag.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307633799/",
+     "src_name": "スケーター",
      "tags": [
       "530ml",
       "1段",
@@ -990,7 +939,7 @@
        "OK"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -1016,9 +965,9 @@
     {
      "name": "弁当箱 ライスボーイ 700ml",
      "maker": "シービージャパン",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0CJTJ4WKM",
-     "src_name": "",
+     "img": "https://cb-j.com/products_data/pro_image/006-45/01.jpg",
+     "url": "https://cb-j.com/products/006-45/",
+     "src_name": "シービージャパン",
      "tags": [
       "700ml",
       "1段（仕切り固定）",
@@ -1039,7 +988,7 @@
        "フタを外してOK"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -1065,9 +1014,9 @@
     {
      "name": "弁当箱 ふわっと盛れる 850ml パッキン一体型 4点ロック（PALT9AG）",
      "maker": "スケーター",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B09364QYDB",
-     "src_name": "",
+     "img": "https://www.skater-onlineshop.com/img/goods/1/palt9__p2.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307521591/",
+     "src_name": "スケーター",
      "tags": [
       "850ml",
       "1段",
@@ -1088,7 +1037,7 @@
        "Amazon掲載に明記なし"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -1114,9 +1063,9 @@
     {
      "name": "お弁当箱 子供用 450ml ふわっと盛れるドーム型ふた パンどろぼう（RBF3ANAG）",
      "maker": "スケーター",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0C93WQG59",
-     "src_name": "",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/rbf3anag_64693_01__p.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307646935/",
+     "src_name": "スケーター",
      "tags": [
       "450ml",
       "1段",
@@ -1137,7 +1086,7 @@
        "フタを外してOK"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -1164,9 +1113,9 @@
     {
      "name": "アンパンマン 抗菌 ロック式 おべんとう箱 280mL",
      "maker": "レック",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0CWV6KCKS",
-     "src_name": "",
+     "img": "https://lecinc.itembox.cloud/product/021/000000002154/000000002154-01.jpg?size=l&w=ODAw&t=20240220161954",
+     "url": "https://www.lec-online.com/c/03babykids/4903320163942",
+     "src_name": "レック",
      "tags": [
       "280ml",
       "1段",
@@ -1188,7 +1137,7 @@
        "OK（商品名に記載）"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
@@ -1214,9 +1163,9 @@
     {
      "name": "子供用 ランチボックス 360ml ディズニープリンセス（QAF2BA）",
      "maker": "スケーター",
-     "img": "",
-     "url": "https://www.amazon.co.jp/dp/B0FSK91SJ6",
-     "src_name": "",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/qaf2ba_75224_01__pri.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307752247/",
+     "src_name": "スケーター",
      "tags": [
       "360ml",
       "1段",
@@ -1236,7 +1185,7 @@
        "Amazonの掲載に記載なし"
       ],
       [
-       "🫧 食洗機",
+       "🧽 食洗機",
        "OK"
       ],
       [
