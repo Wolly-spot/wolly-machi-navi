@@ -9,7 +9,9 @@
    "src": "バンダイ キャンディ公式",
    "url": "https://www.bandai.co.jp/candy/products/2026/4570117933547000.html",
    "img": "https://www.bandai.co.jp/candy/published/bnc_files/product/xnk/000000499270G4uesskXk3RZZpsunWUBPOgP4WiLDfxT0xnk.jpg",
-   "date": "2026-12-21"
+   "date": "2026-12-21",
+   "where": "全国のスーパーなどのお菓子売り場",
+   "price": "270円（税込・メーカーのめやす）"
   },
   {
    "t": "クランキーのファミマパン",
@@ -19,7 +21,9 @@
    "src": "PR TIMES（ファミリーマート）",
    "url": "https://prtimes.jp/main/html/rd/p/000002672.000046210.html",
    "img": "https://prcdn.freetls.fastly.net/release_image/46210/2672/46210-2672-48ec79ee5f196c276b38f2fa001b3bdc-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=1200&height=630",
-   "date": "2026-12-15"
+   "date": "2026-12-15",
+   "where": "全国のファミリーマート（一部地域をのぞく）",
+   "price": "198円〜228円（税込）"
   },
   {
    "t": "ちいかわウエットティシュケース",
@@ -29,7 +33,9 @@
    "src": "PR TIMES（レック）",
    "url": "https://prtimes.jp/main/html/rd/p/000000057.000173565.html",
    "img": "https://prcdn.freetls.fastly.net/release_image/173565/57/173565-57-42f366e7aa861541806ba8e8bd160c1c-1000x1000.jpg?format=jpeg&auto=webp&fit=bounds&width=1200&height=630",
-   "date": ""
+   "date": "",
+   "where": "",
+   "price": ""
   },
   {
    "t": "キリのクリームチーズアイス",
@@ -39,7 +45,9 @@
    "src": "PR TIMES（ベル ジャポン）",
    "url": "https://prtimes.jp/main/html/rd/p/000000070.000027986.html",
    "img": "https://prcdn.freetls.fastly.net/release_image/27986/70/27986-70-91f2a772243615b44e0f059c7cb3cedb-1056x406.png?format=jpeg&auto=webp&fit=bounds&width=1200&height=630",
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "where": "全国のお店（12月22日発売）",
+   "price": "216円（税込・メーカーのめやす）"
   },
   {
    "t": "ローソン ゴディバ監修",
@@ -49,7 +57,9 @@
    "src": "ローソン公式",
    "url": "https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html",
    "img": "https://www.lawson.co.jp/lab/uchicafe/art/__icsFiles/afieldfile/2026/11/25/20261201_uc_godiva_f_2_1.jpg",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "where": "ローソン（一部の店をのぞく）",
+   "price": "108円〜994円（税込・商品による）"
   },
   {
    "t": "コージー ディズニー新春袋",
@@ -59,7 +69,9 @@
    "src": "PR TIMES（銀座コージーコーナー）",
    "url": "https://prtimes.jp/main/html/rd/p/000001489.000004367.html",
    "img": "https://prcdn.freetls.fastly.net/release_image/4367/1489/4367-1489-0ec7b2dec2762603d83f638fbc51a3ef-1800x1388.jpg?format=jpeg&auto=webp&fit=bounds&width=1200&height=630",
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "where": "コージーコーナーの店・通販",
+   "price": "1,080円（税込）"
   }
  ]
 }
