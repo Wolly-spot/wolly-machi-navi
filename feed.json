@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T07:56:00+09:00",
+ "updatedAt": "2026-12-22T19:20:00+09:00",
  "events": [
   {
    "id": "e-kawaguchi-kagakukan-nou-ten",
@@ -13,19 +13,6 @@
    "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/00/l2/625600.jpg",
    "ai": false,
    "added": "2026-12-19T08:05:00+09:00"
-  },
-  {
-   "id": "e-kawagoe-suijo-flea",
-   "kind": "free",
-   "title": "川越水上公園のビッグフリマ（12/27）入場無料",
-   "desc": "家族で宝さがし気分。雨の日は中止、駐車場も広いよ。",
-   "date": "2026-12-27",
-   "area": "川越市",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/605792",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1766179/normal.jpg?1791225220",
-   "ai": false,
-   "added": "2026-12-18T08:10:00+09:00"
   },
   {
    "id": "e-kurashi-plaza-okane-1222",
@@ -65,6 +52,32 @@
    "img": "https://www.pref.saitama.lg.jp/shared/images/sns/logo.png",
    "ai": false,
    "added": "2026-12-21T19:30:00+09:00"
+  },
+  {
+   "id": "e-railway-toretanzu-2026",
+   "kind": "facility",
+   "title": "鉄道博物館でとれたんず10周年フェス（〜1/11）",
+   "desc": "ヘッドマークの車両やキーワードラリーでステッカーがもらえるよ。参加無料（入館料は別）",
+   "date": "2026-12-22",
+   "area": "さいたま市大宮区",
+   "src": "鉄道博物館",
+   "url": "https://www.railway-museum.jp/",
+   "img": "https://www.railway-museum.jp/img/common/ogp_image.jpg",
+   "ai": false,
+   "added": "2026-12-22T07:55:00+09:00"
+  },
+  {
+   "id": "e-uchu-doboku-ten",
+   "kind": "facility",
+   "title": "宇宙科学館で土木の科学展 ラジコン重機も（〜2/7）無料",
+   "desc": "紙で橋づくり、重機に乗って写真も撮れるよ。土日は整理券。",
+   "date": "2026-12-22",
+   "area": "さいたま市浦和区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135328.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-uchu-doboku-ten.jpg",
+   "ai": true,
+   "added": "2026-12-22T19:20:00+09:00"
   },
   {
    "id": "e-mallage-mellchan-1223",
@@ -171,6 +184,32 @@
    "added": "2026-12-21T19:30:00+09:00"
   },
   {
+   "id": "e-yoshikawaminami-marche-1226",
+   "kind": "mall",
+   "title": "イオンタウン吉川美南で冬休みマルシェ（12/26・27）",
+   "desc": "手づくり雑貨の販売や、ケーキライト作りなどのワークショップがあるよ",
+   "date": "2026-12-26",
+   "area": "吉川市",
+   "src": "イオンタウン吉川美南",
+   "url": "https://www.aeontown.co.jp/yoshikawaminami/event/detail/261219_4.html",
+   "img": "https://www.aeontown.co.jp/assets-common/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-22T07:56:00+09:00"
+  },
+  {
+   "id": "e-kawagoe-suijo-flea",
+   "kind": "free",
+   "title": "川越水上公園のビッグフリマ（12/27）入場無料",
+   "desc": "家族で宝さがし気分。雨の日は中止、駐車場も広いよ。",
+   "date": "2026-12-27",
+   "area": "川越市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/605792",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1766179/normal.jpg?1791225220",
+   "ai": false,
+   "added": "2026-12-18T08:10:00+09:00"
+  },
+  {
    "id": "e-higashiomiya-magic-2026",
    "kind": "kids",
    "title": "東大宮で冬休みマジック教室（12/27）",
@@ -260,6 +299,19 @@
    "img": "https://image-cdn.aeonmall.jp/uploads/948629e6-9d0c-4297-8ed8-a460c7384b51.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
    "ai": false,
    "added": "2026-12-21T08:20:00+09:00"
+  },
+  {
+   "id": "e-nisshin-mochitsuki-0101",
+   "kind": "kids",
+   "title": "日進神社で新年の餅つき踊り（1/1 0時〜）無料",
+   "desc": "市の無形民俗文化財。年明けにリズムよく餅をつくよ。駐車場なし。",
+   "date": "2027-01-01",
+   "area": "さいたま市北区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135637.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-22T19:20:00+09:00"
   },
   {
    "id": "e-rekimin-oshogatsu-2027",
@@ -353,6 +405,19 @@
    "added": "2026-12-21T19:30:00+09:00"
   },
   {
+   "id": "e-unicus-kamisato-kakizome-0103",
+   "kind": "mall",
+   "title": "ウニクス上里で新春の書き初め大会（1/3）無料",
+   "desc": "2階の本屋さんで12時〜15時。お正月に親子で書き初めしよう。",
+   "date": "2027-01-03",
+   "area": "上里町",
+   "src": "ウニクス上里",
+   "url": "https://www.unicus-sc.jp/kamisato/event/",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-22T19:20:00+09:00"
+  },
+  {
    "id": "e-minna-app-yonyon",
    "kind": "point",
    "title": "みんなのアプリで最大4万pt当たる（〜1/15）",
@@ -364,32 +429,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-minna-app.jpg",
    "ai": true,
    "added": "2026-11-29T19:20:00+09:00"
-  },
-  {
-   "id": "e-railway-toretanzu-2026",
-   "kind": "facility",
-   "title": "鉄道博物館でとれたんず10周年フェス（〜1/11）",
-   "desc": "ヘッドマークの車両やキーワードラリーでステッカーがもらえるよ。参加無料（入館料は別）",
-   "date": "2026-12-22",
-   "area": "さいたま市大宮区",
-   "src": "鉄道博物館",
-   "url": "https://www.railway-museum.jp/",
-   "img": "https://www.railway-museum.jp/img/common/ogp_image.jpg",
-   "ai": false,
-   "added": "2026-12-22T07:55:00+09:00"
-  },
-  {
-   "id": "e-yoshikawaminami-marche-1226",
-   "kind": "mall",
-   "title": "イオンタウン吉川美南で冬休みマルシェ（12/26・27）",
-   "desc": "手づくり雑貨の販売や、ケーキライト作りなどのワークショップがあるよ",
-   "date": "2026-12-26",
-   "area": "吉川市",
-   "src": "イオンタウン吉川美南",
-   "url": "https://www.aeontown.co.jp/yoshikawaminami/event/detail/261219_4.html",
-   "img": "https://www.aeontown.co.jp/assets-common/images/ogp.png",
-   "ai": false,
-   "added": "2026-12-22T07:56:00+09:00"
   }
  ],
  "shops": [
