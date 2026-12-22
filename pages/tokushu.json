@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T10:48:00+09:00",
+ "at": "2026-12-22T12:22:00+09:00",
  "list": [
   {
    "id": "suito",
@@ -91,6 +91,10 @@
       "date": "2026-08",
       "feature": "カラーを一新（パステル色を追加、全12色）",
       "src": "https://www.thermos.jp/info/pdf/20260803161839.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HC1X7Z16",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JNL-S501/"
      }
     },
     {
@@ -166,7 +170,11 @@
        "ストラップが汚れやすいとの声も"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CTMHLWQF",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FJS-1000F/"
+     }
     },
     {
      "name": "真空断熱スポーツボトル FJU-1001",
@@ -247,6 +255,10 @@
       "date": "2026-02",
       "feature": "新色（ペールミント・グレーネイビー）と2.0Lが追加",
       "src": "https://www.thermos.jp/info/pdf/20260203132212.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GKDWSG68",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FJU-1001/"
      }
     },
     {
@@ -323,7 +335,11 @@
        "値段は少し高めという声"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DTY13ZCZ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FJJ-602WF/"
+     }
     },
     {
      "name": "ステンレスマグ SM-VB60",
@@ -378,7 +394,9 @@
      "fit": "高学年で量を多めに持ちたい子に（600ml・0.72L/0.95Lも選べる・別売の子ども向けショルダーカバーあり）",
      "cap": "600ml",
      "no": "Amazon 14位",
-     "cats": [],
+     "cats": [
+      "kinou"
+     ],
      "age": [
       "high",
       "jhs"
@@ -396,7 +414,86 @@
        "飲み口は外して洗う部品あり"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CQTNQJNJ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SM-VB60/"
+     }
+    },
+    {
+     "name": "AQUAGE ダイレクトスポーツボトル ADBT-Q1004",
+     "maker": "アトラス",
+     "img": "https://makeshop-multi-images.akamaized.net/atlasonline/itemimages/000000001168_ARhEP5e.jpg",
+     "url": "https://www.atlasonline.jp/view/item/000000001168",
+     "src_name": "アトラス",
+     "tags": [
+      "1000ml",
+      "直飲み",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "480g"
+      ],
+      [
+       "💴 値段",
+       "2,298円（税込・公式オンラインショップ）"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 14位（商品ページ〔ライトグリーン〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "部活の1Lも全部食洗機で洗いたい家に。お手ごろ",
+     "cap": "1000ml",
+     "no": "Amazon 14位",
+     "cats": [
+      "bukatsu",
+      "kinou"
+     ],
+     "age": [
+      "low",
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 173,
+      "url": "https://www.amazon.co.jp/dp/B0GXBB7BJM",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）",
+      "points": [
+       "食洗機OKの水筒がうれしい",
+       "手ごろな値段で品質も十分",
+       "本体がペコペコする声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GXBB7BJM",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B9%20ADBT-Q1004/"
+     }
     },
     {
      "name": "真空断熱ケータイマグ JNR-504G",
@@ -471,7 +568,169 @@
        "パッキンのすき間が洗いにくい"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FKRVLNY1",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JNR-504G/"
+     }
+    },
+    {
+     "name": "真空断熱ストローボトル FJV-400F",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_fjv-00f.jpg",
+     "url": "https://www.thermos.jp/product/series/fjv-00f.html",
+     "src_name": "サーモス",
+     "tags": [
+      "410ml",
+      "保冷専用",
+      "ストロー",
+      "炭酸NG",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "410ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "ストロー"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "200g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 44位（商品ページ〔ブルー〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "ストローで飲みたい小さな子に。軽くて食洗機OK",
+     "cap": "410ml",
+     "no": "Amazon 44位",
+     "cats": [
+      "juku",
+      "kinou"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 361,
+      "url": "https://www.amazon.co.jp/dp/B0DV53QFCB",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）",
+      "points": [
+       "2歳でも自分で開け閉めできた",
+       "軽くて部品が少なく洗いやすい",
+       "カバーが薄めという声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DV53QFCB",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FJV-400F/"
+     }
+    },
+    {
+     "name": "スポーツマグ AKD-RS101",
+     "maker": "ピーコック",
+     "img": "https://cdn.shopify.com/s/files/1/0729/0850/5312/files/AKD-RS101_BD.jpg",
+     "url": "https://www.the-peacock.co.jp/products/akd-rs101",
+     "src_name": "ピーコック",
+     "tags": [
+      "1000ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "510g"
+      ],
+      [
+       "💴 値段",
+       "4,378円（税込・公式オンラインショップ）"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 3,045位（商品ページ〔マットブラック〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "冬の部活で温かい飲み物も入れたい子に（保温もOKの1L）",
+     "cap": "1000ml",
+     "no": "Amazon 045位",
+     "cats": [
+      "bukatsu"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 32,
+      "url": "https://www.amazon.co.jp/dp/B0BYMY4Q98",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）",
+      "points": [
+       "氷が24時間残る保冷力",
+       "スポドリOKで底カバー付き",
+       "ストラップの金具が壊れた声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BYMY4Q98",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%94%E3%83%BC%E3%82%B3%E3%83%83%E3%82%AF%20AKD-RS101/"
+     }
     },
     {
      "name": "ステンレスマグ SM-UA48",
@@ -526,7 +785,10 @@
      "fit": "はじめての水筒に。小さな手でも開けやすいボタンとロック、飲み口がこぼれにくい（園児向け）",
      "cap": "480ml",
      "no": "Amazon 52位",
-     "cats": [],
+     "cats": [
+      "juku",
+      "kinou"
+     ],
      "age": [
       "youji"
      ],
@@ -543,7 +805,171 @@
        "食洗機は使えないので注意"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09QKS3YD6",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SM-UA48/"
+     }
+    },
+    {
+     "name": "真空断熱ケータイマグ JPC-550",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_jpc-00.jpg",
+     "url": "https://www.thermos.jp/product/series/jpc-00.html",
+     "src_name": "サーモス",
+     "tags": [
+      "550ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK",
+      "炭酸NG",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "550ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "200g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 53位（商品ページ〔フォギーブルー〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "全部の部品を食洗機に入れたい家の中高生に",
+     "cap": "550ml",
+     "no": "Amazon 53位",
+     "cats": [
+      "kinou"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 157,
+      "url": "https://www.amazon.co.jp/dp/B0FKGSL1QM",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）。大人の使用のレビューが多い",
+      "points": [
+       "飲み口が外せて洗いやすい",
+       "保温力が高いという声",
+       "学校用のコンパクトさが好評"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FKGSL1QM",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JPC-550/"
+     }
+    },
+    {
+     "name": "ステンレスマグ SM-MT35",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/ogp_sm-mt.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/sm-mt/",
+     "src_name": "象印",
+     "tags": [
+      "350ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "350ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "160g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 73位（商品ページ〔ブライトホワイト〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "小さめのバッグで塾に通う子に。160gで全部食洗機OK",
+     "cap": "350ml",
+     "no": "Amazon 73位",
+     "cats": [
+      "juku",
+      "kinou"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 14,
+      "url": "https://www.amazon.co.jp/dp/B0HBG8P1HH",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）。大人の使用のレビュー",
+      "points": [
+       "洗う部品が少なく楽",
+       "荷物にならないサイズ",
+       "閉めるとカチャカチャ鳴る声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HBG8P1HH",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SM-MT35/"
+     }
     },
     {
      "name": "真空断熱キッズケータイマグ JPF-500",
@@ -618,7 +1044,88 @@
        "底がへこみやすいとの声"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0G4KZ9FQZ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JPF-500/"
+     }
+    },
+    {
+     "name": "ステンレスボトル 2WAY SC-ZT45",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/ogp_sc-zt.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/sc-zt/",
+     "src_name": "象印",
+     "tags": [
+      "450ml",
+      "保温保冷",
+      "2way",
+      "炭酸NG"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "450ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "2way"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "310g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 1,080位（商品ページ〔レッド〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "園でコップ飲みを始める子に。ストローにも付けかえOK",
+     "cap": "450ml",
+     "no": "Amazon 080位",
+     "cats": [
+      "kinou"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 762,
+      "url": "https://www.amazon.co.jp/dp/B01BTX8DIC",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）",
+      "points": [
+       "ストロー→コップと長く使える",
+       "分解して隅々まで洗える",
+       "3歳だと開けにくい声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B01BTX8DIC",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SC-ZT45/"
+     }
     },
     {
      "name": "キッズマグ SM-WN48",
@@ -674,7 +1181,8 @@
      "cap": "480ml",
      "no": "Amazon 86位",
      "cats": [
-      "juku"
+      "juku",
+      "new"
      ],
      "age": [
       "low"
@@ -692,7 +1200,95 @@
        "480mlは少し中途半端との声"
       ]
      },
-     "newf": null
+     "newf": {
+      "date": "2025-12",
+      "feature": "ゲーム・スポーツ・恐竜などの柄の子ども向けシームレスせんマグ",
+      "src": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/sd-be/"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0G1M95VRK",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SM-WN48/"
+     }
+    },
+    {
+     "name": "ステンレスマグ SU-FA30",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/ogp_su-fa.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/su-fa/",
+     "src_name": "象印",
+     "tags": [
+      "300ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "300ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "150g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 104位（商品ページ〔ミスティグレー〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "1〜2時間の習い事に、ひと口サイズを持たせたい子に",
+     "cap": "300ml",
+     "no": "Amazon 104位",
+     "cats": [
+      "juku",
+      "kinou"
+     ],
+     "age": [
+      "low",
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 5.0,
+      "count": 6,
+      "url": "https://www.amazon.co.jp/dp/B0HBGXXC9K",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（2件）。大人の使用のレビュー",
+      "points": [
+       "細いのに量がちゃんと入る",
+       "保温力が高いという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HBGXXC9K",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SU-FA30/"
+     }
     },
     {
      "name": "真空断熱ボトル MTA-A050",
@@ -748,7 +1344,10 @@
      "fit": "お出かけが多い子に。ポーチにポケットがあり、ばんそうこうやティッシュが入る（ハンドル付き）",
      "cap": "500ml",
      "no": "Amazon 123位",
-     "cats": [],
+     "cats": [
+      "juku",
+      "kinou"
+     ],
      "age": [
       "youji",
       "low"
@@ -766,7 +1365,11 @@
        "ロックの部品が割れたとの声"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BGX1WJ2J",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MTA-A050/"
+     }
     },
     {
      "name": "真空断熱ケータイマグ JPJ-400",
@@ -848,6 +1451,10 @@
       "date": "2026-08",
       "feature": "スリム型に「セラクリーンコート」とキャリーループ",
       "src": "https://www.thermos.jp/info/pdf/20260803161839.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HC1SD635",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JPJ-400/"
      }
     },
     {
@@ -906,7 +1513,8 @@
      "no": "Amazon 167位",
      "cats": [
       "new",
-      "kinou"
+      "kinou",
+      "juku"
      ],
      "age": [
       "youji",
@@ -929,6 +1537,394 @@
       "date": "2026-02",
       "feature": "MTA-Aの後継。直飲み＋コップの2WAYになり、パッキン一体キャップに",
       "src": "https://www.zaikei.co.jp/releases/3291614/"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GXRRG7LY",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MTA-Q050/"
+     }
+    },
+    {
+     "name": "ステンレス クールボトル SQ-DB30A（アンパンマン）",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/SQ-DB30A_ogp.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/sq-dba/",
+     "src_name": "象印",
+     "tags": [
+      "320ml",
+      "保冷専用",
+      "ストロー",
+      "炭酸NG"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "320ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "ストロー"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "190g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 172位（商品ページ〔アンパンマン〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "ストローを覚えたての1〜4歳さんに。両手でつかめる",
+     "cap": "320ml",
+     "no": "Amazon 172位",
+     "cats": [
+      "kinou"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 30,
+      "url": "https://www.amazon.co.jp/dp/B0DQPYJWGT",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）。順位はST-ZH45Aのページと同じ表示（同じ親商品の順位の可能性）",
+      "points": [
+       "2歳でも自分で開け閉めできる",
+       "グリップ付きで持ちやすい",
+       "ストローが外しにくい声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DQPYJWGT",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SQ-DB30A/"
+     }
+    },
+    {
+     "name": "ステンレス クールボトル ST-ZH45A（アンパンマン）",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/83356ef82dee34810087509ff226c4e5d37221e7.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/st-zha/",
+     "src_name": "象印",
+     "tags": [
+      "450ml",
+      "保冷専用",
+      "ストロー"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "450ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "ストロー"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "310g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 172位（商品ページ〔アンパンマン〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "通園で毎日ストロー水筒を使う子に（450ml）",
+     "cap": "450ml",
+     "no": "Amazon 172位",
+     "cats": [
+      "juku",
+      "kinou"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 195,
+      "url": "https://www.amazon.co.jp/dp/B084TFTRZD",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）",
+      "points": [
+       "ストローがしまえて安心",
+       "園児が喜んで毎日持っていく",
+       "2歳だと開けるのが固い声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B084TFTRZD",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20ST-ZH45A/"
+     }
+    },
+    {
+     "name": "食洗機対応 直飲みプラワンタッチボトル PSB5SAN（ティニピン）",
+     "maker": "スケーター",
+     "img": "https://prcdn.freetls.fastly.net/release_image/84027/142/84027-142-cae16d218c104c1c3721dd5296caafff-1512x1512.jpg",
+     "url": "https://prtimes.jp/main/html/rd/p/000000142.000084027.html",
+     "src_name": "スケーター",
+     "tags": [
+      "480ml",
+      "直飲み",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "480ml"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "💴 値段",
+       "1,870円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 267位（商品ページ〔ティニピン〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "近所の習い事に、軽いプラの直飲みで十分な子に",
+     "cap": "480ml",
+     "no": "Amazon 267位",
+     "cats": [
+      "juku",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 5.0,
+      "count": 3,
+      "url": "https://www.amazon.co.jp/dp/B0GWZQDQ62",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（2件）",
+      "points": [
+       "飲みやすいと子どもに好評",
+       "好きなキャラで大喜び"
+      ]
+     },
+     "newf": {
+      "date": "2026-04",
+      "feature": "ティニピン柄の食洗機対応プラ直飲みボトル",
+      "src": "https://prtimes.jp/main/html/rd/p/000000142.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GWZQDQ62",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PSB5SAN/"
+     }
+    },
+    {
+     "name": "ステンレス クールボトル SD-BX20（ミズノ）",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/68288f42f0ac45655607f65c9dfd853b84a18d03.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/sd-bx/",
+     "src_name": "象印",
+     "tags": [
+      "2060ml",
+      "保冷専用",
+      "直飲み",
+      "スポドリOK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "2060ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "900g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 292位（商品ページ〔ブラック〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "ミズノのロゴで気分を上げたい部活の子に（2L）",
+     "cap": "2060ml",
+     "no": "Amazon 292位",
+     "cats": [
+      "bukatsu"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 1907,
+      "url": "https://www.amazon.co.jp/dp/B079M3GTZZ",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）。件数・レビューはSD-BE20とまとめた表示",
+      "points": [
+       "2Lでも思ったより軽い",
+       "氷が長く残る保冷力",
+       "部活の子がかっこいいと喜ぶ"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B079M3GTZZ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SD-BX20/"
+     }
+    },
+    {
+     "name": "真空断熱ボトル サハラ MME-F100",
+     "maker": "タイガー",
+     "img": "https://www.tiger-corporation.com/wp-content/uploads/2022/10/item_mme_f_120-a60d15fb47ef9b4614d56a33307d6ff2.jpg",
+     "url": "https://www.tiger-corporation.com/ja/jpn/product/vacuum-insulated-products/mme-f/",
+     "src_name": "タイガー",
+     "tags": [
+      "1000ml",
+      "保冷専用",
+      "直飲み",
+      "スポドリOK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "500g"
+      ],
+      [
+       "💴 値段",
+       "8,800円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 1,293位（商品ページ〔ブラック〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "片手で開けてすぐ飲みたい部活の子に（オートロック付き）",
+     "cap": "1000ml",
+     "no": "Amazon 293位",
+     "cats": [
+      "bukatsu"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 7842,
+      "url": "https://www.amazon.co.jp/dp/B0842VLNPW",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）",
+      "points": [
+       "手が入るほど広口で洗いやすい",
+       "大きい氷も入ってよく冷える",
+       "フタのパッキンが外れやすい声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0842VLNPW",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MME-F100/"
      }
     },
     {
@@ -1009,6 +2005,10 @@
       "date": "2026-07",
       "feature": "子ども向け直飲みボトル。大きなロックリングと食洗機対応",
       "src": "https://prtimes.jp/main/html/rd/p/000000024.000182790.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0H4LMZ5XT",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B9%20ARKD-651/"
      }
     },
     {
@@ -1056,7 +2056,8 @@
      "no": "Amazon 466位",
      "cats": [
       "new",
-      "kinou"
+      "kinou",
+      "juku"
      ],
      "age": [
       "youji"
@@ -1078,6 +2079,308 @@
       "date": "2026-01",
       "feature": "ストローと直飲みを付けかえられる新しい2WAY",
       "src": "https://prtimes.jp/main/html/rd/p/000000088.000073895.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0G5P8RJYV",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%94%E3%83%BC%E3%82%B3%E3%83%83%E3%82%AF%20APD-W50/"
+     }
+    },
+    {
+     "name": "真空断熱スポーツボトル FJI-1001",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_fji-01.jpg",
+     "url": "https://www.thermos.jp/product/series/fji-01.html",
+     "src_name": "サーモス",
+     "tags": [
+      "1000ml",
+      "保冷専用",
+      "直飲み",
+      "スポドリOK",
+      "炭酸NG"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "500g"
+      ],
+      [
+       "💴 値段",
+       "4,950円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 814位（商品ページ〔ブラックグレー〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "部活で毎日ガシガシ使う子に（1L・ロックリング付き）",
+     "cap": "1000ml",
+     "no": "Amazon 814位",
+     "cats": [
+      "bukatsu"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 166,
+      "url": "https://www.amazon.co.jp/dp/B0BYZCVFKB",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）",
+      "points": [
+       "サッカーで使えて丈夫",
+       "朝の氷が夜まで残る保冷力",
+       "口が広めで洗いやすい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BYZCVFKB",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FJI-1001/"
+     }
+    },
+    {
+     "name": "ステンレスボトル 2WAYタイプ（ストロー＆コップ）ASK-W41",
+     "maker": "ピーコック",
+     "img": "https://prcdn.freetls.fastly.net/release_image/73895/88/73895-88-91edb499bd7b9f25f5c78a91058575bd-2129x1336.jpg",
+     "url": "https://www.the-peacock.co.jp/blogs/feature/kidsbottle-2way",
+     "src_name": "ピーコック",
+     "tags": [
+      "400ml",
+      "保温保冷",
+      "2way"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "400ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "2way"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 872位（商品ページ〔ウミ〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "ストローから始めて、園でコップに切りかえたい子に",
+     "cap": "400ml",
+     "no": "Amazon 872位",
+     "cats": [
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 15,
+      "url": "https://www.amazon.co.jp/dp/B0G63739VH",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（3件）",
+      "points": [
+       "ストロー→コップの園の指定に合う",
+       "色がかわいく人とかぶらない",
+       "パッキンのずれで漏れる声"
+      ]
+     },
+     "newf": {
+      "date": "2026-01",
+      "feature": "人気のASK-W40を同じ仕様のまま柄を一新",
+      "src": "https://prtimes.jp/main/html/rd/p/000000088.000073895.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0G63739VH",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%94%E3%83%BC%E3%82%B3%E3%83%83%E3%82%AF%20ASK-W41/"
+     }
+    },
+    {
+     "name": "スクールボトル AJF-F81",
+     "maker": "ピーコック",
+     "img": "https://cdn.shopify.com/s/files/1/0729/0850/5312/files/AJF-F81_purple_7e62d6c0-6f96-4acf-982c-db0773b98ce0.jpg",
+     "url": "https://www.the-peacock.co.jp/products/ajf-f81",
+     "src_name": "ピーコック",
+     "tags": [
+      "800ml",
+      "直飲み",
+      "スポドリOK",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "800ml"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "480g"
+      ],
+      [
+       "💴 値段",
+       "5,478円（税込・公式オンラインショップ）"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 1,949位（商品ページ〔ダークネイビー〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "手を入れて洗いたい家に。広口67mmの通学用",
+     "cap": "800ml",
+     "no": "Amazon 949位",
+     "cats": [
+      "kinou"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 5,
+      "url": "https://www.amazon.co.jp/dp/B0DY16CCFV",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（1件）",
+      "points": [
+       "大きい氷も入れやすい",
+       "パッキンが外れやすい声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DY16CCFV",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%94%E3%83%BC%E3%82%B3%E3%83%83%E3%82%AF%20AJF-F81/"
+     }
+    },
+    {
+     "name": "真空断熱ボトル（保冷専用）MTA-B100",
+     "maker": "タイガー",
+     "img": "https://www.tiger-corporation.com/wp-content/uploads/2023/01/mta-b_ogp-85aec97ec47f0c24233258e74db1891b.jpg",
+     "url": "https://www.tiger-corporation.com/ja/jpn/product/vacuum-insulated-products/mta-b/",
+     "src_name": "タイガー",
+     "tags": [
+      "1000ml",
+      "保冷専用",
+      "スポドリOK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "460g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 水筒・マグボトル 2,976位（商品ページ〔ブラック〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "ハンドルで持ち歩きやすい1Lがほしい部活の子に",
+     "cap": "1000ml",
+     "no": "Amazon 976位",
+     "cats": [
+      "bukatsu"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.9,
+      "count": 17,
+      "url": "https://www.amazon.co.jp/dp/B0BSNKV54P",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（6件）",
+      "points": [
+       "ハンドルで持ち運びが楽",
+       "口が大きく氷が入る",
+       "通勤バッグには大きい声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BSNKV54P",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MTA-B100/"
      }
     },
     {
@@ -1135,7 +2438,8 @@
      "cap": "1000ml",
      "no": "",
      "cats": [
-      "bukatsu"
+      "bukatsu",
+      "kinou"
      ],
      "age": [
       "high",
@@ -1154,7 +2458,11 @@
        "太めで片手だと重いとの声"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0F4KB6NG2",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MTA-H100/"
+     }
     },
     {
      "name": "クールボトル SD-HB10",
@@ -1230,7 +2538,1087 @@
        "ストラップの付け外しにコツ"
       ]
      },
-     "newf": null
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CQTP38LL",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SD-HB10/"
+     }
+    },
+    {
+     "name": "真空断熱ストローボトル FKA-500",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_fka-00.jpg",
+     "url": "https://www.thermos.jp/product/series/fka-00.html",
+     "src_name": "サーモス",
+     "tags": [
+      "510ml",
+      "保冷専用",
+      "ストロー",
+      "スポドリOK",
+      "炭酸NG",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "510ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "ストロー"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "200g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "カバンに入れてストローでちびちび飲みたい子に",
+     "cap": "510ml",
+     "no": "",
+     "cats": [
+      "juku",
+      "kinou"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9+FKA-500",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FKA-500/"
+     }
+    },
+    {
+     "name": "真空断熱スポーツボトル FJR-1001",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_fjr-01.jpg",
+     "url": "https://www.thermos.jp/product/series/fjr-01.html",
+     "src_name": "サーモス",
+     "tags": [
+      "1000ml",
+      "保冷専用",
+      "直飲み",
+      "スポドリOK",
+      "炭酸NG",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "400g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "部活の水筒も食洗機で洗いたい家に（1L・軽め）",
+     "cap": "1000ml",
+     "no": "",
+     "cats": [
+      "bukatsu",
+      "kinou"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9+FJR-1001",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FJR-1001/"
+     }
+    },
+    {
+     "name": "保冷炭酸飲料ボトル FJK-1000",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_fjk-00.jpg",
+     "url": "https://www.thermos.jp/product/series/fjk-00.html",
+     "src_name": "サーモス",
+     "tags": [
+      "1040ml",
+      "保冷専用",
+      "直飲み",
+      "スポドリOK",
+      "炭酸OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1040ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "OK"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "400g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "炭酸もスポドリも冷たく持っていきたい中学生に",
+     "cap": "1040ml",
+     "no": "",
+     "cats": [
+      "bukatsu",
+      "kinou"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9+FJK-1000",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20FJK-1000/"
+     }
+    },
+    {
+     "name": "真空断熱ケータイマグ JOX-480",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_jox-00.jpg",
+     "url": "https://www.thermos.jp/product/series/jox-00.html",
+     "src_name": "サーモス",
+     "tags": [
+      "480ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK",
+      "炭酸NG",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "480ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "200g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温・保冷カップ・マグ 14位（商品ページ〔ペールミント〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "指1本で持てるハンドル付き。習い事に軽く持っていきたい子に",
+     "cap": "480ml",
+     "no": "",
+     "cats": [
+      "juku",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 27,
+      "url": "https://www.amazon.co.jp/dp/B0HC1D319B",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）。大人の使用のレビューが多い",
+      "points": [
+       "ハンドルで指1本で持てて便利",
+       "色がかわいいと好評",
+       "フタの開け閉めで音がする声も"
+      ]
+     },
+     "newf": {
+      "date": "2026-08",
+      "feature": "キャリーハンドル付きで全パーツ食洗機OKの新シリーズ",
+      "src": "https://www.thermos.jp/info/pdf/20260803161839.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HC1D319B",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JOX-480/"
+     }
+    },
+    {
+     "name": "真空断熱キッズケータイマグ JOI-501PK（ポケモン）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_joi-01pk.jpg",
+     "url": "https://www.thermos.jp/product/series/joi-01pk.html",
+     "src_name": "サーモス",
+     "tags": [
+      "500ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK",
+      "炭酸NG"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "500ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "300g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温・保冷カップ・マグ 20位（商品ページ〔ライトブルー〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "ポケモンが好きな子の、はじめての直飲み水筒に",
+     "cap": "500ml",
+     "no": "",
+     "cats": [
+      "juku"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.9,
+      "count": 13,
+      "url": "https://www.amazon.co.jp/dp/B0HBW1YJF7",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（6件）",
+      "points": [
+       "3歳でもすぐ自分で開閉できた",
+       "立体的なピカチュウ柄が好評",
+       "落とすと底の印刷がはげる声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HBW1YJF7",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JOI-501PK/"
+     }
+    },
+    {
+     "name": "キッズマグ SM-WJ48",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/smwj-smwn/img/1021_OGP_SMWJ_WN.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/smwj-smwn/",
+     "src_name": "象印",
+     "tags": [
+      "480ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK",
+      "炭酸NG"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "480ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "210g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "ユニコーンやシマエナガなど、かわいい柄が好きな低学年さんに",
+     "cap": "480ml",
+     "no": "",
+     "cats": [
+      "juku",
+      "new"
+     ],
+     "age": [
+      "low"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2025-12",
+      "feature": "「ゆめかわ」「ゆるアニマル」柄の子ども向けシームレスせんマグ",
+      "src": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/sd-be/"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E8%B1%A1%E5%8D%B0+SM-WJ48",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SM-WJ48/"
+     }
+    },
+    {
+     "name": "ステンレス クールボトル SD-BE20",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/b59121acaeb3d048a7af39231b6d2942bc5baffb.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bottle_tumbler/bottle/sd-be/",
+     "src_name": "象印",
+     "tags": [
+      "2060ml",
+      "保冷専用",
+      "直飲み",
+      "スポドリOK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "2060ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "900g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon アウトドア用ジャグ 69位（商品ページ〔ネイビー〕の表示、2026/12/22 12:05〜12:20 JST）"
+     ],
+     "fit": "夏の練習で1Lでは足りない子に（2L）",
+     "cap": "2060ml",
+     "no": "",
+     "cats": [
+      "bukatsu"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 1907,
+      "url": "https://www.amazon.co.jp/dp/B0CQTM1597",
+      "read_at": "2026-12-22",
+      "note": "件数は色・容量ちがいをまとめた商品ページの表示。読んだのは商品ページに出ている日本のレビュー（8件）。件数はSD-BX20とまとめた表示。現場仕事など大人の使用も多い",
+      "points": [
+       "炎天下でも氷が溶けない",
+       "広口で氷を入れやすく洗いやすい",
+       "野球やサッカーの子に好評"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CQTM1597",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SD-BE20/"
+     }
+    },
+    {
+     "name": "真空断熱炭酸ボトル MTA-T120",
+     "maker": "タイガー",
+     "img": "https://www.tiger-corporation.com/wp-content/uploads/2022/09/mta-t_ogp-adb163d31a08126fe95e456f4c294a2f.jpg",
+     "url": "https://www.tiger-corporation.com/ja/jpn/product/vacuum-insulated-products/mta-t/",
+     "src_name": "タイガー",
+     "tags": [
+      "1200ml",
+      "保冷専用",
+      "炭酸OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1200ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "OK"
+      ],
+      [
+       "🧽 食洗機",
+       "使えない"
+      ],
+      [
+       "⚖️ 重さ",
+       "470g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "炭酸飲料も冷たく持っていきたい中学生に（1.2L）",
+     "cap": "1200ml",
+     "no": "",
+     "cats": [
+      "bukatsu",
+      "kinou"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC+MTA-T120",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MTA-T120/"
+     }
+    },
+    {
+     "name": "真空断熱ボトル 夢重力ボトル MKR-V050",
+     "maker": "タイガー",
+     "img": "https://www.tiger-corporation.com/wp-content/uploads/2026/08/MKR-V_ogp-0f40d3984a0f428aa2e4c516e970434d.jpg",
+     "url": "https://www.tiger-corporation.com/ja/jpn/product/vacuum-insulated-products/mkr-v/",
+     "src_name": "タイガー",
+     "tags": [
+      "500ml",
+      "保温保冷",
+      "直飲み",
+      "スポドリOK",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "500ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "⚖️ 重さ",
+       "210g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "軽さ重視で塾や習い事に持っていきたい子に（500mlで約210g）",
+     "cap": "500ml",
+     "no": "",
+     "cats": [
+      "juku",
+      "kinou"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC+MKR-V050",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MKR-V050/"
+     }
+    },
+    {
+     "name": "真空断熱ボトル MBR-G06G（コロボックル）",
+     "maker": "タイガー",
+     "img": "https://www.tiger-corporation.com/wp-content/uploads/2026/02/mbr-g_ogp-70a7c70a21baa72a61c378d7dce694ba.jpg",
+     "url": "https://www.tiger-corporation.com/ja/jpn/product/vacuum-insulated-products/mbr-g/",
+     "src_name": "タイガー",
+     "tags": [
+      "600ml",
+      "保温保冷",
+      "2way"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "2way"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "390g"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "絵本みたいな柄で、ストローからコップへ練習したい子に",
+     "cap": "600ml",
+     "no": "",
+     "cats": [
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-03",
+      "feature": "アルパカとネコの新しい柄が加わった2WAYキッズボトル",
+      "src": "https://www.zaikei.co.jp/releases/3297582/"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC+MBR-G06G",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MBR-G06G/"
+     }
+    },
+    {
+     "name": "AQUAGE ダイレクトボトル S03 ADBT-S1003",
+     "maker": "アトラス",
+     "img": "https://makeshop-multi-images.akamaized.net/atlasonline/itemimages/000000001152_DOse164.jpg",
+     "url": "https://www.atlasonline.jp/view/item/000000001152",
+     "src_name": "アトラス",
+     "tags": [
+      "1000ml",
+      "直飲み",
+      "スポドリOK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "470g"
+      ],
+      [
+       "💴 値段",
+       "2,198円（税込・公式オンラインショップ）"
+      ]
+     ],
+     "rank": [],
+     "fit": "スポドリ対応で、手ごろな1Lを探している部活の子に",
+     "cap": "1000ml",
+     "no": "",
+     "cats": [
+      "bukatsu"
+     ],
+     "age": [
+      "low",
+      "high",
+      "jhs"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B9+ADBT-S1003",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B9%20ADBT-S1003/"
+     }
+    },
+    {
+     "name": "AQUAGE 2WAY 軽量ステンレスボトル ANW-601",
+     "maker": "アトラス",
+     "img": "https://makeshop-multi-images.akamaized.net/atlasonline/itemimages/000000000982_fQjfzqJ.jpg",
+     "url": "https://www.atlasonline.jp/view/item/000000000982",
+     "src_name": "アトラス",
+     "tags": [
+      "620ml",
+      "保温保冷",
+      "2way"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "620ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保温保冷"
+      ],
+      [
+       "🥛 飲み口",
+       "2way"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "375g"
+      ],
+      [
+       "💴 値段",
+       "2,398円（税込・公式オンラインショップ）"
+      ]
+     ],
+     "rank": [],
+     "fit": "園はコップ、小学校は直飲みと、手ごろに長く使いたい子に",
+     "cap": "620ml",
+     "no": "",
+     "cats": [
+      "kinou"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B9+ANW-601",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B9%20ANW-601/"
+     }
+    },
+    {
+     "name": "kukka ja puu ステンレス製キッズボトル 2wayタイプ 600ml",
+     "maker": "セレクチュアー（kukka ja puu）",
+     "img": "https://prcdn.freetls.fastly.net/release_image/103370/167/103370-167-693f9c250e1f7b805a4453cc82c11918-1372x1040.png",
+     "url": "https://prtimes.jp/main/html/rd/p/000000167.000103370.html",
+     "src_name": "セレクチュアー（kukka ja puu）",
+     "tags": [
+      "600ml",
+      "2way"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml"
+      ],
+      [
+       "🥛 飲み口",
+       "2way"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "💴 値段",
+       "3,300円（税込）"
+      ]
+     ],
+     "rank": [],
+     "fit": "くすみカラーが好きで、園のコップ指定にも合わせたい子に",
+     "cap": "600ml",
+     "no": "",
+     "cats": [
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2025-01",
+      "feature": "コップと直飲みを付けかえられる2wayタイプが新登場",
+      "src": "https://prtimes.jp/main/html/rd/p/000000167.000103370.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=kukka+ja+puu+%E3%82%AD%E3%83%83%E3%82%BA%E3%83%9C%E3%83%88%E3%83%AB+2way+600ml",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/kukka%20ja%20puu%20%E3%82%AD%E3%83%83%E3%82%BA%E3%83%9C%E3%83%88%E3%83%AB%202way%20600ml/"
+     }
+    },
+    {
+     "name": "kukka ja puu キッズボトル 1L（カバー付）",
+     "maker": "セレクチュアー（kukka ja puu）",
+     "img": "https://www.angers-web.com/Contents/ProductImages/0/item_main0094%2f166152_LL.jpg",
+     "url": "https://www.angers-web.com/Form/Product/ProductDetail.aspx?shop=0&pid=166152",
+     "src_name": "セレクチュアー（kukka ja puu）",
+     "tags": [
+      "1000ml",
+      "保冷専用",
+      "直飲み",
+      "スポドリOK",
+      "炭酸NG"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🌡️ 保温保冷",
+       "保冷専用"
+      ],
+      [
+       "🥛 飲み口",
+       "直飲み"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "OK"
+      ],
+      [
+       "🥤 炭酸",
+       "入れないで（メーカーの注意）"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "420g"
+      ],
+      [
+       "💴 値段",
+       "4,840円（税込・カバー付き）"
+      ]
+     ],
+     "rank": [],
+     "fit": "シンプルな色で、高学年の部活や林間学校に使いたい子に",
+     "cap": "1000ml",
+     "no": "",
+     "cats": [
+      "bukatsu",
+      "new"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2025-08",
+      "feature": "人気のキッズ水筒に1Lサイズが登場",
+      "src": "https://woman.excite.co.jp/article/lifestyle/rid_AngersWeb_c25082530/"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=kukka+ja+puu+%E3%82%AD%E3%83%83%E3%82%BA%E3%83%9C%E3%83%88%E3%83%AB+1L",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/kukka%20ja%20puu%20%E3%82%AD%E3%83%83%E3%82%BA%E3%83%9C%E3%83%88%E3%83%AB%201L/"
+     }
+    },
+    {
+     "name": "24Bottles キッズコレクション（ストロー付きボトル）330ml",
+     "maker": "ワイ・ヨット（24Bottles）",
+     "img": "https://prcdn.freetls.fastly.net/release_image/81574/91/81574-91-c46f32561204e011316fac4ea45e6e8a-3900x2600.jpg",
+     "url": "https://prtimes.jp/main/html/rd/p/000000091.000081574.html",
+     "src_name": "ワイ・ヨット（24Bottles）",
+     "tags": [
+      "330ml",
+      "ストロー"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "330ml"
+      ],
+      [
+       "🥛 飲み口",
+       "ストロー"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "210g"
+      ],
+      [
+       "💴 値段",
+       "5,500円（税込）"
+      ]
+     ],
+     "rank": [],
+     "fit": "おしゃれなイタリアのデザインが好きな子の習い事に",
+     "cap": "330ml",
+     "no": "",
+     "cats": [
+      "juku",
+      "new"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-03",
+      "feature": "イタリアの24Bottlesから子ども用ストローボトルが登場",
+      "src": "https://prtimes.jp/main/html/rd/p/000000091.000081574.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=24Bottles+%E3%82%AD%E3%83%83%E3%82%BA+%E3%82%B9%E3%83%88%E3%83%AD%E3%83%BC%E3%83%9C%E3%83%88%E3%83%AB",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/24Bottles%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%B9%E3%83%88%E3%83%AD%E3%83%BC%E3%83%9C%E3%83%88%E3%83%AB/"
+     }
+    },
+    {
+     "name": "Hydro Flask 12 oz Kids Wide Mouth Covered Cap",
+     "maker": "Hydro Flask（キッズ）",
+     "img": "https://cdn.shopify.com/s/files/1/1011/7352/6899/files/890218_BlueJay_01_cf10711f-aa58-4cb6-8bc8-1584c67f4e7b.jpg",
+     "url": "https://www.hydroflask.co.jp/products/12-oz-kids-wide-mouth-covered-cap-blue-jay",
+     "src_name": "Hydro Flask（キッズ）",
+     "tags": [
+      "354ml",
+      "ストロー"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "354ml"
+      ],
+      [
+       "🥛 飲み口",
+       "ストロー"
+      ],
+      [
+       "🏃 スポーツドリンク",
+       "書いていない"
+      ],
+      [
+       "🥤 炭酸",
+       "書いていない"
+      ],
+      [
+       "🧽 食洗機",
+       "書いていない"
+      ],
+      [
+       "⚖️ 重さ",
+       "335g"
+      ],
+      [
+       "💴 値段",
+       "5,280円（税込・公式オンラインストア）"
+      ]
+     ],
+     "rank": [],
+     "fit": "アウトドアブランドの水筒にあこがれる子の習い事に",
+     "cap": "354ml",
+     "no": "",
+     "cats": [
+      "juku"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=Hydro+Flask+12oz+Kids+Wide+Mouth+Covered+Cap",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/Hydro%20Flask%2012oz%20Kids%20Wide%20Mouth%20Covered%20Cap/"
+     }
     }
    ],
    "explain": [
@@ -1286,15 +3674,41 @@
   },
   {
    "id": "buzzer",
-   "title": "防犯ブザーくらべ",
-   "sub": "入学前にえらぶなら",
+   "title": "防犯ブザー徹底調査",
+   "sub": "売れ筋・新商品・高機能",
    "ic": "🔔",
    "bg": "linear-gradient(150deg,#FFF6CC,#FFE3EE 60%,#E8E4FF)",
-   "lead": "いま売れている防犯ブザーを、音の大きさ・電池・つけ方でくらべたよ。つける場所や電池チェックのコツも。",
+   "lead": "防犯ブザーを、音の大きさ・電池・防水・鳴らし方・見守りまで、とことん調べたよ。売れ筋・新商品・高機能でえらべるよ。",
    "guide_t": "国のめやす",
+   "cats": [
+    [
+     "rank",
+     "🏆",
+     "ぜんぶ",
+     "売れている順。★は口コミの平均だよ。"
+    ],
+    [
+     "sell",
+     "🔥",
+     "売れ筋",
+     "Amazonでいま売れている順だよ。"
+    ],
+    [
+     "new",
+     "🆕",
+     "新商品",
+     "ここ2年くらいに出た・新しくなったブザーと、新しいところ。"
+    ],
+    [
+     "pro",
+     "🛡️",
+     "高機能",
+     "GPS・防水・ライト・充電式・大音量など、機能が多いもの。"
+    ]
+   ],
    "items": [
     {
-     "name": "軽くて丈夫な防犯ブザー リアナティアラ（GS-7034）",
+     "name": "軽くて丈夫な防犯ブザー（GS-7034）",
      "maker": "ソニック",
      "img": "https://www.sonic-s.co.jp/wp/wp-content/uploads/2026/08/GS-7034-V1000px.jpg",
      "url": "https://www.sonic-s.co.jp/product/gs-7034/",
@@ -1306,11 +3720,11 @@
      "spec": [
       [
        "🔊 音量",
-       "91dB（1m前方）"
+       "91dB（公式。測定位置の記載は商品ページになし）"
       ],
       [
        "🔋 電池",
-       "コイン電池CR2032×2（お試し用付き）"
+       "コイン電池（お試し用付き。公式の型番表記はリーフレット参照）"
       ],
       [
        "👆 鳴らし方",
@@ -1322,31 +3736,273 @@
       ],
       [
        "⚖️ 重さ",
-       "35g（Amazon掲載）"
+       "記載なし（公式ページ）"
       ],
       [
        "📏 サイズ",
-       "36×63×27mm（公式）"
+       "36×63×27mm"
       ],
       [
        "✨ その他",
-       "優良防犯ブザー（全国防犯協会 推奨規程 規格適合）、ランドセル固定ベルト付き、4色"
+       "優良防犯ブザー（全防連 推奨番号17H206、目録2026-12-16版で確認）、ランドセル固定ベルト付き、色が多い"
       ],
       [
        "💴 値段",
-       "本体1,500円（税込1,650円）＝メーカー表示。Amazon表示 ￥1,291（12/22）"
+       "本体1,500円（税込1,650円）＝メーカー表示。Amazon表示 ￥1,291（2026-12-22 11:58 JST）"
       ]
      ],
      "rank": [
-      "Amazon セキュリティホーン・サイレン 8位（2026-12-22）"
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 10位（2026-12-22 11:55 JST）"
      ],
-     "fit": "はじめての1個に。軽い（35g）ので、ランドセルが重く感じる1年生に",
+     "fit": "はじめての1個に。小さく軽いので、ランドセルが重く感じる1年生に",
      "cap": "",
-     "no": "Amazon 8位",
-     "cats": [],
+     "no": "Amazon 10位",
+     "cats": [
+      "sell"
+     ],
      "age": [],
-     "review": null,
-     "newf": null
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 1635,
+      "url": "https://www.amazon.co.jp/dp/B074PNT114",
+      "read_at": "2026-12-22 11:58 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "デザインが子どもに好評",
+       "1年ほどで音が小さくなった声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B074PNT114",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20GS-7034/"
+     }
+    },
+    {
+     "name": "Me'more（ミーモア）防犯ブザー（AKB-01）",
+     "maker": "ELPA（朝日電器）",
+     "img": "https://www.elpa.co.jp/product/img/akb-01_index01.jpg",
+     "url": "https://www.elpa.co.jp/product/cr03/elpa1572.html",
+     "src_name": "ELPA（朝日電器）",
+     "tags": [
+      "90dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "約90dB（1m前方、アルカリボタン電池初期時）"
+      ],
+      [
+       "🔋 電池",
+       "アルカリボタン電池LR44×2（テスト用付属）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続吹鳴 約50分"
+      ],
+      [
+       "👆 鳴らし方",
+       "引っ張って鳴らす"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "約48g"
+      ],
+      [
+       "📏 サイズ",
+       "幅径29×高さ110mm（タッセル部、最大値）"
+      ],
+      [
+       "✨ その他",
+       "2WAYチャーム、ミルクホワイト・モカベージュ・カカオブラック。大人女性向けの商品（中高生向け）。ボタン形アルカリ電池式のため優良防犯ブザー規格の対象外"
+      ],
+      [
+       "💴 値段",
+       "Amazon表示 ￥1,851（2026-12-22 12:04 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 16位（2026-12-22 11:55 JST）（カカオブラック）"
+     ],
+     "fit": "「子どもっぽいのはイヤ」な中高生に",
+     "cap": "",
+     "no": "Amazon 16位",
+     "cats": [
+      "sell",
+      "new"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.8,
+      "count": 47,
+      "url": "https://www.amazon.co.jp/dp/B0GKLRSCWT",
+      "read_at": "2026-12-22 12:04 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "アクセサリーに見えて持ちやすい",
+       "想像より大きいという声"
+      ]
+     },
+     "newf": {
+      "date": "2025-11-20（ELPA新着情報「発売」）",
+      "feature": "タッセルチャーム形で防犯ブザーに見えない",
+      "src": "https://www.elpa.co.jp/news/newarrival.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GKLRSCWT",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/ELPA%20Me%27more%20AKB-01/"
+     }
+    },
+    {
+     "name": "プリンセス防犯ブザー ショコラ（GE076）",
+     "maker": "アスカ（アスミックス）",
+     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE076ON_B.jpg",
+     "url": "https://www.asmix.co.jp/iteminfo/ge076on/",
+     "src_name": "アスカ（アスミックス）",
+     "tags": [
+      "89dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "89dB（公式の仕様表）"
+      ],
+      [
+       "🔋 電池",
+       "コイン型リチウム電池CR2032×1（付属）"
+      ],
+      [
+       "👆 鳴らし方",
+       "ピンプラグを引く（引き抜けないタイプ）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "23g"
+      ],
+      [
+       "📏 サイズ",
+       "38×20×38mm"
+      ],
+      [
+       "✨ その他",
+       "電源スイッチで誤作動防止、優良防犯ブザー（推奨番号17H212、GE076ON等）"
+      ],
+      [
+       "💴 値段",
+       "1,180円（税込1,298円）＝メーカー希望小売価格。Amazon表示 ￥843（2026-12-22 12:04 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 18位（2026-12-22 11:55 JST）（キャラメル）"
+     ],
+     "fit": "いちばん軽い部類（23g）がいい子に。チョコ形で子どもっぽくない",
+     "cap": "",
+     "no": "Amazon 18位",
+     "cats": [
+      "sell"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 174,
+      "url": "https://www.amazon.co.jp/dp/B0BQC4CHXZ",
+      "read_at": "2026-12-22 12:04 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "チョコ形で子どもっぽくない",
+       "ピンがゆるいと感じた声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BQC4CHXZ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%82%AB%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20%E3%82%B7%E3%83%A7%E3%82%B3%E3%83%A9%20GE076/"
+     }
+    },
+    {
+     "name": "プリンセス防犯ブザー PonPon（GE084）",
+     "maker": "アスカ（アスミックス）",
+     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE084P_A.jpg",
+     "url": "https://www.asmix.co.jp/iteminfo/ge084p/",
+     "src_name": "アスカ（アスミックス）",
+     "tags": [
+      "85dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "85dB（公式の仕様表）"
+      ],
+      [
+       "🔋 電池",
+       "コイン型リチウム電池CR2032×1（付属）"
+      ],
+      [
+       "👆 鳴らし方",
+       "チェーンを引く（ピンプラグは引き抜けないタイプ）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "37g"
+      ],
+      [
+       "📏 サイズ",
+       "カバー付き90×90×90mm"
+      ],
+      [
+       "✨ その他",
+       "ふわふわのポンポンカバー、誤作動防止の電源スイッチ付き。優良防犯ブザー推奨品目録（2026-12-16版）には見当たらない"
+      ],
+      [
+       "💴 値段",
+       "1,380円（税込1,518円）＝メーカー希望小売価格。Amazon表示 ￥999（2026-12-22 12:04 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 20位（2026-12-22 11:55 JST）（ベージュ）"
+     ],
+     "fit": "ふわふわ好きの子に。ぶつけて鳴りやすい子は電源スイッチが便利",
+     "cap": "",
+     "no": "Amazon 20位",
+     "cats": [
+      "sell"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 72,
+      "url": "https://www.amazon.co.jp/dp/B0CLL9YHVR",
+      "read_at": "2026-12-22 12:04 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "ブザーに見えず嫌がらずに付ける",
+       "引っかかって鳴りやすい声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CLL9YHVR",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%82%AB%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20%E3%83%9D%E3%83%B3%E3%83%9D%E3%83%B3%20GE084/"
+     }
     },
     {
      "name": "プリンセス防犯ブザー パフューム（GE086）",
@@ -1355,16 +4011,17 @@
      "url": "https://www.asmix.co.jp/iteminfo/ge086p/",
      "src_name": "アスカ（アスミックス）",
      "tags": [
-      "85dB"
+      "85dB",
+      "優良防犯ブザー"
      ],
      "spec": [
       [
        "🔊 音量",
-       "約85dB"
+       "85dB（公式の仕様表。測定条件の記載なし）"
       ],
       [
        "🔋 電池",
-       "テスト用リチウム電池1個付属（型番の記載なし）"
+       "コイン型リチウム電池CR2032×1（付属）"
       ],
       [
        "👆 鳴らし方",
@@ -1376,53 +4033,70 @@
       ],
       [
        "⚖️ 重さ",
-       "約36g（電池含む）"
+       "36g"
       ],
       [
        "📏 サイズ",
-       "W33×D25×H59mm"
+       "33×25×59mm"
       ],
       [
        "✨ その他",
-       "香水ボトル形、誤作動防止の電源スイッチ付き"
+       "香水ボトル形、誤作動防止の電源スイッチ付き。優良防犯ブザー推奨品目録（2026-12-16版）には見当たらない"
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥1,151（12/22）"
+       "1,580円（税込1,738円）＝メーカー希望小売価格。Amazon表示 ￥1,151（2026-12-22 12:04 JST）"
       ]
      ],
      "rank": [
-      "Amazon セキュリティホーン・サイレン 18位（2026-12-22）"
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 21位（2026-12-22 11:55 JST）（ミントブルー）"
      ],
      "fit": "かわいい物が好きで、持ち歩きたくなる形を選びたい子に",
      "cap": "",
-     "no": "Amazon 18位",
-     "cats": [],
+     "no": "Amazon 21位",
+     "cats": [
+      "sell"
+     ],
      "age": [],
-     "review": null,
-     "newf": null
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 75,
+      "url": "https://www.amazon.co.jp/dp/B0DP6R23RD",
+      "read_at": "2026-12-22 12:04 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "防犯ブザーに見えないおしゃれさ",
+       "音は大きいという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DP6R23RD",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%82%AB%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20%E3%83%91%E3%83%95%E3%83%A5%E3%83%BC%E3%83%A0%20GE086/"
+     }
     },
     {
-     "name": "防犯ブザー ポンポン（GE084）",
-     "maker": "アスカ（アスミックス）",
-     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE084P_A.jpg",
-     "url": "https://www.asmix.co.jp/iteminfo/ge084p/",
-     "src_name": "アスカ（アスミックス）",
+     "name": "あにまる防犯アラーム シマエナガ（SL030WH）",
+     "maker": "クツワ",
+     "img": "https://img07.shop-pro.jp/PA01453/123/product/193592274_o1.jpg",
+     "url": "https://www.kutsuwa.co.jp/products/product-193592274/",
+     "src_name": "クツワ",
      "tags": [
-      "85dB"
+      "88dB"
      ],
      "spec": [
       [
        "🔊 音量",
-       "85dB"
+       "88dB"
       ],
       [
        "🔋 電池",
-       "コイン型リチウム電池1個付属"
+       "CR2032コイン型リチウム電池×2（別売）"
       ],
       [
        "👆 鳴らし方",
-       "チェーンを引く（ピンプラグは引き抜けないタイプ）"
+       "引っ張りピン（抜けきらない）"
       ],
       [
        "📍 GPS・見守り",
@@ -1430,31 +4104,133 @@
       ],
       [
        "⚖️ 重さ",
-       "約37g"
+       "40g（カバー含む）"
       ],
       [
        "📏 サイズ",
-       "カバー付きW90×D90×H90mm／本体W45×D45×H45mm"
+       "H100×W95×D40mm"
       ],
       [
        "✨ その他",
-       "ふわふわのポンポンカバー（着脱可）、誤作動防止スイッチ付き"
+       "ふわふわのあにまるカバー付き、(公財)全国防犯協会連合会推奨品（あにまる防犯アラーム 推奨番号26R306）"
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥999（12/22）"
+       "2,900円（税込3,190円）＝メーカー表示。Amazon表示 ￥2,618（2026-12-22 11:59 JST）"
       ]
      ],
      "rank": [
-      "Amazon セキュリティホーン・サイレン 21位（2026-12-22）"
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 24位（2026-12-22 11:55 JST）"
      ],
-     "fit": "ふわふわ好きの子に。ぶつけて鳴りやすい子は誤作動防止スイッチが便利",
+     "fit": "ぬいぐるみ感覚で持ち歩きたい子に",
      "cap": "",
-     "no": "Amazon 21位",
-     "cats": [],
+     "no": "Amazon 24位",
+     "cats": [
+      "sell",
+      "new"
+     ],
      "age": [],
-     "review": null,
-     "newf": null
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 1,
+      "url": "https://www.amazon.co.jp/dp/B0HLNFFMQ8",
+      "read_at": "2026-12-22 11:59 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が1件のみ",
+      "points": []
+     },
+     "newf": {
+      "date": "2026-04-16（「あにまる防犯アラーム」が優良防犯ブザーに新規推奨された日）",
+      "feature": "シマエナガのふわふわカバー",
+      "src": "https://www.bohan.or.jp/suishou/pdf/mokuroku20261216.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HLNFFMQ8",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%84%E3%83%AF%20%E3%81%82%E3%81%AB%E3%81%BE%E3%82%8B%E9%98%B2%E7%8A%AF%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%A0%20%E3%82%B7%E3%83%9E%E3%82%A8%E3%83%8A%E3%82%AC%20SL030/"
+     }
+    },
+    {
+     "name": "STAD 防水防犯アラーム（SL027）",
+     "maker": "クツワ",
+     "img": "https://img07.shop-pro.jp/PA01453/123/product/188229156_o1.jpg",
+     "url": "https://www.kutsuwa.co.jp/products/product-188229156/",
+     "src_name": "クツワ",
+     "tags": [
+      "90dB",
+      "防水"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB以上"
+      ],
+      [
+       "🔋 電池",
+       "アルカリ単4形乾電池×2（別売）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "90dB以上が2.5時間以上つづく"
+      ],
+      [
+       "💧 防水",
+       "防水保護等級5級（IPX5相当の表記）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "47g"
+      ],
+      [
+       "📏 サイズ",
+       "H188×W42×D27mm"
+      ],
+      [
+       "✨ その他",
+       "衝撃に強いシリコーンカバー、ランドセルベルト・笛・ミニドライバー付き、(公財)全国防犯協会連合会推奨品（推奨番号25R299）"
+      ],
+      [
+       "💴 値段",
+       "2,300円（税込2,530円）＝メーカー表示。Amazon表示 ￥1,750（2026-12-22 12:04 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 29位（2026-12-22 11:55 JST）（ブルー）",
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 68位（2026-12-22 11:55 JST）（ピンク）"
+     ],
+     "fit": "雨の日も歩いて通う子・ぶつけがちな子に（防水5級＋シリコーンカバー）",
+     "cap": "",
+     "no": "Amazon 29位",
+     "cats": [
+      "sell",
+      "new",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 5.0,
+      "count": 3,
+      "url": "https://www.amazon.co.jp/dp/B0FPFT1CMY",
+      "read_at": "2026-12-22 12:04 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が3件と少ない",
+      "points": [
+       "思ったより音が大きい",
+       "件数が少なく評価は参考程度"
+      ]
+     },
+     "newf": {
+      "date": "2025-04-14（優良防犯ブザーとして新規推奨された日）",
+      "feature": "生活防水をこえる防水5級＋シリコーンカバー",
+      "src": "https://www.bohan.or.jp/suishou/pdf/mokuroku20261216.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FPFT1CMY",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%84%E3%83%AF%20%E9%98%B2%E6%B0%B4%E9%98%B2%E7%8A%AF%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%A0%20SL027/"
+     }
     },
     {
      "name": "LED防犯アラーム スゴピカ（ST138）",
@@ -1477,7 +4253,7 @@
       ],
       [
        "⏳ 電池のもち",
-       "LED 連続点滅約80時間／連続点灯約40時間（ブザーの時間は記載なし）"
+       "LED 連続点滅 約80時間／連続点灯 約40時間（ブザーの時間は記載なし）"
       ],
       [
        "💧 防水",
@@ -1485,7 +4261,7 @@
       ],
       [
        "👆 鳴らし方",
-       "引くタイプ（アラーム時はLEDは同時に点かない）"
+       "引くタイプ（アラーム中はLEDは同時に点かない）"
       ],
       [
        "📍 GPS・見守り",
@@ -1493,7 +4269,7 @@
       ],
       [
        "⚖️ 重さ",
-       "31g（公式。Amazonは60gと表示）"
+       "31g"
       ],
       [
        "📏 サイズ",
@@ -1501,39 +4277,71 @@
       ],
       [
        "✨ その他",
-       "3つのLEDで50m離れた暗闇でも見える、笛付き、(公財)全国防犯協会連合会推奨品、ランドセル用ベルト付き"
+       "3つのLEDで50m離れた暗闇でも見える、笛付き、(公財)全国防犯協会連合会推奨品（推奨番号25R300）、ランドセル用ベルト付き"
       ],
       [
        "💴 値段",
-       "2,160円（税込2,376円）＝メーカー表示。Amazon表示 ￥1,773（12/22）"
+       "2,160円（税込2,376円）＝メーカー表示。Amazon表示 ￥1,807（2026-12-22 12:04 JST）"
       ]
      ],
      "rank": [
-      "Amazon セキュリティホーン・サイレン 27位（2026-12-22）"
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 30位（2026-12-22 11:55 JST）（パープル）",
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 31位（2026-12-22 11:55 JST）（ブルー）",
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 34位（2026-12-22 11:55 JST）（ミント）"
      ],
      "fit": "習いごとで帰りが暗くなる子に（ライト・笛つき・生活防水）",
      "cap": "",
-     "no": "Amazon 27位",
-     "cats": [],
+     "no": "Amazon 30位",
+     "cats": [
+      "sell",
+      "new",
+      "pro"
+     ],
      "age": [],
-     "review": null,
-     "newf": null
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 5.0,
+      "count": 3,
+      "url": "https://www.amazon.co.jp/dp/B0FPFQHTK8",
+      "read_at": "2026-12-22 12:04 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が少ない",
+      "points": [
+       "小さくてかわいいという声",
+       "件数が少なく評価は参考程度"
+      ]
+     },
+     "newf": {
+      "date": "2025-04-14（優良防犯ブザーとして新規推奨された日。発売日は公式に記載なし）",
+      "feature": "LED3つで50m先からも見える交通安全ライト付き",
+      "src": "https://www.bohan.or.jp/suishou/pdf/mokuroku20261216.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FPFQHTK8",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%84%E3%83%AF%20%E3%82%B9%E3%82%B4%E3%83%94%E3%82%AB%20ST138/"
+     }
     },
     {
-     "name": "カラビナ型 防犯ブザー カラビーナ（EBB1511）",
-     "maker": "レイメイ藤井",
-     "img": "https://www.raymay-store.jp/upload/save_image/items/EBB1511/img01.jpg",
-     "url": "https://www.raymay-store.jp/products/detail/718",
-     "src_name": "レイメイ藤井",
-     "tags": [],
+     "name": "防犯ブザー サッカー日本代表ver.（GE075SB）",
+     "maker": "アスカ（アスミックス）",
+     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE075SB_A.jpg",
+     "url": "https://www.asmix.co.jp/iteminfo/ge075sb/",
+     "src_name": "アスカ（アスミックス）",
+     "tags": [
+      "85dB",
+      "優良防犯ブザー"
+     ],
      "spec": [
       [
        "🔊 音量",
-       "記載なし（『大音量』とだけ表示）"
+       "85dB（公式の仕様表）"
       ],
       [
        "🔋 電池",
-       "テスト用コイン電池CR2032×2付属"
+       "コイン型リチウム電池CR2025×2（付属）"
+      ],
+      [
+       "👆 鳴らし方",
+       "ピンプラグを引く（引き抜けないタイプ）、ON/OFFスイッチ"
       ],
       [
        "📍 GPS・見守り",
@@ -1541,7 +4349,166 @@
       ],
       [
        "⚖️ 重さ",
-       "30g"
+       "25g"
+      ],
+      [
+       "📏 サイズ",
+       "33×33×33mm"
+      ],
+      [
+       "✨ その他",
+       "優良防犯ブザー（推奨番号17H205、GE075SB）"
+      ],
+      [
+       "💴 値段",
+       "1,380円（税込1,518円）＝メーカー希望小売価格。Amazon表示 ￥700（2026-12-22 12:13 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 32位（2026-12-22 11:55 JST）"
+     ],
+     "fit": "サッカーが好きな子に（ボール形・小さめ）",
+     "cap": "",
+     "no": "Amazon 32位",
+     "cats": [
+      "sell"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 1.0,
+      "count": 4,
+      "url": "https://www.amazon.co.jp/dp/B09X73V2X4",
+      "read_at": "2026-12-22 12:13 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が4件と少なく低評価",
+      "points": []
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09X73V2X4",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%82%AB%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E6%97%A5%E6%9C%AC%E4%BB%A3%E8%A1%A8%20GE075SB/"
+     }
+    },
+    {
+     "name": "ギュっと1秒！スグナル防犯ブザー（EBB179）",
+     "maker": "レイメイ藤井",
+     "img": "https://www.raymay-store.jp/upload/save_image/items/EBB179/img01.jpg",
+     "url": "https://www.raymay-store.jp/products/detail/1015",
+     "src_name": "レイメイ藤井",
+     "tags": [
+      "90dB",
+      "防水"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB（本体より1m前方で測定）"
+      ],
+      [
+       "🔋 電池",
+       "コイン電池CR2032×2（テスト用付属）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続吹鳴45分以上"
+      ],
+      [
+       "💧 防水",
+       "JIS防水保護等級5（IPX5）"
+      ],
+      [
+       "👆 鳴らし方",
+       "ボタンをギュっと約1秒おす（商品名より。ピンなし）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "42g（電池含む）"
+      ],
+      [
+       "📏 サイズ",
+       "W32.5×H84×D29mm"
+      ],
+      [
+       "✨ その他",
+       "固定ベルト・反射シール付き"
+      ],
+      [
+       "💴 値段",
+       "税込2,750円＝メーカー表示。Amazon表示 ￥1,698（2026-12-22 12:14 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 39位（2026-12-22 11:55 JST）（ブルー）"
+     ],
+     "fit": "ひもを引くのが苦手・ぶらぶらしてムダ鳴りする子に（ボタン式）",
+     "cap": "",
+     "no": "Amazon 39位",
+     "cats": [
+      "sell",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 175,
+      "url": "https://www.amazon.co.jp/dp/B07ZD9MKHZ",
+      "read_at": "2026-12-22 12:06 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。ピンクの商品ページで読んだ",
+      "points": [
+       "ぶらぶらせず誤作動しにくい",
+       "下の留め部分が弱そうという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B07ZD9LHPK",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%82%A4%E3%83%A1%E3%82%A4%E8%97%A4%E4%BA%95%20%E3%82%B9%E3%82%B0%E3%83%8A%E3%83%AB%20EBB179/"
+     }
+    },
+    {
+     "name": "カラビナ型防犯ブザー カラビーナ（EBB1511）",
+     "maker": "レイメイ藤井",
+     "img": "https://www.raymay-store.jp/upload/save_image/items/EBB1511/img01.jpg",
+     "url": "https://www.raymay-store.jp/products/detail/718",
+     "src_name": "レイメイ藤井",
+     "tags": [
+      "90dB",
+      "防水",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB（公式通販。ニュースリリースは「90dB以上」）"
+      ],
+      [
+       "🔋 電池",
+       "コイン電池CR2032×2（テスト用付属）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続鳴動45分以上"
+      ],
+      [
+       "💧 防水",
+       "防水防塵IP64"
+      ],
+      [
+       "👆 鳴らし方",
+       "警報スイッチピンを引く（穴のない円形プレートで不用意に引っぱられにくい・抜け防止式）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "30g（電池含む）"
       ],
       [
        "📏 サイズ",
@@ -1549,61 +4516,1514 @@
       ],
       [
        "✨ その他",
-       "カラビナ一体型、白色LEDライト、『脱・小学生デザイン』、Amazon取り扱い開始 2026/10/29の新商品"
+       "本体そのものがカラビナ、白色ライト（手を離しても点灯）、電池切れお知らせ（20分鳴らせない残量になると赤ライト点滅）。優良防犯ブザー推奨品目録（2026-12-16版）には見当たらない"
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥2,436（12/22）"
+       "2,700円（税込2,970円）＝メーカー表示。Amazon表示 ￥2,436（2026-12-22 12:06 JST）"
       ]
      ],
      "rank": [
-      "Amazon セキュリティホーン・サイレン 28位（2026-12-22）"
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 40位（2026-12-22 11:55 JST）"
      ],
      "fit": "高学年〜中学生でリュック通学の子に（落ち着いた色・カラビナでつけかえ簡単）",
      "cap": "",
-     "no": "Amazon 28位",
-     "cats": [],
+     "no": "Amazon 40位",
+     "cats": [
+      "sell",
+      "new",
+      "pro"
+     ],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": {
+      "date": "2026-10下旬発売（発表 2026-07-30）",
+      "feature": "中高生向けのカラビナ一体型・電池切れお知らせ・IP64",
+      "src": "https://www.raymay.co.jp/bungu/contents/release/2026/17_EBB1511/main.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HPSM1RG1",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%82%A4%E3%83%A1%E3%82%A4%E8%97%A4%E4%BA%95%20%E3%82%AB%E3%83%A9%E3%83%93%E3%83%BC%E3%83%8A%20EBB1511/"
+     }
+    },
+    {
+     "name": "握ると鳴る防犯アラーム（AKB-207）",
+     "maker": "ELPA（朝日電器）",
+     "img": "https://www.elpa.co.jp/product/img/akb207_bl.jpg",
+     "url": "https://www.elpa.co.jp/product/cr03/elpa1169.html",
+     "src_name": "ELPA（朝日電器）",
+     "tags": [
+      "95dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "約95dB（1m前方、電池初期時）"
+      ],
+      [
+       "🔋 電池",
+       "LR44×3（テスト用付属）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続吹鳴 約20分（20℃時）"
+      ],
+      [
+       "👆 鳴らし方",
+       "左右のスイッチを同時に握る（ピンなし）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "約32g（電池・取付バンド含む）"
+      ],
+      [
+       "📏 サイズ",
+       "幅47×高さ75×厚さ22mm（最大値）"
+      ],
+      [
+       "✨ その他",
+       "取付バンド付き、ブルー・ピンク。ボタン形アルカリ電池式のため優良防犯ブザー規格の対象外"
+      ],
+      [
+       "💴 値段",
+       "Amazon表示 ￥1,388（2026-12-22 12:14 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 41位（2026-12-22 11:55 JST）（ブルー）",
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 67位（2026-12-22 11:55 JST）（ピンク）"
+     ],
+     "fit": "ピンを抜く動作がこわい・誤作動が心配な子に（握る式）",
+     "cap": "",
+     "no": "Amazon 41位",
+     "cats": [
+      "sell",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 16,
+      "url": "https://www.amazon.co.jp/dp/B018LKZCS0",
+      "read_at": "2026-12-22 12:05 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。ピンクの商品ページで読んだ",
+      "points": [
+       "握って鳴るので誤作動しにくい",
+       "止めるのに押し込みが必要"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B018LKQDP6",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/ELPA%20%E6%8F%A1%E3%82%8B%E3%81%A8%E9%B3%B4%E3%82%8B%E9%98%B2%E7%8A%AF%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%A0%20AKB-207/"
+     }
+    },
+    {
+     "name": "STAD 強い防犯アラーム（SL026）",
+     "maker": "クツワ",
+     "img": "https://img07.shop-pro.jp/PA01453/123/product/188229155_o1.jpg",
+     "url": "https://www.kutsuwa.co.jp/products/product-188229155/",
+     "src_name": "クツワ",
+     "tags": [
+      "90dB"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB以上"
+      ],
+      [
+       "🔋 電池",
+       "アルカリ単4形乾電池×2（別売）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "90dB以上が2.5時間以上つづく"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "59g"
+      ],
+      [
+       "📏 サイズ",
+       "H188×W40×D28mm"
+      ],
+      [
+       "✨ その他",
+       "衝撃に強いプラスチック、ランドセルベルト・笛・電池BOX用ミニドライバー付き、(公財)全国防犯協会連合会推奨品（推奨番号25R298）"
+      ],
+      [
+       "💴 値段",
+       "1,800円（税込1,980円）＝メーカー表示。Amazon表示 ￥1,328（2026-12-22 12:04 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 58位（2026-12-22 11:55 JST）（ブルー）"
+     ],
+     "fit": "長く鳴らせることを重視したい子に（単4電池で2.5時間以上）",
+     "cap": "",
+     "no": "Amazon 58位",
+     "cats": [
+      "sell",
+      "new",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.0,
+      "count": 2,
+      "url": "https://www.amazon.co.jp/dp/B0FPFNRZHF",
+      "read_at": "2026-12-22 12:04 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が2件と少ない",
+      "points": [
+       "音が大きいという声",
+       "ピンが抜けて失くした声も"
+      ]
+     },
+     "newf": {
+      "date": "2025-04-14（優良防犯ブザーとして新規推奨された日）",
+      "feature": "単4電池で90dB以上を2.5時間以上",
+      "src": "https://www.bohan.or.jp/suishou/pdf/mokuroku20261216.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FPFNRZHF",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%84%E3%83%AF%20%E5%BC%B7%E3%81%84%E9%98%B2%E7%8A%AF%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%A0%20SL026/"
+     }
+    },
+    {
+     "name": "ちいかわ 防犯ブザー（CK-09A／B／C）",
+     "maker": "グルマンディーズ",
+     "img": "https://makeshop-multi-images.akamaized.net/gourmandise/itemimages/000000007500_R8kybPt.jpg",
+     "url": "https://www.gourmandise.jp/view/item/000000007500",
+     "src_name": "グルマンディーズ",
+     "tags": [
+      "85dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "約85dB（前方1m地点にて計測）"
+      ],
+      [
+       "🔋 電池",
+       "CR2032×2（テスト用電池付属）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続吹鳴 約20分（VINNIC製CR2032、試験温度25℃）"
+      ],
+      [
+       "👆 鳴らし方",
+       "本体を引っ張る（止めるときはピンを押し込む）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "📏 サイズ",
+       "約46mm"
+      ],
+      [
+       "✨ その他",
+       "ちいかわ・ハチワレ・うさぎ。この型番は優良防犯ブザー推奨品目録（2026-12-16版）には見当たらない"
+      ],
+      [
+       "💴 値段",
+       "税込2,508円＝公式オンラインショップ。Amazon表示 ￥891（2026-12-22 12:05 JST）"
+      ]
+     ],
+     "rank": [
+      "Amazon 売れ筋ランキング「セキュリティホーン・サイレン」 71位（2026-12-22 11:55 JST）"
+     ],
+     "fit": "ちいかわが大好きで、毎日持ち歩いてほしい子に",
+     "cap": "",
+     "no": "Amazon 71位",
+     "cats": [
+      "sell"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.3,
+      "count": 13,
+      "url": "https://www.amazon.co.jp/dp/B0C36LZ6ZY",
+      "read_at": "2026-12-22 12:05 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "かわいくて持ち歩いてくれる",
+       "音が小さい・引きにくい声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0C36LZ6ZY",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20CK-09/"
+     }
+    },
+    {
+     "name": "防犯ブザー ピブート コンパクト（GS-120）",
+     "maker": "ソニック",
+     "img": "https://www.sonic-s.co.jp/wp/wp-content/uploads/2026/08/GS-120-B_main1000px.jpg",
+     "url": "https://www.sonic-s.co.jp/product/gs-120/",
+     "src_name": "ソニック",
+     "tags": [
+      "93dB",
+      "防水",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "93dB（計測1m前方）"
+      ],
+      [
+       "🔋 電池",
+       "コイン電池CR2032×2（お試し用付き）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続吹鳴45分（最大値の90%以上）"
+      ],
+      [
+       "💧 防水",
+       "生活防水（IPX4）"
+      ],
+      [
+       "👆 鳴らし方",
+       "大きな「ひっぱリング」を引く（ピンは抜けきらない）。本体がピタッと固定されブラつきにくい"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "📏 サイズ",
+       "47×82×36mm（リングを外すと47×160×36mm）"
+      ],
+      [
+       "✨ その他",
+       "優良防犯ブザー（推奨番号18H229、2026-10-25更新）、固定ベルト・金属フック。ブレイブ（GS-120BR）・リアナティアラ（GS-120RT）の柄ちがいあり"
+      ],
+      [
+       "💴 値段",
+       "本体1,500円（税込1,650円）、柄つきは本体1,600円（税込1,760円）＝メーカー表示。Amazon表示 ￥1,332（2026-12-22 12:05 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "ブザーがぶらぶらしてムダ鳴りしやすい子に（ピタッと固定）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 575,
+      "url": "https://www.amazon.co.jp/dp/B07L8Q8ST1",
+      "read_at": "2026-12-22 12:05 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "音がしっかり大きいという声",
+       "学校配布品の買いかえに選ばれる"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B07L8Q8ST1",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%83%94%E3%83%96%E3%83%BC%E3%83%88%20GS-120/"
+     }
+    },
+    {
+     "name": "LED付リフレクター＆ブザー オトピカ（GS-277）",
+     "maker": "ソニック",
+     "img": "https://www.sonic-s.co.jp/wp/wp-content/uploads/2026/08/GS-277_color2000px-1024x1024.jpg",
+     "url": "https://www.sonic-s.co.jp/product/gs-277/",
+     "src_name": "ソニック",
+     "tags": [
+      "90dB",
+      "防水",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB（公式。リーフレットに「計測：1m前方」）"
+      ],
+      [
+       "🔋 電池",
+       "ブザー用とLED用で電池が別（電池別売。型番は公式ページに記載なし）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "LED：低速点滅 約350時間／高速点滅 約200時間（ブザーの時間は記載なし）"
+      ],
+      [
+       "💧 防水",
+       "生活防水（IPX4）"
+      ],
+      [
+       "👆 鳴らし方",
+       "引っぱるだけ（ピンは抜けきらない）。鳴ると赤LEDも光る"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "📏 サイズ",
+       "33×185×25mm（ブレイブは厚さ26mm）"
+      ],
+      [
+       "✨ その他",
+       "優良防犯ブザー（推奨番号25R301）。白LED2モード＋高性能リフレクター（電池が切れても反射）。ブザーとLEDが別電源なので、ライトの使いすぎでブザーが鳴らないのを防ぐ"
+      ],
+      [
+       "💴 値段",
+       "本体1,500円（税込1,650円）＝メーカー表示。Amazon表示 ￥1,232（2026-12-22 12:05 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "学童や習いごとで、暗くなってから歩くことがある子に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "new",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 17,
+      "url": "https://www.amazon.co.jp/dp/B0FPQR2H4Y",
+      "read_at": "2026-12-22 12:05 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "肩ベルトでバタつかないと好評",
+       "音が小さめに感じた声も"
+      ]
+     },
+     "newf": {
+      "date": "2025-10-29（優良防犯ブザーとして新規推奨された日。発売日そのものは公式に記載なし）",
+      "feature": "ブザーとLEDを別電源にし、反射板も付けた「防犯＋交通安全」タイプ",
+      "src": "https://www.bohan.or.jp/suishou/pdf/mokuroku20261216.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FPQR2H4Y",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%AA%E3%83%88%E3%83%94%E3%82%AB%20GS-277/"
+     }
+    },
+    {
+     "name": "ふわもこあにまるず防犯アラーム（SL025 くま・ねこ・いぬ）",
+     "maker": "クツワ",
+     "img": "https://img07.shop-pro.jp/PA01453/123/product/195144068_o1.jpg",
+     "url": "https://www.kutsuwa.co.jp/products/product-195144068/",
+     "src_name": "クツワ",
+     "tags": [
+      "90dB"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB"
+      ],
+      [
+       "🔋 電池",
+       "CR2032コイン型リチウム電池×2（別売）"
+      ],
+      [
+       "👆 鳴らし方",
+       "引っ張りピン（抜けきらない）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "33g（カバー含む）"
+      ],
+      [
+       "📏 サイズ",
+       "H160×W60×D37mm"
+      ],
+      [
+       "✨ その他",
+       "(公財)全国防犯協会連合会推奨品（推奨番号24R289）、ふわふわカバー"
+      ],
+      [
+       "💴 値段",
+       "くま 2,500円（税込2,750円）／ねこ 2,900円（税込3,190円）＝メーカー表示。Amazon表示 ￥2,218（2026-12-22 12:10 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "かわいさと優良防犯ブザーの両方がほしい子に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 37,
+      "url": "https://www.amazon.co.jp/dp/B0DCZB6Q7W",
+      "read_at": "2026-12-22 12:10 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "ランドセルで見守ってくれる見た目",
+       "留め具が弱いと感じた声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DCZB6Q7W",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%84%E3%83%AF%20%E3%81%B5%E3%82%8F%E3%82%82%E3%81%93%E3%81%82%E3%81%AB%E3%81%BE%E3%82%8B%E3%81%9A%20%E9%98%B2%E7%8A%AF%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%A0%20SL025/"
+     }
+    },
+    {
+     "name": "プーマ 防犯アラーム（PM317BK／PM318GL）",
+     "maker": "クツワ",
+     "img": "https://img07.shop-pro.jp/PA01453/123/product/190393162_o1.jpg",
+     "url": "https://www.kutsuwa.co.jp/products/product-190393162/",
+     "src_name": "クツワ",
+     "tags": [
+      "90dB",
+      "防水"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB（計測方法：前方1m、電池初期時）"
+      ],
+      [
+       "🔋 電池",
+       "アルカリ単4形乾電池×2（別売）"
+      ],
+      [
+       "💧 防水",
+       "防水等級IPX5"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "36g"
+      ],
+      [
+       "📏 サイズ",
+       "H77×W39×D25mm"
+      ],
+      [
+       "✨ その他",
+       "緊急時に電池がなくても使える笛付き、(公財)全国防犯協会連合会推奨品（PM317 推奨番号21R265・PM318 21R266、2026-05-12更新）"
+      ],
+      [
+       "💴 値段",
+       "PM317BK 2,380円（税込2,618円）／PM318GL 2,680円（税込2,948円）＝メーカー表示。Amazon表示 ￥2,020（2026-12-22 12:05 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "スポーツブランドが好きな高学年に（IPX5・笛つき）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 30,
+      "url": "https://www.amazon.co.jp/dp/B09DSK64YM",
+      "read_at": "2026-12-22 12:05 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "かっこいいと子どもに好評",
+       "笛と本体をつなぐ棒が弱そう"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09DSK64YM",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%84%E3%83%AF%20%E3%83%97%E3%83%BC%E3%83%9E%20%E9%98%B2%E7%8A%AF%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%A0%20PM317/"
+     }
+    },
+    {
+     "name": "ライトつき防犯ブザー（GE085）",
+     "maker": "アスカ（アスミックス）",
+     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE085V_A.jpg",
+     "url": "https://www.asmix.co.jp/iteminfo/ge085v/",
+     "src_name": "アスカ（アスミックス）",
+     "tags": [
+      "85dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "記載なし（公式の仕様表の音量欄が空。Amazonの商品名では85dB）"
+      ],
+      [
+       "🔋 電池",
+       "コイン型リチウム電池CR2032×1（付属）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "33g"
+      ],
+      [
+       "📏 サイズ",
+       "35×21×59mm"
+      ],
+      [
+       "✨ その他",
+       "LEDライト付き、優良防犯ブザー（推奨番号25R296、GE085V/GE085W）"
+      ],
+      [
+       "💴 値段",
+       "1,680円（税込1,848円）＝メーカー希望小売価格。Amazon表示 ￥1,200（2026-12-22 12:10 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "手元を照らすライトもほしい子に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "new",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 4,
+      "url": "https://www.amazon.co.jp/dp/B0DP6SSPBF",
+      "read_at": "2026-12-22 12:10 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が4件と少ない",
+      "points": [
+       "ライト付きで夜道に便利",
+       "もっと大音量を望む声も"
+      ]
+     },
+     "newf": {
+      "date": "2025-01-22（優良防犯ブザーとして新規推奨された日）",
+      "feature": "ライトつき・ラメ入りの小型ブザー",
+      "src": "https://www.bohan.or.jp/suishou/pdf/mokuroku20261216.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DP6SSPBF",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%82%AB%20%E3%83%A9%E3%82%A4%E3%83%88%E3%81%A4%E3%81%8D%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20GE085/"
+     }
+    },
+    {
+     "name": "防犯ブザー 反射タイプ（GE074）",
+     "maker": "アスカ（アスミックス）",
+     "img": "https://www.asmix.co.jp/wp/wp-content/uploads/GE074O_A.jpg",
+     "url": "https://www.asmix.co.jp/iteminfo/ge074on/",
+     "src_name": "アスカ（アスミックス）",
+     "tags": [
+      "88dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "88dB（公式の仕様表）"
+      ],
+      [
+       "🔋 電池",
+       "コイン型リチウム電池CR2032×1（付属）"
+      ],
+      [
+       "👆 鳴らし方",
+       "ピンプラグを引く（引き抜けるタイプ）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "32g"
+      ],
+      [
+       "📏 サイズ",
+       "52×31×50mm"
+      ],
+      [
+       "✨ その他",
+       "車のライトに反射する星形、優良防犯ブザー（推奨番号16H196）"
+      ],
+      [
+       "💴 値段",
+       "1,080円（税込1,188円）＝メーカー希望小売価格。Amazon表示 ￥840（2026-12-22 12:06 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "手ごろな値段で反射材も付けたい子に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 25,
+      "url": "https://www.amazon.co.jp/dp/B0BQC97VT4",
+      "read_at": "2026-12-22 12:06 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "星の形が子どもに好評",
+       "反射板が取れた声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BQC97VT4",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%82%AB%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20%E5%8F%8D%E5%B0%84%E3%82%BF%E3%82%A4%E3%83%97%20GE074/"
+     }
+    },
+    {
+     "name": "安全ライト防犯ブザー ピカナル（EBB257）",
+     "maker": "レイメイ藤井",
+     "img": "https://www.raymay-store.jp/upload/save_image/items/EBB257/img01.jpg",
+     "url": "https://www.raymay-store.jp/products/detail/1016",
+     "src_name": "レイメイ藤井",
+     "tags": [
+      "97dB",
+      "防水"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "97dB（本体より1m前方で測定）"
+      ],
+      [
+       "🔋 電池",
+       "リチウムイオン充電池（内蔵）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続鳴動130分以上（満充電時）、充電時間 約100分"
+      ],
+      [
+       "💧 防水",
+       "防水防塵IP65"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "32g（電池含む）"
+      ],
+      [
+       "📏 サイズ",
+       "W34×H69.8×D31.6mm"
+      ],
+      [
+       "✨ その他",
+       "安全ライト（点滅 約27時間／点灯 14.5時間）、固定ベルト。ブラックは販売終了（公式通販）"
+      ],
+      [
+       "💴 値段",
+       "税込3,520円＝メーカー表示。Amazon表示 ￥1,980（2026-12-22 12:06 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "電池交換より充電がらくなおうちに（充電式・IP65）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.7,
+      "count": 117,
+      "url": "https://www.amazon.co.jp/dp/B08JYY8FGV",
+      "read_at": "2026-12-22 12:06 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "充電式で音も大きいという声",
+       "大人でも鳴らしにくい・止めにくい声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B08JYY8FGV",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%82%A4%E3%83%A1%E3%82%A4%E8%97%A4%E4%BA%95%20%E3%83%94%E3%82%AB%E3%83%8A%E3%83%AB%20EBB257/"
+     }
+    },
+    {
+     "name": "電池切れお知らせライト付防犯ブザー（EBB172）",
+     "maker": "レイメイ藤井",
+     "img": "https://www.raymay-store.jp/upload/save_image/items/EBB172/img01.jpg",
+     "url": "https://www.raymay-store.jp/products/detail/721",
+     "src_name": "レイメイ藤井",
+     "tags": [
+      "90dB",
+      "防水",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "90dB以上（本体より1m前方で測定）"
+      ],
+      [
+       "🔋 電池",
+       "単4形乾電池×1（テスト用マンガン付属）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "連続鳴動120分以上"
+      ],
+      [
+       "💧 防水",
+       "防水防塵IP64"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "44g（電池含む）"
+      ],
+      [
+       "📏 サイズ",
+       "W28×H78×D30mm"
+      ],
+      [
+       "✨ その他",
+       "ホイッスル付き、電池切れお知らせライト、反射シール、優良防犯ブザー（推奨番号22R274）"
+      ],
+      [
+       "💴 値段",
+       "税込2,530円＝メーカー表示。Amazon表示 ￥1,880（2026-12-22 12:05 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "電池切れが心配で、笛もほしいおうちに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.8,
+      "count": 67,
+      "url": "https://www.amazon.co.jp/dp/B0BLMKPDMT",
+      "read_at": "2026-12-22 12:05 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "笛付きで鳴らない時も安心",
+       "形はもう少しおしゃれに、の声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BLMKPDMT",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%82%A4%E3%83%A1%E3%82%A4%E8%97%A4%E4%BA%95%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20EBB172/"
+     }
+    },
+    {
+     "name": "防犯ブザー 生活防水（EBB131）",
+     "maker": "レイメイ藤井",
+     "img": "https://www.raymay-store.jp/upload/save_image/items/EBB131/img01.jpg",
+     "url": "https://www.raymay-store.jp/products/detail/679",
+     "src_name": "レイメイ藤井",
+     "tags": [
+      "92dB",
+      "防水",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "92dB（本体より1m前方で測定）"
+      ],
+      [
+       "🔋 電池",
+       "ボタン電池（L1154またはLR44）×3"
+      ],
+      [
+       "💧 防水",
+       "JIS防水保護等級4（IPX4）"
+      ],
+      [
+       "👆 鳴らし方",
+       "ストラップを引く（同時にLEDが点滅）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "53g（包装資材含む）"
+      ],
+      [
+       "📏 サイズ",
+       "W35×H53.3×D31mm"
+      ],
+      [
+       "✨ その他",
+       "固定ベルト・安全ネックストラップ。※ボタン形アルカリ電池を使うブザーは優良防犯ブザー規格の対象外"
+      ],
+      [
+       "💴 値段",
+       "税込2,090円＝メーカー表示。Amazon表示 ￥1,527（2026-12-22 12:05 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "長く使えるロングセラーを選びたいおうちに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 1942,
+      "url": "https://www.amazon.co.jp/dp/B01871BJ2Q",
+      "read_at": "2026-12-22 12:05 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "中学生まで使い続けた声",
+       "ライトがほしかったという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B01871BJ2Q",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%82%A4%E3%83%A1%E3%82%A4%E8%97%A4%E4%BA%95%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC%20EBB131/"
+     }
+    },
+    {
+     "name": "耐衝撃非常用ブザー ニアミー（703563 ほか）",
+     "maker": "デビカ",
+     "img": "https://debika.co.jp/upload/save_image/productsimage/p703563/703563_01.jpg",
+     "url": "https://debika.co.jp/products/detail.php?product_id=668",
+     "src_name": "デビカ",
+     "tags": [
+      "90dB",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "約90dB（1m離れた位置で計測）"
+      ],
+      [
+       "🔋 電池",
+       "単4アルカリ乾電池×1（モニター用付属）"
+      ],
+      [
+       "💧 防水",
+       "雨の日・水濡れOK（等級の記載なし）"
+      ],
+      [
+       "👆 鳴らし方",
+       "ピンを引く（抜けきらない）。ライトも点滅"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "92g（包装資材含む）"
+      ],
+      [
+       "📏 サイズ",
+       "W34×D36×H74mm"
+      ],
+      [
+       "✨ その他",
+       "シリコンカバー＋ポリカーボネートで衝撃に強い、ボタンでライト点灯、優良防犯ブザー（推奨番号21R269、2026-07-29更新）"
+      ],
+      [
+       "💴 値段",
+       "2,000円＋消費税＝メーカー表示。Amazon表示 ￥1,555（2026-12-22 12:06 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "よく落とす・ぶつける元気な子に（耐衝撃カバー）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 171,
+      "url": "https://www.amazon.co.jp/dp/B09DPNP2ZR",
+      "read_at": "2026-12-22 12:06 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "ねこの形がかわいいと好評",
+       "厚くて重めに感じた声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09DPNP2ZR",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%87%E3%83%93%E3%82%AB%20%E3%83%8B%E3%82%A2%E3%83%9F%E3%83%BC%20%E9%9D%9E%E5%B8%B8%E7%94%A8%E3%83%96%E3%82%B6%E3%83%BC/"
+     }
+    },
+    {
+     "name": "7色に光る！非常用ブザー（703577・703578）",
+     "maker": "デビカ",
+     "img": "https://debika.co.jp/upload/save_image/productsimage/p703578/703578_01.jpg",
+     "url": "https://debika.co.jp/products/detail.php?product_id=744",
+     "src_name": "デビカ",
+     "tags": [
+      "90dB",
+      "防水",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "約90dB（1m離れた位置で計測）"
+      ],
+      [
+       "🔋 電池",
+       "CR2032×2（別売り）"
+      ],
+      [
+       "💧 防水",
+       "生活防水 IPX4"
+      ],
+      [
+       "👆 鳴らし方",
+       "グリップを引っぱる（ピンは抜けきらない）。赤LEDも点滅"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "57g（包装資材含む）"
+      ],
+      [
+       "📏 サイズ",
+       "W45×D27×H112mm"
+      ],
+      [
+       "✨ その他",
+       "LEDグリップが7色に光る（点灯/点滅切替）、優良防犯ブザー（推奨番号24R294）"
+      ],
+      [
+       "💴 値段",
+       "1,800円＋消費税＝メーカー表示。Amazon表示 ￥1,480（2026-12-22 12:06 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "夜道で目立たせたい子に（7色LEDグリップ）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "pro"
+     ],
+     "age": [],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0F64RSRLW",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%87%E3%83%93%E3%82%AB%207%E8%89%B2%E3%81%AB%E5%85%89%E3%82%8B%20%E9%9D%9E%E5%B8%B8%E7%94%A8%E3%83%96%E3%82%B6%E3%83%BC/"
+     }
+    },
+    {
+     "name": "みてねみまもりGPSトークPlus（MB06）",
+     "maker": "MIXI（みてねみまもりGPS）",
+     "img": "https://assets.mitene.us/assets/landing_page/gps/mb06/MB06_03-3c2b4d8e41b2885959e44c9cbd3876540c06a18eaa2c007817a14580ee8ca9f8.png",
+     "url": "https://mitene.us/gps/talk_plus",
+     "src_name": "MIXI（みてねみまもりGPS）",
+     "tags": [
+      "85dB",
+      "防水",
+      "見守りつき"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "約85dB（公式FAQ）"
+      ],
+      [
+       "🔋 電池",
+       "リチウムイオン2000mAh（充電式・USB Type-C）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "省エネモード（通常3分間隔）で最大3週間／高頻度モード（1.5分間隔）で最大2週間（1日2時間移動・トーク1日2往復の条件）"
+      ],
+      [
+       "💧 防水",
+       "生活防水・防塵IP54、耐衝撃IK07"
+      ],
+      [
+       "👆 鳴らし方",
+       "ストラップ（ピン）を引く。30秒鳴って自動で止まる。ピンを押し戻すと止まる"
+      ],
+      [
+       "📍 GPS・見守り",
+       "あり：鳴るとアプリに通知と位置。月額通信費748円（税込）、本体7,480円（税込）＝公式。ボイスメッセージ、到着・出発通知"
+      ],
+      [
+       "⚖️ 重さ",
+       "本体89g＋ブザーストラップ2g"
+      ],
+      [
+       "📏 サイズ",
+       "幅50×高さ98.2×厚み20mm"
+      ],
+      [
+       "✨ その他",
+       "時刻などを出すディスプレイ。LTE Cat.M1（ドコモ・KDDI・SoftBank回線を自動で切替）"
+      ],
+      [
+       "💴 値段",
+       "本体7,480円（税込）＋月額748円（税込）＝公式。Amazon表示 ￥7,480（2026-12-22 12:06 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "鳴らしたことを親がすぐ知りたい・GPSも一緒に持たせたいおうちに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "new",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.7,
+      "count": 525,
+      "url": "https://www.amazon.co.jp/dp/B0GF32FV8W",
+      "read_at": "2026-12-22 12:06 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "見守りの精度に満足の声",
+       "フリーズしてリセットが要る声も"
+      ]
+     },
+     "newf": {
+      "date": "2026年（公式の製品仕様で「発売年 2026年」。予約は2026-01-13開始・3月下旬出荷予定と報道）",
+      "feature": "GPSと防犯ブザーの一体型。鳴らすと保護者のスマホに通知",
+      "src": "https://mitene.us/gps/spec"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GF32FV8W",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%81%BF%E3%81%A6%E3%81%AD%E3%81%BF%E3%81%BE%E3%82%82%E3%82%8AGPS%E3%83%88%E3%83%BC%E3%82%AFPlus%20MB06/"
+     }
+    },
+    {
+     "name": "SwitchBot 防犯ブザー",
+     "maker": "SwitchBot",
+     "img": "https://prcdn.freetls.fastly.net/release_image/57002/111/57002-111-84ca7669807f6ecacdbc64acfea4fae0-1280x670.png",
+     "url": "https://prtimes.jp/main/html/rd/p/000000111.000057002.html",
+     "src_name": "SwitchBot",
+     "tags": [
+      "130dB",
+      "防水",
+      "見守りつき",
+      "優良防犯ブザー"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "最大130dB（メーカー発表。測定距離の記載なし）"
+      ],
+      [
+       "🔋 電池",
+       "CR2032コイン型リチウム電池×2"
+      ],
+      [
+       "⏳ 電池のもち",
+       "電池寿命の目安 約1年。ライトは最長40時間"
+      ],
+      [
+       "💧 防水",
+       "防水・防塵IP65"
+      ],
+      [
+       "👆 鳴らし方",
+       "ピンを抜く（警報ライトも高速点滅）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "あり：Appleの「探す」に対応（iPhoneで位置を確認）。月額料金なし。電池残量10%未満の通知・帰宅通知はハブ製品が必要"
+      ],
+      [
+       "⚖️ 重さ",
+       "約35g（本体のみ）"
+      ],
+      [
+       "📏 サイズ",
+       "67×33×15mm"
+      ],
+      [
+       "✨ その他",
+       "Bluetooth Low Energy（通信距離 最大約80m）、懐中電灯。優良防犯ブザーの目録には見当たらない"
+      ],
+      [
+       "💴 値段",
+       "公式価格 2,980円（単品・税込）、4,980円（2個入り）。Amazon表示 ￥2,980（2026-12-22 12:06 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "iPhoneのおうちで、月額なしで「今どこ」も知りたいときに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "new",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.4,
+      "count": 81,
+      "url": "https://www.amazon.co.jp/dp/B0F99GSBZ6",
+      "read_at": "2026-12-22 12:06 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）",
+      "points": [
+       "帰宅通知が速いという声",
+       "電池の減りが早いという声"
+      ]
+     },
+     "newf": {
+      "date": "2025-07-01（Amazon・公式サイト・楽天で販売開始と報道）",
+      "feature": "月額なしでAppleの「探す」で場所がわかる防犯ブザー",
+      "src": "https://prtimes.jp/main/html/rd/p/000000111.000057002.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0F99GSBZ6",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/SwitchBot%20%E9%98%B2%E7%8A%AF%E3%83%96%E3%82%B6%E3%83%BC/"
+     }
+    },
+    {
+     "name": "スマートトラッカー防犯ブザー（LGT-UCSS1WHM）",
+     "maker": "エレコム",
+     "img": "https://prcdn.freetls.fastly.net/release_image/26881/1200/26881-1200-f02af3893561d4c0dd0d64efb0e4aa3a-1100x500.jpg",
+     "url": "https://prtimes.jp/main/html/rd/p/000001200.000026881.html",
+     "src_name": "エレコム",
+     "tags": [
+      "100dB",
+      "防水",
+      "見守りつき"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "近接100dB以上、1m：85dB以上"
+      ],
+      [
+       "🔋 電池",
+       "リチウムイオンバッテリー（USB Type-C充電）"
+      ],
+      [
+       "⏳ 電池のもち",
+       "1回の満充電で約6か月（目安）"
+      ],
+      [
+       "💧 防水",
+       "防塵・防水IP65"
+      ],
+      [
+       "👆 鳴らし方",
+       "ピンを引く（赤色点滅ライトも作動）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "あり：Appleの「探す」対応（iPhone 7以降・iOS 16〜18）。iPhoneと連携して通報。月額料金の記載なし"
+      ],
+      [
+       "⚖️ 重さ",
+       "約35g"
+      ],
+      [
+       "📏 サイズ",
+       "幅約22×奥行約22×高さ約115mm"
+      ],
+      [
+       "✨ その他",
+       "LEDライト（白点灯・白点滅・赤点滅・緑点滅）、残量が減ると赤点滅、リングカラビナ付き。Androidは非対応"
+      ],
+      [
+       "💴 値段",
+       "店頭実勢 ¥5,980（発表時）。Amazon表示 ￥4,155（2026-12-22 12:10 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "iPhoneを持つ中高生に（充電で約6か月）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "new",
+      "pro"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.2,
+      "count": 4,
+      "url": "https://www.amazon.co.jp/dp/B0FQ4T7H5Q",
+      "read_at": "2026-12-22 12:10 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が4件と少ない",
+      "points": [
+       "紛失防止タグとして使う声",
+       "Android対応を望む声"
+      ]
+     },
+     "newf": {
+      "date": "2025-10-07（新発売の発表日）",
+      "feature": "iPhoneと連携する充電式の防犯ブザー＋トラッカー",
+      "src": "https://prtimes.jp/main/html/rd/p/000001200.000026881.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FQ4T7H5Q",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%20LGT-UCSS1WHM/"
+     }
+    },
+    {
+     "name": "ぬいぐるブザー（ぬいぐるみポーチ型防犯ブザー）",
+     "maker": "メイダイ",
+     "img": "https://prcdn.freetls.fastly.net/release_image/74339/50/74339-50-6f4f1efc74f1f7bce55159aeab62b9f6-1323x963.jpg",
+     "url": "https://prtimes.jp/main/html/rd/p/000000050.000074339.html",
+     "src_name": "メイダイ",
+     "tags": [
+      "90dB"
+     ],
+     "spec": [
+      [
+       "🔊 音量",
+       "約90dB"
+      ],
+      [
+       "👆 鳴らし方",
+       "チャームを引く（ピンが抜けきらない）"
+      ],
+      [
+       "📍 GPS・見守り",
+       "なし"
+      ],
+      [
+       "📏 サイズ",
+       "縦10cm×横10cm×厚さ2cm"
+      ],
+      [
+       "✨ その他",
+       "ポーチになるぬいぐるみ形（ミケ・ハチワレ・シマエナガ・イヌ）"
+      ],
+      [
+       "💴 値段",
+       "2,178円＝メーカー発表。Amazon表示 ￥2,178（2026-12-22 12:10 JST）"
+      ]
+     ],
+     "rank": [],
+     "fit": "「ブザーを付けたがらない」子に、ぬいぐるみ感覚で",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "new"
+     ],
+     "age": [],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 2.0,
+      "count": 1,
+      "url": "https://www.amazon.co.jp/dp/B0H2Y9FKD5",
+      "read_at": "2026-12-22 12:10 JST",
+      "note": "Amazonの商品ページに出ている星と件数（色ちがいなどの評価がまとめて数えられていることがある）。件数が1件のみ",
+      "points": []
+     },
+     "newf": {
+      "date": "2026-08-05（一般販売開始の発表日）",
+      "feature": "バッグチャームになるポーチに防犯ブザーを内蔵",
+      "src": "https://prtimes.jp/main/html/rd/p/000000050.000074339.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0H2Y9FKD5",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%A1%E3%82%A4%E3%83%80%E3%82%A4%20%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%83%96%E3%82%B6%E3%83%BC/"
+     }
     }
    ],
    "explain": [
     {
-     "q": "ランドセルのどこにつける？",
-     "a": "埼玉県警：いざという時すぐ手が届く場所・人目につく場所に（犯罪抑止効果）。首から下げるのは首が締まる危険があるので避ける。山口県教育庁：『ランドセルの肩かけ前面』など、すぐ作動できる場所に。ALSOK：利き手と逆側の肩ベルトがおすすめ（利き手ですばやく操作できる）。側面や背面は手が届きにくい。",
+     "q": "dB（デシベル）ってなに？ 10m先ではどのくらい聞こえる？",
+     "a": "防犯ブザーの「85dB」は、ブザーの正面1m・高さ1.2mで、騒音計（A特性）ではかった音の大きさです（優良防犯ブザー規格）。音は四方に広がるので、まわりに何もない所では、距離が2倍になるごとに約6dB小さくなります。これをあてはめると、1mで85dBなら、2mで約79dB、4mで約73dB、10mで約65dB（85−20＝65）になる計算です。ただしこれは計算上の目安で、建物の反射や風、車の音で実際は変わります。「1m前方」と書いていない数字は、くらべる物さしがちがうので注意してね。",
      "src": [
-      "https://www.police.pref.saitama.lg.jp/documents/21675/bouhannsokuhou-2.pdf",
-      "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/78129.pdf",
-      "https://www.alsok.co.jp/person/recommend/2005/"
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf",
+      "https://nikkenren.com/kenchiku/sound/pdf/glossary/ka-0500.pdf"
      ]
     },
     {
-     "q": "音量はどのくらいあればいい？",
-     "a": "警察庁などが平成18年に決めた性能基準は『85dB以上』。ほかに、高い音と低い音をくり返す音色、20分以上（表示音量の90%以上を保つ）鳴り続けること、子どもが簡単に操作できること。",
+     "q": "「優良防犯ブザー」の基準のくわしい中身は？",
+     "a": "全国防犯協会連合会（全防連）の規格では、①音量85dB(A)以上（正面1m）、②高い音と低い音を短い周期でくり返す音色、③表示した音量の90%以上で20分以上鳴りつづける（90dB表示なら81dBを下回るまで）、④子どもでも簡単に鳴らせて、鳴るかの点検もしやすい、⑤電池を入れたまま1mの高さからコンクリートに6方向落としても使える、などが決まっています。取り付けひもは19.6N以上の強さ、引きひもは15cm以上が望ましいとされます。公的な試験機関で3個を試験し、審査に通ると推奨品目録にのります。",
      "src": [
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf",
+      "https://www.bohan.or.jp/suishou/index.html",
       "https://www.npa.go.jp/safetylife/seianki67/index.html"
      ]
     },
     {
-     "q": "電池チェックはどのくらい？",
-     "a": "国民生活センター（2013年の調査・報道）：『最低でも1カ月に一度は保護者が動作確認』をし、電池の点検・交換も定期的に。実際に使われているブザーは電池切れなどで正常に動かない物が過半数だった。山口県教育庁も『特に電池の点検』をすすめる。",
+     "q": "音の高さ（周波数）で聞こえやすさはちがう？",
+     "a": "規格の解説によると、ブザーは小さな圧電素子と共鳴室で鳴らすので、音はだいたい2〜7kHzの高い音になります。人が聞きとりやすいのは400Hz〜6kHzあたりで、それより高くしても気づかれにくいそうです。そこで大事なのが「音のゆれ」。高い音と低い音を行き来する速さが遅いと「ピロピロ」とのんびり聞こえ、速いと「キュキュ」と緊迫感が出ます。規格は1秒に3.5〜30回の範囲にしていて、30回をこえると1つの音に聞こえてしまうためです。警察庁のページで基準に合う音のサンプルを聞けます。",
+     "src": [
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf",
+      "https://www.npa.go.jp/safetylife/seianki67/index.html"
+     ]
+    },
+    {
+     "q": "ピン式・ボタン式・スイッチ付き…鳴らし方のちがいは？",
+     "a": "いちばん多いのは、ピンを引き抜くと鳴る形です。ピンが「完全に抜けるもの」と「抜けきらないもの」があり、抜けきらない形はピンをなくして止められなくなる心配が少なめ。ボタンを約1秒おす形（レイメイ藤井 スグナル）や、左右を同時に握る形（ELPA AKB-207）は、ひもが引っかかってのムダ鳴りが起きにくいのが長所です。本体の電源スイッチで切っておける形（アスカのショコラ・パフュームなど）は誤作動を防げますが、切ったままだと鳴りません。止め方は「ピンを差しもどす」が多いので、親子で一度ためしてね。",
+     "src": [
+      "https://www.bohan.or.jp/suishou/pdf/buzzer_use.pdf",
+      "https://www.raymay-store.jp/products/detail/1015",
+      "https://www.elpa.co.jp/product/cr03/elpa1169.html",
+      "https://www.asmix.co.jp/iteminfo/ge076on/"
+     ]
+    },
+    {
+     "q": "電池の種類（CR2032・LR44・単4・充電式）でなにがちがう？",
+     "a": "コイン形リチウム電池（CR2032など）は軽くて多くの機種が使います。単4電池は重くなるかわりに長く鳴らせる機種が多く、クツワの強い防犯アラームは90dB以上が2.5時間以上つづきます。充電式はレイメイ藤井 ピカナルで満充電130分以上。注意したいのがボタン形アルカリ電池（LR44など）。破裂事故が見られたため、2016年8月25日の改正で優良防犯ブザー規格の対象から外されました。どの電池でも、全防連は「最低1か月に1回」鳴るか確かめ、音が小さくなったら交換するよう呼びかけています。",
+     "src": [
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf",
+      "https://www.bohan.or.jp/suishou/index.html",
+      "https://www.kutsuwa.co.jp/products/product-188229155/",
+      "https://www.raymay-store.jp/products/detail/1016"
+     ]
+    },
+    {
+     "q": "こわれた・電池切れ・寿命はどう見分ける？",
+     "a": "国民生活センター（2013年）は、使われているブザーの過半数が電池切れなどで正しく動いていなかったと発表しました。同じ調査では優良品10製品のうち、音量が基準に届かない物や、1mからの落下で故障する物も多く、5個中5個が音量不合格の製品もありました。目安は「前より音が小さい」「鳴り方が弱い・止まる」。規格では表示音量の90%を下回ったら電池の寿命と考えます。最近は電池が減ると光や音で知らせる機種（レイメイ藤井 カラビーナ、Ciela-001など）もあります。こわれたら販売店かメーカーへ。分解や改造はしないでね。",
      "src": [
       "https://kaden.watch.impress.co.jp/docs/news/20130906_614223.html",
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf",
+      "https://www.bohan.or.jp/suishou/index.html",
+      "https://www.raymay.co.jp/bungu/contents/release/2026/17_EBB1511/main.html"
+     ]
+    },
+    {
+     "q": "防水のIPX4・IPX5・IPX7はどうちがう？",
+     "a": "IPのあとの1つ目の数字はほこり、2つ目は水への強さです（Xは「試験していない」）。水は、4＝どの方向からの水しぶきでも大丈夫、5＝どの方向からの噴き出す水でも大丈夫、7＝決められた条件で一時的に水にしずめても浸水しない、という意味です。防犯ブザーでは、ソニック ピブートがIPX4、レイメイ藤井 スグナルがIPX5、カラビーナがIP64、ピカナルがIP65。全防連は防水をうたう物に公的機関での試験をお願いしていて、持ち歩く時だけ防水の物は「雨の中で鳴らすと音が小さくなり水が入ることがある」と書くよう決めています。",
+     "src": [
+      "https://www.sony.jp/public-display/products/GXD-L65H1/protection.html",
+      "https://www.bohan.or.jp/suishou/index.html",
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf",
+      "https://www.sonic-s.co.jp/product/gs-120/",
+      "https://www.raymay-store.jp/products/detail/718"
+     ]
+    },
+    {
+     "q": "GPSつき・見守りタイプの月額や電池のちがいは？",
+     "a": "みてねみまもりGPSトークPlusは本体7,480円＋月額748円で、ブザーを鳴らすと保護者のアプリに通知と位置が届きます（充電で最大3週間、ブザーは約85dBで30秒で自動停止）。SwitchBot 防犯ブザーは月額なしでAppleの「探す」で位置を見る形（CR2032×2で約1年、残量通知はハブが必要）。エレコムのLGT-UCSS1WHMも「探す」対応で、充電1回で約6か月。まもサーチ3（月528円・最大2か月）、BoTトーク（月528円か748円）、はろここトーク（月748円か572円）はGPSでブザーはなし。「鳴ったら親に届くか」でえらぼう。",
+     "src": [
+      "https://mitene.us/gps/talk_plus",
+      "https://mitene.us/gps/spec",
+      "https://prtimes.jp/main/html/rd/p/000000111.000057002.html",
+      "https://prtimes.jp/main/html/rd/p/000001200.000026881.html",
+      "https://mamosearch.jp/function/",
+      "https://www.bsize.com/bot",
+      "https://hellofamily.kokuyo.co.jp/view/page/hellococotalk"
+     ]
+    },
+    {
+     "q": "ランドセルのどこにつける？",
+     "a": "全防連のマニュアルでは、肩ベルトのフック（ナスカン）に付けて、必ず体の前に。ランドセル側面（オオマチ）のフックだと手が届きません。埼玉県警も「すぐ手が届く・人目につく場所」をすすめていて、目に見えること自体が犯罪をふせぐ効果になります。首から下げると首がしまる危険があるため、下げるなら強く引くと外れる安全装置（ブレイクアウェイ）つきのひもを。ALSOKは利き手と反対の肩ベルトをすすめています（利き手ですばやく引けるため）。塾や遊びのときはバッグの持ち手など、見える所に付けかえてね。",
+     "src": [
+      "https://www.bohan.or.jp/suishou/pdf/buzzer_use.pdf",
+      "https://www.police.pref.saitama.lg.jp/documents/21675/bouhannsokuhou-2.pdf",
+      "https://www.alsok.co.jp/person/recommend/2005/",
       "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/78129.pdf"
      ]
     },
     {
-     "q": "使い方の練習は？",
-     "a": "埼玉県警：どんな時に鳴らすか教え、鳴らし方・止め方を練習。普段からブザーを握るくせをつける。身の危険を感じたらためらわず鳴らす。山口県教育庁：大声を出しながら鳴らす、鳴らして投げる（止めに行くすきに逃げる）。",
+     "q": "鳴らす練習はどうやる？",
+     "a": "警視庁は、ブザーを忘れず付け、電池のチェックとブザーを鳴らす練習をするよう呼びかけています。「こんな時どうする？」と親子でシミュレーションするのもおすすめです。埼玉県警は、どんな時に鳴らすかを教え、鳴らし方と止め方を練習し、ふだんからブザーをにぎるくせをつけるよう伝えています。山口県教育庁は、大声を出しながら鳴らす・鳴らして投げる（止めに行くすきに逃げる）練習も紹介。全防連は使用上の注意を子どもと一緒に読み、月1回は鳴るか確かめることをすすめています。大きな音なので、耳のそばでは鳴らさないでね。",
      "src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/kurashi/higai/kodomo/kodomo110.html",
       "https://www.police.pref.saitama.lg.jp/documents/21675/bouhannsokuhou-2.pdf",
-      "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/78129.pdf"
+      "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/78129.pdf",
+      "https://www.bohan.or.jp/suishou/index.html",
+      "https://www.bohan.or.jp/suishou/pdf/buzzer_use.pdf"
+     ]
+    },
+    {
+     "q": "鳴らしたあとはどう動く？（いかのおすし）",
+     "a": "警視庁の「いかのおすし」は、知らない人について「いか」ない、車に「の」らない、「お」おごえを出す、「す」ぐにげる、おとなに「し」らせる、の5つ。大声が出せなくても、防犯ブザーを鳴らせば同じ効果があるとしています。全防連のマニュアルは、鳴らしたらすぐ人のいる安全な方へ走る、ブザーを投げつけたりランドセルを落としたりして逃げてもいい、と教えています。かけこめるコンビニや「子ども110番の家」を親子で歩いて確かめておくと安心。小さなことでも警察と学校に知らせてね。",
+     "src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/kurashi/higai/kodomo/kodomo110.html",
+      "https://www.bohan.or.jp/suishou/pdf/buzzer_use.pdf"
+     ]
+    },
+    {
+     "q": "まわりの大人がブザーの音を聞いたら？",
+     "a": "警察庁は、子どもを守るには周りの大人がブザーの音に気づくことが大事だとして、基準に合う音のサンプルを公開しています（平成19年11月）。全防連のマニュアルも、子どもや女性、高齢者がブザーを鳴らしている場面に出会ったら、助けが必要なので110番や119番に通報しましょう、と書いています。ブザーは「鳴らす練習」と同じくらい「聞いたら動く」ことも大切。家族みんなでサンプル音を聞いて、どんな音か覚えておくと、いざという時に気づきやすくなります。",
+     "src": [
+      "https://www.npa.go.jp/safetylife/seianki67/index.html",
+      "https://www.bohan.or.jp/suishou/pdf/buzzer_use.pdf"
+     ]
+    },
+    {
+     "q": "ネットの安いもの・中古を買うときの注意は？",
+     "a": "規格の解説によると、昔は各社の音量の書き方がばらばらだったため「正面1mではかる」に統一し、試験値以下を表示して「以上」とは書かないルールにしました。ネットでは130dBなどの大きな数字をよく見ますが、測る距離が書かれていないと他とくらべられません。規格の解説はWHOの資料を引いて、耳を守るため最大の音は110dB(A)未満が望ましいとしています。全防連の推奨品目録で型式を確かめるのが近道です。中古は電池の消耗や落とした歴がわからないので、新しい電池に替えて鳴るか確かめてね。電池ぶたが外れやすい物は、小さな子の誤飲にも注意。",
+     "src": [
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf",
+      "https://www.bohan.or.jp/suishou/pdf/mokuroku20261216.pdf",
+      "https://www.kokusen.go.jp/news/data/n-20240731_4.html"
+     ]
+    },
+    {
+     "q": "電池の破裂や誤飲の事故はあった？",
+     "a": "国民生活センターには、防犯ブザーに入っていた乾電池が破裂したというテスト依頼が3件（2017年8月〜2018年4月）あり、ほかに同様の事故も2件ありました。新入生に配られたブザーに同梱された電池で、消耗すると破裂するおそれがあると分かりました。また国民生活センター（2024年）は、コイン形リチウム電池やボタン電池を飲みこむと、食道や胃が化学やけどを起こすおそれがあり、死亡事故もあったと注意しています。優良防犯ブザー規格は、小さい電池を使うブザーは落としても電池ぶたが外れないこととしています。下の子の手の届かない所に置こうね。",
+     "src": [
+      "https://www.kokusen.go.jp/news/data/n-20180419_2.html",
+      "https://www.kokusen.go.jp/news/data/n-20240731_4.html",
+      "https://www.bohan.or.jp/suishou/pdf/kikaku.pdf"
      ]
     },
     {
      "q": "さいたま市では配っている？",
-     "a": "さいたま市は令和7年（2025年）3月、新入学児童用の防犯ブザーを（一社）埼玉県トラック協会から寄贈を受けると発表（贈呈式 3/24）。同じ時にランドセルカバー・黄色いワッペンも新入学児童用に寄贈。令和8年（2026年）分の発表は今回見つからなかった。",
+     "a": "さいたま市は令和7年（2025年）3月、新入学児童用の防犯ブザーを（一社）埼玉県トラック協会から寄贈してもらうと発表しました（贈呈式は3月24日）。同じ時に、ランドセルカバーと黄色いワッペンも新入学児童用に寄贈されています。令和8年（2026年）分の発表は今回見つかりませんでした。学校で配られる場合もあるので、買う前に入学説明会のお知らせを確かめると、2つ持ちにならずにすみます。配られたものも、月1回は鳴るか確かめてね。",
      "src": [
       "https://www.city.saitama.lg.jp/006/014/008/003/013/012/p119850.html"
      ]
@@ -1612,18 +6032,38 @@
    "guide": [
     {
      "who": "音量の基準",
-     "val": "85dB以上"
+     "val": "85dB(A)以上（正面1m・高さ1.2mではかる）"
     },
     {
      "who": "連続して鳴る時間の基準",
-     "val": "20分以上（表示音量の90%以上）"
+     "val": "20分以上（表示音量の90%以上を保つ）"
+    },
+    {
+     "who": "落下の強さ",
+     "val": "1mの高さからコンクリートへ6方向に落として異常なし"
+    },
+    {
+     "who": "音色の基準",
+     "val": "高い音と低い音を1秒に3.5〜30回くり返す"
+    },
+    {
+     "who": "引きひもの長さ（望ましい）",
+     "val": "15cm以上"
     },
     {
      "who": "動作確認",
      "val": "最低でも月1回（保護者）"
+    },
+    {
+     "who": "付ける場所",
+     "val": "肩ベルトのフックに、体の前（側面のフックは手が届かない）"
+    },
+    {
+     "who": "優良防犯ブザーの一覧",
+     "val": "全国防犯協会連合会の推奨品目録（2026-12-16版）"
     }
    ],
-   "note": "ランキング：Amazon 売れ筋ランキング「セキュリティホーン・サイレン」（2026-12-22）。メーカーの公式ページ・公的機関の資料をもとに Wollyがまとめたよ（2026-12-22 確認）。値段・順位は変わるので、買う前にたしかめてね。"
+   "note": "ランキング：Amazon 売れ筋ランキング「セキュリティホーン・サイレン」（2026-12-22）／全国防犯協会連合会 優良防犯ブザー推奨品目録（2026-12-16版）（2026-12-22）。メーカーの公式ページ・公的機関の資料をもとに Wollyがまとめたよ（2026-12-22 確認）。値段・順位は変わるので、買う前にたしかめてね。"
   },
   {
    "id": "bento",
@@ -1681,7 +6121,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     },
     {
      "name": "フレッシュランチボックス 900ml 2段（DJB-906W）",
@@ -1728,7 +6169,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     },
     {
      "name": "弁当箱 530ml 1段 汁漏れしにくい4点ロック（PFLB6AG）",
@@ -1782,7 +6224,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     },
     {
      "name": "弁当箱 ライスボーイ 700ml",
@@ -1835,7 +6278,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     },
     {
      "name": "弁当箱 ふわっと盛れる 850ml パッキン一体型 4点ロック（PALT9AG）",
@@ -1888,7 +6332,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     },
     {
      "name": "お弁当箱 子供用 450ml ふわっと盛れるドーム型ふた パンどろぼう（RBF3ANAG）",
@@ -1942,7 +6387,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     },
     {
      "name": "アンパンマン 抗菌 ロック式 おべんとう箱 280mL",
@@ -1996,7 +6442,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     },
     {
      "name": "子供用 ランチボックス 360ml ディズニープリンセス（QAF2BA）",
@@ -2044,7 +6491,8 @@
      "cats": [],
      "age": [],
      "review": null,
-     "newf": null
+     "newf": null,
+     "buy": null
     }
    ],
    "explain": [
