@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T12:22:00+09:00",
+ "at": "2026-12-22T14:47:00+09:00",
  "list": [
   {
    "id": "suito",
@@ -6068,11 +6068,55 @@
   {
    "id": "bento",
    "title": "お弁当箱、何mlがいい？",
-   "sub": "年齢ごとの容量のめやす",
+   "sub": "幼稚園・小学生・中学生・保温・機能・新商品",
    "ic": "🍱",
    "bg": "linear-gradient(150deg,#FFE3F0,#FFF6CC 60%,#DDF3FF)",
-   "lead": "「容量(ml)＝1食のkcal」の考え方で、年齢ごとのお弁当箱の大きさのめやすと、いま売れているお弁当箱をまとめたよ。",
+   "lead": "「容量(ml)＝1食のkcal」の考え方で、年齢ごとのお弁当箱の大きさのめやすと、いま売れているお弁当箱を、使いみちごとにまとめたよ。",
    "guide_t": "年齢ごとの容量のめやす",
+   "cats": [
+    [
+     "rank",
+     "🏆",
+     "ぜんぶ",
+     "Amazon「弁当箱」の売れている順。★は口コミの平均だよ。"
+    ],
+    [
+     "youji",
+     "🧸",
+     "幼稚園・保育園",
+     "280〜400mlくらい。自分で開けやすいものを中心に。"
+    ],
+    [
+     "shou",
+     "🎒",
+     "小学生",
+     "遠足・学童・行事に。400〜600mlくらい。"
+    ],
+    [
+     "chuu",
+     "⚽",
+     "中学生・部活",
+     "600ml〜。2段・どんぶり型・たっぷり入るもの。"
+    ],
+    [
+     "hoon",
+     "♨️",
+     "保温・ランチジャー",
+     "あたたかいまま食べられる保温タイプ・スープジャー。"
+    ],
+    [
+     "kinou",
+     "✨",
+     "機能",
+     "食洗機OK・レンジOK・抗菌・漏れにくい・うすい・軽いなど。"
+    ],
+    [
+     "new",
+     "🆕",
+     "新商品",
+     "ここ2年くらいに出た・新しくなったお弁当箱と、新しいところ。"
+    ]
+   ],
    "items": [
     {
      "name": "ラク軽弁当箱 L 720ml（XPM5）",
@@ -6083,7 +6127,6 @@
      "tags": [
       "720ml",
       "1段",
-      "レンジOK",
       "食洗機OK"
      ],
      "spec": [
@@ -6097,7 +6140,7 @@
       ],
       [
        "🔥 電子レンジ",
-       "OK"
+       "フタをしたままOK"
       ],
       [
        "🧽 食洗機",
@@ -6105,24 +6148,190 @@
       ],
       [
        "✨ その他",
-       "140g、日本製、17.7×14×H6.1cm"
+       "130g、そのまま冷凍OK、パッキン付きフタ、仕切り板付き、日本製、横176×奥行140×高さ64mm"
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥892（12/22）"
+       "公式 ￥898（ブラック）"
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 1位（2026-12-22）"
+      "Amazon 弁当箱 1位（2026-12-22 14:09 JST）"
      ],
      "fit": "中学生に（軽い140g）",
      "cap": "",
      "no": "Amazon 1位",
-     "cats": [],
-     "age": [],
-     "review": null,
+     "cats": [
+      "chuu",
+      "kinou"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 1267,
+      "url": "https://www.amazon.co.jp/dp/B084T6J6YT",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。サイズ違い（430ml・720ml）をまとめた件数",
+      "points": [
+       "ふたをしたままレンジが便利との声",
+       "深さがあり意外と入るという声"
+      ]
+     },
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B084T6J6YT",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20XPM5/"
+     }
+    },
+    {
+     "name": "保温・保冷真空ステンレスランチジャー 600ml（STLB1AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/550317-stlb1ag_p1a.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307550317/",
+     "src_name": "スケーター",
+     "tags": [
+      "600ml",
+      "2段",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml（中容器230ml・本体370ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "中容器のみ中フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "不可"
+      ],
+      [
+       "🧼 抗菌",
+       "抗菌容器（無機抗菌剤）"
+      ],
+      [
+       "✨ その他",
+       "保温56度以上・保冷10度以下（6時間）、410g"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥2,880（シルバー）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 2位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "高学年〜中学生の「少なめ」ランチジャーに",
+     "cap": "",
+     "no": "Amazon 2位",
+     "cats": [
+      "shou",
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 1135,
+      "url": "https://www.amazon.co.jp/dp/B09D7FH2JS",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。表示はサイズ違い（600ml・1050ml）をまとめた件数",
+      "points": [
+       "1合とおかずがしっかり入る",
+       "熱湯で予熱すると昼まで温かい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09D7FH2JS",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20STLB1AG/"
+     }
+    },
+    {
+     "name": "抗菌真空ステンレスランチジャー 丼タイプ 800ml（STLBD8AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/550386-stlbd8ag_p1_1.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307550386/",
+     "src_name": "スケーター",
+     "tags": [
+      "800ml",
+      "2段（丼型）",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "800ml（中容器320ml・本体480ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（丼型）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "中容器のみフタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "不可"
+      ],
+      [
+       "🧼 抗菌",
+       "抗菌仕様（無機抗菌剤）"
+      ],
+      [
+       "✨ その他",
+       "保温58度以上・保冷11度以下（6時間）、約495g"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥3,080（ブラック）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 4位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "部活の日に温かい丼を食べたい中学生に",
+     "cap": "",
+     "no": "Amazon 4位",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 1043,
+      "url": "https://www.amazon.co.jp/dp/B09D7LKBKY",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "部活の子に量がちょうどいい",
+       "朝に熱湯で温めると効果的という声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09D7LKBKY",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20STLBD8AG/"
+     }
     },
     {
      "name": "フレッシュランチボックス 900ml 2段（DJB-906W）",
@@ -6161,16 +6370,108 @@
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 5位（2026-12-22）"
+      "Amazon 弁当箱 5位（2026-12-22 14:09 JST）"
      ],
      "fit": "部活の日・夏場に（保冷ケース付き）",
      "cap": "",
      "no": "Amazon 5位",
-     "cats": [],
-     "age": [],
-     "review": null,
+     "cats": [
+      "chuu"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 2141,
+      "url": "https://www.amazon.co.jp/dp/B0CNJRM2LG",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。サーモスの同系ランチボックスをまとめた件数",
+      "points": [
+       "2段で深く、ごはんがたっぷり入る",
+       "保冷ケースの表面がはがれた声も"
+      ]
+     },
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CNJRM2LG",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20DJB-906W/"
+     }
+    },
+    {
+     "name": "フレッシュランチボックス 570ml パッキンなし（DJV-570）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_djv-00.jpg",
+     "url": "https://www.thermos.jp/product/series/djv-00.html",
+     "src_name": "サーモス",
+     "tags": [
+      "570ml",
+      "1段",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "570ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタをしたままOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "パッキンなし（フタと本体だけ）、角のない形、ドーム型フタ、TPX樹脂、約0.1kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 6位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "洗い物をラクにしたい家庭の中学年に",
+     "cap": "",
+     "no": "Amazon 6位",
+     "cats": [
+      "shou",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 156,
+      "url": "https://www.amazon.co.jp/dp/B0G1WPS2WF",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "パッキンなしで洗いやすい",
+       "汁気は漏れるので注意という声"
+      ]
+     },
+     "newf": {
+      "date": "2025-12-01",
+      "feature": "パッキンなし・フタと本体だけのシンプル設計",
+      "src": "https://www.thermos.jp/info/pdf/20251125112934.pdf"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0G1WPS2WF",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20DJV-570/"
+     }
     },
     {
      "name": "弁当箱 530ml 1段 汁漏れしにくい4点ロック（PFLB6AG）",
@@ -6212,20 +6513,243 @@
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥558（12/22）"
+       "公式 ￥1,300"
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 6位（2026-12-22）"
+      "Amazon 弁当箱 7位（2026-12-22 14:09 JST）"
      ],
      "fit": "小学校低〜中学年に（給食基準530〜650kcalの範囲）",
      "cap": "",
-     "no": "Amazon 6位",
-     "cats": [],
-     "age": [],
-     "review": null,
+     "no": "Amazon 7位",
+     "cats": [
+      "shou"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 662,
+      "url": "https://www.amazon.co.jp/dp/B09SG418WZ",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。色・柄・段数ちがいをまとめた件数（2段の感想もまじる）",
+      "points": [
+       "パッキン一体で洗いやすいという声",
+       "留め具の割れを書いた声もある"
+      ]
+     },
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09SG418WZ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PFLB6AG/"
+     }
+    },
+    {
+     "name": "真空断熱スープランチセット 1.0L（JEH-1000）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/jeh1000_bkgy.jpg",
+     "url": "https://www.thermos.jp/product/detail/jeh-1000.html",
+     "src_name": "サーモス",
+     "tags": [
+      "3容器",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "スープジャー0.2L＋容器0.4L×2"
+      ],
+      [
+       "🍱 段数",
+       "3容器"
+      ],
+      [
+       "🔥 電子レンジ",
+       "容器はOK（フタは不可）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（食洗機対応モデル）"
+      ],
+      [
+       "✨ その他",
+       "保温55℃以上（ポーチ入り58℃以上・6時間）、専用ポーチ（洗濯機OK）、約0.5kg"
+      ],
+      [
+       "💴 値段",
+       "メーカー希望小売価格 9,900円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 8位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "部活の日にスープ＋ごはん＋おかずをたっぷり食べたい子に",
+     "cap": "",
+     "no": "Amazon 8位",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 174,
+      "url": "https://www.amazon.co.jp/dp/B0FKFM9K9M",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "大容量なのに見た目がコンパクト",
+       "スープ容器は小さめという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FKFM9K9M",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JEH-1000/"
+     }
+    },
+    {
+     "name": "弁当箱 ふわっと盛れる 850ml パッキン一体型 4点ロック（PALT9AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/1/palt9__p2.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307521591/",
+     "src_name": "スケーター",
+     "tags": [
+      "850ml",
+      "1段（仕切り一体）",
+      "食洗機OK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "850ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（仕切り一体）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "🧼 抗菌",
+       "無機抗菌剤（練込）"
+      ],
+      [
+       "✨ その他",
+       "パッキン一体型フタ、4点ロック、ドーム型、総重量265g、210×136×62mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,480（ブラック）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 9位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "中学生・部活でよく食べる子に",
+     "cap": "",
+     "no": "Amazon 9位",
+     "cats": [
+      "chuu",
+      "kinou"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 749,
+      "url": "https://www.amazon.co.jp/dp/B09364QYDB",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "高学年〜中学生でも足りる容量",
+       "ヒンジやフタの傷を気にする声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09364QYDB",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PALT9AG/"
+     }
+    },
+    {
+     "name": "ランタス カフェ丼 620ml 食洗機対応（HLB-CD620S）",
+     "maker": "アスベル",
+     "img": "https://www.asvel.co.jp/assets/documents/products/lunchbox/3607_1.jpg",
+     "url": "https://www.asvel.co.jp/product/item/a3607",
+     "src_name": "アスベル",
+     "tags": [
+      "2段（丼型）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "ご飯0.31L＋おかず0.31L"
+      ],
+      [
+       "🍱 段数",
+       "2段（丼型）"
+      ],
+      [
+       "🧽 食洗機",
+       "食洗機対応モデル"
+      ],
+      [
+       "✨ その他",
+       "ステンレス真空断熱で保温・保冷、幅14.5×奥行13.8×高さ11cm"
+      ],
+      [
+       "💴 値段",
+       "参考価格 2,798円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 11位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "丼やカレーを温かく食べたい高学年〜中学生に",
+     "cap": "",
+     "no": "Amazon 11位",
+     "cats": [
+      "shou",
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 78,
+      "url": "https://www.amazon.co.jp/dp/B0G4CQ7TS1",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "食洗機OKで後片付けがラク",
+       "思ったより小さいという声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0G4CQ7TS1",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%83%99%E3%83%AB%20HLB-CD620S/"
+     }
     },
     {
      "name": "弁当箱 ライスボーイ 700ml",
@@ -6270,41 +6794,61 @@
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 10位（2026-12-22）"
+      "Amazon 弁当箱 13位（2026-12-22 14:09 JST）"
      ],
      "fit": "小学校高学年〜中学生に（洗うパーツが2つだけ）",
      "cap": "",
-     "no": "Amazon 10位",
-     "cats": [],
-     "age": [],
-     "review": null,
+     "no": "Amazon 13位",
+     "cats": [
+      "chuu",
+      "kinou"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 456,
+      "url": "https://www.amazon.co.jp/dp/B0CJTJ4WKM",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "洗いやすく汁もれしにくいと好評",
+       "300/400mlの分け方に不満の声も"
+      ]
+     },
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CJTJ4WKM",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20%E3%83%A9%E3%82%A4%E3%82%B9%E3%83%9C%E3%83%BC%E3%82%A4%20700/"
+     }
     },
     {
-     "name": "弁当箱 ふわっと盛れる 850ml パッキン一体型 4点ロック（PALT9AG）",
-     "maker": "スケーター",
-     "img": "https://www.skater-onlineshop.com/img/goods/1/palt9__p2.jpg",
-     "url": "https://www.skater-onlineshop.com/shop/g/g4973307521591/",
-     "src_name": "スケーター",
+     "name": "抗菌ライスボーイMAX 1300",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-67/01.jpg",
+     "url": "https://cb-j.com/products/006-67/",
+     "src_name": "シービージャパン",
      "tags": [
-      "850ml",
-      "1段",
+      "300ml",
+      "1段（固定仕切り）",
       "食洗機OK",
       "抗菌"
      ],
      "spec": [
       [
        "🥤 容量",
-       "850ml"
+       "1,300ml"
       ],
       [
        "🍱 段数",
-       "1段"
+       "1段（固定仕切り）"
       ],
       [
        "🔥 電子レンジ",
-       "Amazon掲載に明記なし"
+       "フタを外してOK"
       ],
       [
        "🧽 食洗機",
@@ -6312,28 +6856,190 @@
       ],
       [
        "🧼 抗菌",
-       "銀イオン配合"
+       "フタ・本体・パッキンすべて抗菌（JIS Z 2801準拠）"
       ],
       [
        "✨ その他",
-       "ご飯はお茶碗約2.1杯（半分に入れた場合）、280g"
+       "4点ロック＋Wシーリング、パッキン一体で洗うパーツ2つ、228g、ご飯はお茶碗約7杯分"
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥1,400（12/22）"
+       "公式 1,540円（税込）"
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 11位（2026-12-22）"
+      "Amazon 弁当箱 14位（2026-12-22 14:09 JST）"
      ],
-     "fit": "中学生・部活でよく食べる子に",
+     "fit": "部活でとにかくたくさん食べる子に（1.3L）",
      "cap": "",
-     "no": "Amazon 11位",
-     "cats": [],
-     "age": [],
-     "review": null,
+     "no": "Amazon 14位",
+     "cats": [
+      "chuu",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 155,
+      "url": "https://www.amazon.co.jp/dp/B0FWB29KHR",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "高校生男子でも満足の大容量",
+       "丈夫で汁もれの心配が少ない"
+      ]
+     },
+     "newf": {
+      "date": "2025-09",
+      "feature": "1300ml／1600mlの特大サイズ",
+      "src": "https://prtimes.jp/main/html/rd/p/000000310.000077335.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FWB29KHR",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20%E3%83%A9%E3%82%A4%E3%82%B9%E3%83%9C%E3%83%BC%E3%82%A4MAX%201300/"
+     }
+    },
+    {
+     "name": "抗菌 2段ふわっと弁当箱 850ml 保冷ランチバッグ付き（KCPFLW9AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/2_57342-2-kcpflw9ag.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307573422/",
+     "src_name": "スケーター",
+     "tags": [
+      "850ml",
+      "2段（入れ子）",
+      "食洗機OK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "850ml（上段330ml・下段520ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（入れ子）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "🧼 抗菌",
+       "SIAA認証（ランチバッグ除く）"
+      ],
+      [
+       "✨ その他",
+       "ドーム型ふた、4点ロック、保冷ランチバッグ付き、弁当箱260g、弁当箱は日本製"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,600（ブラック）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 15位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "部活の日の中学生に（保冷バッグつき）",
+     "cap": "",
+     "no": "Amazon 15位",
+     "cats": [
+      "chuu"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.7,
+      "count": 899,
+      "url": "https://www.amazon.co.jp/dp/B09L46GXVC",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "安くて大きさもちょうどいい",
+       "レンジを重ねてフタが変形した声"
+      ]
+     },
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09L46GXVC",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20KCPFLW9AG/"
+     }
+    },
+    {
+     "name": "クロミ フェイス形ランチボックス 320ml",
+     "maker": "サンリオ",
+     "img": "https://shop.sanrio.co.jp/photo/item/2409627917/zz-2409627917_KU_--1.jpg",
+     "url": "https://shop.sanrio.co.jp/item/detail/1_1_2409627917_1/KU_-/-",
+     "src_name": "サンリオ",
+     "tags": [
+      "320ml",
+      "1段"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "約320ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "不可（温蔵庫・食器乾燥機も不可）"
+      ],
+      [
+       "✨ その他",
+       "立体的な顔の形、ランチベルト付き、約幅18.3×奥行8.6×高さ5.3cm、中国製"
+      ],
+      [
+       "💴 値段",
+       "公式 990円"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 16位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "クロミ好きの年少〜年中さんに",
+     "cap": "",
+     "no": "Amazon 16位",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 124,
+      "url": "https://www.amazon.co.jp/dp/B0DGBW7VTC",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "見た目がかわいく癒される",
+       "かなり小さめという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DGBW7VTC",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%E5%BD%A2%E3%83%A9%E3%83%B3%E3%83%81%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%AF%E3%83%AD%E3%83%9F/"
+     }
     },
     {
      "name": "お弁当箱 子供用 450ml ふわっと盛れるドーム型ふた パンどろぼう（RBF3ANAG）",
@@ -6374,21 +7080,103 @@
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥991（12/22）"
+       "公式 ￥1,485"
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 16位（2026-12-22）",
-      "同じ450mlシリーズのポケモン柄が18位"
+      "Amazon 弁当箱 17位（2026-12-22 14:09 JST）"
      ],
      "fit": "年長〜小学校低学年の遠足に",
      "cap": "",
-     "no": "Amazon 16位",
-     "cats": [],
-     "age": [],
-     "review": null,
+     "no": "Amazon 17位",
+     "cats": [
+      "youji",
+      "shou"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 35,
+      "url": "https://www.amazon.co.jp/dp/B0C93WQG59",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "3歳〜6歳ごろまで使えそうという声",
+       "容量がちょうどいいと好評"
+      ]
+     },
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0C93WQG59",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20RBF3ANAG/"
+     }
+    },
+    {
+     "name": "フレッシュランチボックス 2段 スリム 635ml（DSA-605W）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_dsa-05w.jpg",
+     "url": "https://www.thermos.jp/product/detail/dsa-605w.html",
+     "src_name": "サーモス",
+     "tags": [
+      "635ml",
+      "2段（食後は下容器に収納）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "635ml（上230ml・下405ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（食後は下容器に収納）"
+      ],
+      [
+       "🧽 食洗機",
+       "全パーツOK"
+      ],
+      [
+       "✨ その他",
+       "奥行き6cmのスリム形、保冷ケース付き、約0.3kg、ハシは付属しない"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 18位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "通学かばんが薄い高学年に（奥行6cm）",
+     "cap": "",
+     "no": "Amazon 18位",
+     "cats": [
+      "shou",
+      "kinou"
+     ],
+     "age": [
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 332,
+      "url": "https://www.amazon.co.jp/dp/B0DNMQLS6T",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。容量違い（635ml・815ml）をまとめた件数",
+      "points": [
+       "スリムでかばんに入れやすい",
+       "たくさん食べる人には小さめ"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DNMQLS6T",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20DSA-605W/"
+     }
     },
     {
      "name": "アンパンマン 抗菌 ロック式 おべんとう箱 280mL",
@@ -6434,16 +7222,372 @@
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 28位（2026-12-22）"
+      "Amazon 弁当箱 20位（2026-12-22 14:09 JST）"
      ],
      "fit": "年少さん・はじめてのお弁当に（小さめ・自分で開けやすい）",
      "cap": "",
-     "no": "Amazon 28位",
-     "cats": [],
-     "age": [],
-     "review": null,
+     "no": "Amazon 20位",
+     "cats": [
+      "youji",
+      "kinou"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 78,
+      "url": "https://www.amazon.co.jp/dp/B0CWV6KCKS",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "少食の子にちょうどいい量という声",
+       "アンパンマンで食べる気が出るとの声"
+      ]
+     },
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CWV6KCKS",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%83%83%E3%82%AF%20%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%20%E3%81%8A%E3%81%B9%E3%82%93%E3%81%A8%E3%81%86%E7%AE%B1%20280/"
+     }
+    },
+    {
+     "name": "ハローキティ レリーフ付きランチボックス 360ml",
+     "maker": "サンリオ",
+     "img": "https://shop.sanrio.co.jp/photo/item/2308013749/zz-2308013749_KT_--1.jpg",
+     "url": "https://shop.sanrio.co.jp/item/detail/1_1_2308013749_1/KT_-/-",
+     "src_name": "サンリオ",
+     "tags": [
+      "360ml",
+      "1段（中子1個付き）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "360ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中子1個付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "不可（温蔵庫・食器乾燥機も不可）"
+      ],
+      [
+       "🧼 抗菌",
+       "抗菌（加工の種類は記載なし）"
+      ],
+      [
+       "✨ その他",
+       "密閉式、名前シール付き、油汚れが落ちやすい加工、ご飯は子ども用茶碗約1杯分、日本製"
+      ],
+      [
+       "💴 値段",
+       "公式 1,870円"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 28位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "キティ好きの年中〜年長さんに",
+     "cap": "",
+     "no": "Amazon 28位",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 109,
+      "url": "https://www.amazon.co.jp/dp/B0CD33W43X",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "年少〜4歳にぴったりの量",
+       "立体のキティがかわいいと好評"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CD33W43X",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20%E3%83%AC%E3%83%AA%E3%83%BC%E3%83%95%E4%BB%98%E3%81%8D%E3%83%A9%E3%83%B3%E3%83%81%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%AD%E3%83%86%E3%82%A3/"
+     }
+    },
+    {
+     "name": "ランタス WTL-800 パッキン一体型 800ml",
+     "maker": "アスベル",
+     "img": "https://www.asvel.co.jp/assets/documents/products/lunchbox/3549_1.jpg",
+     "url": "https://www.asvel.co.jp/product/item/a3549",
+     "src_name": "アスベル",
+     "tags": [
+      "800ml",
+      "1段"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "800ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "✨ その他",
+       "パッキン一体型（外さず洗える）、4点ロック、幅12.4×奥行6.0×高さ20.9cm"
+      ],
+      [
+       "💴 値段",
+       "参考価格 1,098円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 30位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "洗いやすさ重視の中学生に（パッキンを外さない）",
+     "cap": "",
+     "no": "Amazon 30位",
+     "cats": [
+      "chuu",
+      "kinou"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 67,
+      "url": "https://www.amazon.co.jp/dp/B0FB89QKWD",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "パッキン一体＋食洗機で洗うのがラク",
+       "角が丸くスポンジで洗いやすい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FB89QKWD",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%83%99%E3%83%AB%20WTL-800/"
+     }
+    },
+    {
+     "name": "抗菌ふわっとフタ弁当箱 2段 600ml（PFLW4AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/pflw4_fine_style_bk.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307531880/",
+     "src_name": "スケーター",
+     "tags": [
+      "600ml",
+      "2段（入れ子で1段に収納）",
+      "食洗機OK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml（上段230ml・下段370ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（入れ子で1段に収納）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタ・中フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "🧼 抗菌",
+       "SIAA認証（無機抗菌剤・練込）"
+      ],
+      [
+       "✨ その他",
+       "ドーム型ふた、4点ロック、日本製、約169×100×90mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,400（ファインスタイル）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 34位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "小学校中学年の遠足・学童に",
+     "cap": "",
+     "no": "Amazon 34位",
+     "cats": [
+      "shou"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.8,
+      "count": 216,
+      "url": "https://www.amazon.co.jp/dp/B0BV1XXR9C",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "ドームのフタで盛り付けやすい",
+       "留め具が割れたという声もある"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0BV1XXR9C",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PFLW4AG/"
+     }
+    },
+    {
+     "name": "薄型弁当箱 抗菌フードマン 500",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-42/01.jpg",
+     "url": "https://cb-j.com/products/006-42/",
+     "src_name": "シービージャパン",
+     "tags": [
+      "500ml",
+      "1段（中仕切り一体）",
+      "食洗機OK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "500ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中仕切り一体）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "🧼 抗菌",
+       "抗菌加工"
+      ],
+      [
+       "✨ その他",
+       "立てて運べる薄型（高さ35mm）、Wシーリング＆4点ロック、パッキン一体、231g"
+      ],
+      [
+       "💴 値段",
+       "公式 1,980円（税抜表示）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 36位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "教科書といっしょに立てて運びたい低〜中学年に",
+     "cap": "",
+     "no": "Amazon 36位",
+     "cats": [
+      "shou",
+      "kinou"
+     ],
+     "age": [
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 227,
+      "url": "https://www.amazon.co.jp/dp/B0CBS2HHJH",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "薄くてかばんに入れやすい",
+       "横にしても汁もれしにくい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CBS2HHJH",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20%E3%83%95%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%20500/"
+     }
+    },
+    {
+     "name": "ポケモン モンスターボール型ランチボックス 310ml（LMS3）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/imgrc0095169819.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307645563/",
+     "src_name": "スケーター",
+     "tags": [
+      "310ml",
+      "2段（ボール型）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "310ml（本体170ml＋容器140ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（ボール型）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "容器本体はフタを外してOK"
+      ],
+      [
+       "✨ その他",
+       "底が平らで転がらない、165g、中国製、直径110×高さ104mm"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 39位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "ポケモン好きの年少さんに（公式も「年少さんにピッタリ」）",
+     "cap": "",
+     "no": "Amazon 39位",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 52,
+      "url": "https://www.amazon.co.jp/dp/B0CH9C6BPF",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "見た目で子どもが大喜び",
+       "小さめで年少〜少食向きという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CH9C6BPF",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20LMS3/"
+     }
     },
     {
      "name": "子供用 ランチボックス 360ml ディズニープリンセス（QAF2BA）",
@@ -6453,7 +7597,7 @@
      "src_name": "スケーター",
      "tags": [
       "360ml",
-      "1段",
+      "1段（中子付き）",
       "食洗機OK"
      ],
      "spec": [
@@ -6463,11 +7607,11 @@
       ],
       [
        "🍱 段数",
-       "1段"
+       "1段（中子付き）"
       ],
       [
        "🔥 電子レンジ",
-       "Amazonの掲載に記載なし"
+       "フタを外してOK"
       ],
       [
        "🧽 食洗機",
@@ -6475,24 +7619,2951 @@
       ],
       [
        "✨ その他",
-       "日本製、横14.8×縦12.3×高5.6cm"
+       "ドーム型ふた、高い仕切り、名前シール付き、日本製、横148×奥行123×高さ56mm"
       ],
       [
        "💴 値段",
-       "Amazon表示 ￥1,291（12/22）"
+       "公式 ￥1,870（27年柄）"
       ]
      ],
      "rank": [
-      "Amazon 弁当箱 54位（2026-12-22）"
+      "Amazon 弁当箱 40位（2026-12-22 14:09 JST）"
      ],
      "fit": "年中〜年長さんに（400ml目安より少し小さめ。少食の子にも）",
      "cap": "",
-     "no": "Amazon 54位",
-     "cats": [],
-     "age": [],
+     "no": "Amazon 40位",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
      "review": null,
      "newf": null,
-     "buy": null
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FSK91SJ6",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20QAF2BA/"
+     }
+    },
+    {
+     "name": "丼ランチボックス 840ml（PDN9）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/pdn9_36736_01.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307367366/",
+     "src_name": "スケーター",
+     "tags": [
+      "840ml",
+      "2段（丼型）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "840ml（中容器340ml・本体500ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（丼型）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタ・中ブタを外してOK"
+      ],
+      [
+       "✨ その他",
+       "具を後のせ、持ち手付きフタ、日本製、直径136×121mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,100（ブルックリン）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 45位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "丼・麺が好きな中学生に（保温なし・レンジで）",
+     "cap": "",
+     "no": "Amazon 45位",
+     "cats": [
+      "chuu"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 1203,
+      "url": "https://www.amazon.co.jp/dp/B06XGBNDFV",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "丼メニューが作れて便利",
+       "フタが閉まりにくいという声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B06XGBNDFV",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PDN9/"
+     }
+    },
+    {
+     "name": "食洗機対応 4点ロックランチボックス 900ml（YZFL9）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/35211-9-yzfl9.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307352119/",
+     "src_name": "スケーター",
+     "tags": [
+      "900ml",
+      "1段",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "900ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（業務用除く）"
+      ],
+      [
+       "✨ その他",
+       "4点ロック、ご飯はお茶碗2.2杯分（半分に入れた場合）、日本製、約191×140×63mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,300（ブルックリン）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 49位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "男子中学生・運動部に（大和市の目安900ml）",
+     "cap": "",
+     "no": "Amazon 49位",
+     "cats": [
+      "chuu"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 1166,
+      "url": "https://www.amazon.co.jp/dp/B01M1550NM",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "食洗機OKで洗うのがラク",
+       "横長で深く詰めやすいという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B01M1550NM",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20YZFL9/"
+     }
+    },
+    {
+     "name": "抗菌タイトランチボックス 2段 600ml クロミ（YZW3AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/yzw3aag_65606_01__ku.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307656064/",
+     "src_name": "スケーター",
+     "tags": [
+      "600ml",
+      "2段",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml（上段300ml・下段300ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタ・シールブタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "不可（食洗機・乾燥機は使えない）"
+      ],
+      [
+       "🧼 抗菌",
+       "SIAA認証（無機抗菌剤・練込）"
+      ],
+      [
+       "✨ その他",
+       "15cmの箸付き、仕切り付き、日本製、約176×83×80mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,980"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 50位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "サンリオ好きの中学年〜高学年に（箸もセット）",
+     "cap": "",
+     "no": "Amazon 50位",
+     "cats": [
+      "shou"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 96,
+      "url": "https://www.amazon.co.jp/dp/B0CLTKFGY8",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "見た目より容量があるという声",
+       "パッキンが外れやすいとの声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CLTKFGY8",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20YZW3AG/"
+     }
+    },
+    {
+     "name": "フレッシュランチボックス アルミ 800ml（DAA-800）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_daa-00.jpg",
+     "url": "https://www.thermos.jp/product/detail/daa-800.html",
+     "src_name": "サーモス",
+     "tags": [
+      "800ml",
+      "1段",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "800ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "記載なし（アルミ製）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（中性洗剤に限る）"
+      ],
+      [
+       "✨ その他",
+       "内側ふっ素コーティングで汚れが落ちやすい、ドーム型フタ、パッキン・仕切り・ベルト付き、約0.2kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 51位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "軽いアルミで大容量がほしい中学生に（0.2kg）",
+     "cap": "",
+     "no": "Amazon 51位",
+     "cats": [
+      "chuu",
+      "kinou"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 723,
+      "url": "https://www.amazon.co.jp/dp/B09M8D6RVQ",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "油汚れが落ちやすく乾きが早い",
+       "軽くて洗うのがラク"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B09M8D6RVQ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20DAA-800/"
+     }
+    },
+    {
+     "name": "子供用 アルミ弁当箱 370ml（ALB5NV）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/alb5nv_58804.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307588044/",
+     "src_name": "スケーター",
+     "tags": [
+      "370ml",
+      "1段"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "370ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "記載なし（アルミ製）"
+      ],
+      [
+       "✨ その他",
+       "保温庫にそのまま入れられるアルミ製、中子・名前シール・ランチベルト付き、日本製、奥行97×横134×高さ42mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥2,750（はらぺこあおむし柄）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 53位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "園に保温庫がある子に（アルミで温め可）",
+     "cap": "",
+     "no": "Amazon 53位",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 15,
+      "url": "https://www.amazon.co.jp/dp/B0DM4LSD37",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "園指定のアルミ弁当箱にちょうどいい",
+       "軽くて丈夫、乾きやすいという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DM4LSD37",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20ALB5NV/"
+     }
+    },
+    {
+     "name": "MECLID 洗いやすく開けやすいスリムランチボックス 320×2",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-87/01.jpg",
+     "url": "https://cb-j.com/products/006-87/",
+     "src_name": "シービージャパン",
+     "tags": [
+      "640ml",
+      "2段"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "640ml（320ml×2）"
+      ],
+      [
+       "🍱 段数",
+       "2段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "公式ページに記載なし"
+      ],
+      [
+       "🧽 食洗機",
+       "公式ページに記載なし"
+      ],
+      [
+       "✨ その他",
+       "レバーを持ち上げるだけで開くフタ、スリムな縦型、2段で203g、中国製"
+      ],
+      [
+       "💴 値段",
+       "公式 1,760円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 55位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "フタを開けるのが苦手な子・薄いかばんの高学年に",
+     "cap": "",
+     "no": "Amazon 55位",
+     "cats": [
+      "shou",
+      "new"
+     ],
+     "age": [
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 69,
+      "url": "https://www.amazon.co.jp/dp/B0H6HPNBS9",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "密閉がしっかりで漏れにくい",
+       "開け方に最初とまどう声も"
+      ]
+     },
+     "newf": {
+      "date": "2026-06",
+      "feature": "レバーで開けやすいフタのスリム2段",
+      "src": "https://prtimes.jp/main/html/rd/p/000000411.000077335.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0H6HPNBS9",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20MECLID%20%E3%83%A9%E3%83%B3%E3%83%81%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9/"
+     }
+    },
+    {
+     "name": "盛り付けしやすい弁当箱 ドームマン 600",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-48/01.jpg",
+     "url": "https://cb-j.com/products/006-48/",
+     "src_name": "シービージャパン",
+     "tags": [
+      "600ml",
+      "1段（中仕切り一体）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中仕切り一体）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（食洗器・乾燥機使用可）"
+      ],
+      [
+       "✨ その他",
+       "ドーム蓋、4点ロック＋ダブルシーリング、パーツはフタと本体の2つ、160g"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 60位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "洗うパーツを少なくしたい中学年に",
+     "cap": "",
+     "no": "Amazon 60位",
+     "cats": [
+      "shou",
+      "kinou"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 341,
+      "url": "https://www.amazon.co.jp/dp/B0CVMTD1KH",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。表示はドームマン400・600をまとめた件数",
+      "points": [
+       "ご飯とおかずが分かれて汁が移らない",
+       "高さがあり面積は小さめ"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CVMTD1KH",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20%E3%83%89%E3%83%BC%E3%83%A0%E3%83%9E%E3%83%B3%20600/"
+     }
+    },
+    {
+     "name": "バイオマス 箸付き弁当箱 1000ml（PLB10HB）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/2/plb10hb_67009_p1.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307670091/",
+     "src_name": "スケーター",
+     "tags": [
+      "1000ml",
+      "1段",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1000ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタ・中フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "バイオマス原料使用、18cm箸・仕切り・ランチベルト付き、日本製、208×126×70mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,800（アッシュカラーブルー）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 64位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "よく食べる部活生に（1L・箸つき）",
+     "cap": "",
+     "no": "Amazon 64位",
+     "cats": [
+      "chuu"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.1,
+      "count": 58,
+      "url": "https://www.amazon.co.jp/dp/B0DNDJGVNB",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "高校生男子にも足りる容量",
+       "フタに小さな傷があったという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DNDJGVNB",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PLB10HB/"
+     }
+    },
+    {
+     "name": "丸型ランチボックス 2段 500ml スパイダーマン（ONWR1）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/23455_01.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307234552/",
+     "src_name": "スケーター",
+     "tags": [
+      "500ml",
+      "2段（食後は1段に収納）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "500ml（上段230ml・下段270ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（食後は1段に収納）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "説明文に記載なし（ページのキーワードに「電子レンジ対応」）"
+      ],
+      [
+       "🧽 食洗機",
+       "不可（ページのキーワード）"
+      ],
+      [
+       "✨ その他",
+       "丸型おにぎり1個が袋のまま入る、ミニフォーク付き、汁もれ防止の機能は強くない（公式の注意）、日本製"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,210"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 68位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "遠足でおにぎり派の低学年に（汁気の少ないおかずで）",
+     "cap": "",
+     "no": "Amazon 68位",
+     "cats": [
+      "shou"
+     ],
+     "age": [
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 424,
+      "url": "https://www.amazon.co.jp/dp/B00FFU4UPQ",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "子どもが喜ぶキャラ柄",
+       "詰めすぎるとフタが閉めにくい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B00FFU4UPQ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20ONWR1/"
+     }
+    },
+    {
+     "name": "ラク軽弁当箱 S 430ml（XPM3）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/xpm3_black.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307496264/",
+     "src_name": "スケーター",
+     "tags": [
+      "430ml",
+      "1段",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "430ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタをしたままOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "100g、そのまま冷凍OK、パッキン付きフタ、仕切り付き、耐熱-20〜140度、日本製"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥698（ブラック）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 70位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "年長さん〜低学年の遠足に（軽い100g）",
+     "cap": "",
+     "no": "Amazon 70位",
+     "cats": [
+      "youji",
+      "shou",
+      "kinou"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 70,
+      "url": "https://www.amazon.co.jp/dp/B099JFP4DL",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "2歳〜保育園の量にちょうどいい",
+       "軽くて洗いやすいと好評"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B099JFP4DL",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20XPM3/"
+     }
+    },
+    {
+     "name": "GOMOG ランチボックス 550",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-72/01.jpg",
+     "url": "https://cb-j.com/products/006-72/",
+     "src_name": "シービージャパン",
+     "tags": [
+      "550ml",
+      "1段（中仕切り付き）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "550ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中仕切り付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "内側シボ加工でご飯がこびり付きにくい、冷凍OK、141g"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 73位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "カラフル好きの中学年に（ご飯がこびりつきにくい）",
+     "cap": "",
+     "no": "Amazon 73位",
+     "cats": [
+      "shou",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 80,
+      "url": "https://www.amazon.co.jp/dp/B0GCCXFQ3G",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "固定の仕切りで詰めやすい",
+       "ご飯がこびりつかず洗いやすい"
+      ]
+     },
+     "newf": {
+      "date": "2025-12",
+      "feature": "シボ加工でご飯粒がつきにくい",
+      "src": "https://prtimes.jp/main/html/rd/p/000000343.000077335.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GCCXFQ3G",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20GOMOG%20%E3%83%A9%E3%83%B3%E3%83%81%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20550/"
+     }
+    },
+    {
+     "name": "ダイカットランチボックス 300ml ハローキティ（LBD2）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/142053499.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307275500/",
+     "src_name": "スケーター",
+     "tags": [
+      "300ml",
+      "1段"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "300ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "✨ その他",
+       "中子・名前シール・ランチベルト付き、約130×110×50mm"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示（柄による）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 84位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "キャラの形がうれしい年少〜年中さんに",
+     "cap": "",
+     "no": "Amazon 84位",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 678,
+      "url": "https://www.amazon.co.jp/dp/B00SKQE016",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "見た目がかわいく子どもが喜ぶ",
+       "形が複雑で詰める・洗うのが手間"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B00SKQE016",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20LBD2/"
+     }
+    },
+    {
+     "name": "子供用 お弁当箱 270ml ドーム型ふた（QAF1AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/qaf1ag_66904_01__din.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307669040/",
+     "src_name": "スケーター",
+     "tags": [
+      "270ml",
+      "1段",
+      "食洗機OK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "270ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "🧼 抗菌",
+       "SIAA認証（無機抗菌剤・練込）"
+      ],
+      [
+       "✨ その他",
+       "ドーム型ふた、高い仕切り、名前シール付き、日本製、横131×奥行114×高さ55mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥900〜1,430（柄による）"
+      ]
+     ],
+     "rank": [
+      "Amazon 弁当箱 85位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "年少さん・少食の子のはじめてのお弁当に",
+     "cap": "",
+     "no": "Amazon 85位",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 24,
+      "url": "https://www.amazon.co.jp/dp/B0DNH12NB9",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "1〜2歳の少なめのお昼にちょうどいい",
+       "トミカ柄がかわいいと喜ぶ声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DNH12NB9",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20QAF1AG/"
+     }
+    },
+    {
+     "name": "抗菌保温ステンレスジャー付ランチボックス 560ml（KCLJC6AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/kcljc6_mokume_lb.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307550287/",
+     "src_name": "スケーター",
+     "tags": [
+      "560ml",
+      "3容器",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "560ml（保温ジャー240ml＋菜入れ160ml×2）"
+      ],
+      [
+       "🍱 段数",
+       "3容器"
+      ],
+      [
+       "🔥 電子レンジ",
+       "菜入れ容器のみフタを外してOK（保温ジャーは不可）"
+      ],
+      [
+       "🧽 食洗機",
+       "不可"
+      ],
+      [
+       "🧼 抗菌",
+       "SIAA認証（金属部などを除く）"
+      ],
+      [
+       "✨ その他",
+       "保温効力54度以上（6時間）、ランチバッグ・フォーク付き、総重量360g"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥4,202（木目）"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 78位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "冬の遠足・学童で温かいごはんを食べたい子に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "hoon"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 9,
+      "url": "https://www.amazon.co.jp/dp/B0CCRTJ4PM",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。件数が少ない（9件）",
+      "points": [
+       "色やムーミン柄が好評",
+       "件数はまだ少なめ"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CCRTJ4PM",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20KCLJC6AG/"
+     }
+    },
+    {
+     "name": "折りたたみハンドル付き 保温丼ランチジャー 540ml（LDNO6AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/ldno6ag_67786_01__mi.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307677861/",
+     "src_name": "スケーター",
+     "tags": [
+      "540ml",
+      "2段（丼型）",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "540ml（中容器220ml・本体320ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（丼型）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "中容器のみフタを外してOK（本体は不可）"
+      ],
+      [
+       "🧽 食洗機",
+       "フタ・本体は不可"
+      ],
+      [
+       "🧼 抗菌",
+       "SIAA認証（金属部・中材を除く）"
+      ],
+      [
+       "✨ その他",
+       "保温51度以上・保冷12度以下（6時間）、335g、直径115×高さ125mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥4,180（ミッキー柄）"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 21位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "丼やあったか麺が好きな中学年〜高学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "hoon"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 81,
+      "url": "https://www.amazon.co.jp/dp/B0DFGGYY6B",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "昼にごはんが固くならないとの声",
+       "保温力はほどほどという声も"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DFGGYY6B",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20LDNO6AG/"
+     }
+    },
+    {
+     "name": "抗菌真空ステンレスランチジャー 1050ml（STLB3AG）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/63707-0-stlb3ag_p1a.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307637070/",
+     "src_name": "スケーター",
+     "tags": [
+      "1050ml",
+      "2段",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "1050ml（中容器420ml・本体630ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "中容器のみ中フタを外してOK（本体は不可）"
+      ],
+      [
+       "🧽 食洗機",
+       "不可"
+      ],
+      [
+       "🧼 抗菌",
+       "SIAA認証（金属部を除く）"
+      ],
+      [
+       "✨ その他",
+       "保温64度以上・保冷9度以下（6時間）、アルミカップ不可"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥3,680（シルバー）"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 8位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "部活でたくさん食べる中高生に（1L超え）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.0,
+      "count": 1135,
+      "url": "https://www.amazon.co.jp/dp/B0C4SVPQJ4",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。表示はサイズ違い（600ml・1050ml）をまとめた件数で、600mlのページと同じレビュー",
+      "points": [
+       "1合とおかずがしっかり入る",
+       "熱湯で予熱すると昼まで温かい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0C4SVPQJ4",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20STLB3AG/"
+     }
+    },
+    {
+     "name": "保温弁当箱 ミッフィー 250ml（DBQ-257B）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_dbq-07b.jpg",
+     "url": "https://www.thermos.jp/product/series/dbq-07b.html",
+     "src_name": "サーモス",
+     "tags": [
+      "3容器（ごはん保温ケース＋おかず2個）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "ごはん容器0.25L（保温米飯0.10L）＋おかず容器0.19L×2"
+      ],
+      [
+       "🍱 段数",
+       "3容器（ごはん保温ケース＋おかず2個）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "ごはん容器・おかず容器はOK（保温ケース・フタは不可）"
+      ],
+      [
+       "🧽 食洗機",
+       "各容器・フタ・ハシ・ハシケースはOK（保温ケースは不可）"
+      ],
+      [
+       "✨ その他",
+       "保温効力50℃以上（ポーチに入れると53℃以上・6時間）、専用ポーチ・ハシ付き、約0.4kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 13位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "冬も温かいごはんを食べたい年長〜低学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "shou",
+      "hoon"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 99,
+      "url": "https://www.amazon.co.jp/dp/B0FKGQYC22",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "ごはんが温かく食べられて満足",
+       "おかずは常温で量は少なめ"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FKGQYC22",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20DBQ-257B/"
+     }
+    },
+    {
+     "name": "真空断熱スープジャー 200ml（JEG-200）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_jeg-00.jpg",
+     "url": "https://www.thermos.jp/product/series/jeg-00.html",
+     "src_name": "サーモス",
+     "tags": [
+      "1（スープジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "0.2L"
+      ],
+      [
+       "🍱 段数",
+       "1（スープジャー）"
+      ],
+      [
+       "🧽 食洗機",
+       "全パーツOK"
+      ],
+      [
+       "✨ その他",
+       "保温55℃以上・保冷12℃以下（6時間）、約0.2kg、7.0×7.0×10.5cm"
+      ],
+      [
+       "💴 値段",
+       "メーカー希望小売価格 5,500円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 2位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "お弁当に温かいスープを1杯たしたい子に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "shou",
+      "hoon"
+     ],
+     "age": [
+      "youji",
+      "low",
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 510,
+      "url": "https://www.amazon.co.jp/dp/B0FKGP8GHJ",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "朝のスープが昼も温かいと好評",
+       "小さく軽く、持ち歩きやすい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FKGP8GHJ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JEG-200/"
+     }
+    },
+    {
+     "name": "真空断熱スープジャー 300ml まる洗ユニット（JEF-300）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/jef300_gg.jpg",
+     "url": "https://www.thermos.jp/product/detail/jef-300.html",
+     "src_name": "サーモス",
+     "tags": [
+      "1（スープジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "0.3L"
+      ],
+      [
+       "🍱 段数",
+       "1（スープジャー）"
+      ],
+      [
+       "🧽 食洗機",
+       "全パーツOK"
+      ],
+      [
+       "✨ その他",
+       "パッキン一体の「まる洗ユニット」で洗う部品は2つ、保温55℃以上・保冷12℃以下（6時間）、約0.3kg"
+      ],
+      [
+       "💴 値段",
+       "メーカー希望小売価格 6,600円（税込）"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 3位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "洗い物をへらしたい家庭の小学生に（部品2つ）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "hoon",
+      "kinou"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 315,
+      "url": "https://www.amazon.co.jp/dp/B0FKGBZZ56",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "洗いやすく保温も長もち",
+       "熱湯で予熱するとより熱々"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FKGBZZ56",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JEF-300/"
+     }
+    },
+    {
+     "name": "真空断熱スープジャー 500ml（JED-501）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/jed501_nvbk.jpg",
+     "url": "https://www.thermos.jp/product/detail/jed-501.html",
+     "src_name": "サーモス",
+     "tags": [
+      "1（スープジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "0.5L"
+      ],
+      [
+       "🍱 段数",
+       "1（スープジャー）"
+      ],
+      [
+       "🧽 食洗機",
+       "本体もフタもOK"
+      ],
+      [
+       "✨ その他",
+       "クリックオープン構造でフタが開けやすい、保温63℃以上・保冷11℃以下（6時間）、約0.3kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 7位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "スープや麺でしっかり食べたい中学生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.3,
+      "count": 59,
+      "url": "https://www.amazon.co.jp/dp/B0HC32V9LJ",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "高校生にちょうどいいサイズ",
+       "パッキンが多く洗うのが少し手間"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HC32V9LJ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JED-501/"
+     }
+    },
+    {
+     "name": "真空断熱スープランチセット 800ml（JEE-801）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/jee801_bk.jpg",
+     "url": "https://www.thermos.jp/product/detail/jee-801.html",
+     "src_name": "サーモス",
+     "tags": [
+      "2容器"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "スープジャー0.4L＋容器0.4L"
+      ],
+      [
+       "🍱 段数",
+       "2容器"
+      ],
+      [
+       "🔥 電子レンジ",
+       "容器はOK（フタは不可）"
+      ],
+      [
+       "🧽 食洗機",
+       "容器・スープジャーともOK"
+      ],
+      [
+       "✨ その他",
+       "保温60℃以上（ポーチ入り62℃以上・6時間）、専用ポーチ（洗濯機OK）、約0.4kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 4位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "温かいスープとごはんを両方持っていきたい中学生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 52,
+      "url": "https://www.amazon.co.jp/dp/B0HC5CB4M2",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "お昼まで熱々という声が多い",
+       "スープ＋おにぎりの組み合わせに"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HC5CB4M2",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JEE-801/"
+     }
+    },
+    {
+     "name": "ステンレスランチジャー 約1.3合（JBG-1801）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_jbg.jpg",
+     "url": "https://www.thermos.jp/product/detail/jbg-1801.html",
+     "src_name": "サーモス",
+     "tags": [
+      "3容器（縦型ジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "ごはん0.6L（保温米飯0.23L）＋おかず0.4L＋スープ0.3L"
+      ],
+      [
+       "🍱 段数",
+       "3容器（縦型ジャー）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "内容器はOK"
+      ],
+      [
+       "🧽 食洗機",
+       "内容器・ハシ・ハシケースはOK（保温容器は丸洗い）"
+      ],
+      [
+       "✨ その他",
+       "保温効力68℃以上（6時間）、ハンディ＆ショルダーストラップ、約1.0kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 5位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "部活の日にごはんもスープも温かく食べたい中高生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 6351,
+      "url": "https://www.amazon.co.jp/dp/B00M1ECE52",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "高校生でも満腹になる量",
+       "朝の予熱で昼も温かい"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B00M1ECE52",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20JBG-1801/"
+     }
+    },
+    {
+     "name": "保温弁当箱 約1合（DBQ-502）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_dbq-02.jpg",
+     "url": "https://www.thermos.jp/product/detail/dbq-502.html",
+     "src_name": "サーモス",
+     "tags": [
+      "3容器"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "ごはん0.5L（保温米飯0.19L）＋おかず0.3L×2"
+      ],
+      [
+       "🍱 段数",
+       "3容器"
+      ],
+      [
+       "🔥 電子レンジ",
+       "ごはん・おかず容器はOK（保温ケース・フタは不可）"
+      ],
+      [
+       "🧽 食洗機",
+       "各容器・フタ・ハシ・ハシケースはOK"
+      ],
+      [
+       "✨ その他",
+       "保温59℃以上（ポーチ入り62℃以上・6時間）、ごはん茶碗約2.5杯（約1合）、約0.6kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 10位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "温かいごはんをしっかり食べたい中学生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 6954,
+      "url": "https://www.amazon.co.jp/dp/B00M1ECIL2",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "昼にごはんが湯気が出るほど温かい",
+       "おかず容器は小さめという声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B00M1ECIL2",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20DBQ-502/"
+     }
+    },
+    {
+     "name": "フレッシュランチボックス 600ml 保冷ケース付き（DJO-600）",
+     "maker": "サーモス",
+     "img": "https://www.thermos.jp/product/product_file/file/s_djo-00.jpg",
+     "url": "https://www.thermos.jp/product/series/djo-00.html",
+     "src_name": "サーモス",
+     "tags": [
+      "600ml",
+      "1段",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外せばOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（食洗機対応）"
+      ],
+      [
+       "✨ その他",
+       "ドーム型フタ、断熱構造の保冷ケース（保冷剤ポケット2か所）、18cmハシ付き、約0.3kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [],
+     "fit": "夏の遠足や学童に（保冷ケース付き）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": null,
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B07K6NJSTP",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9%20DJO-600/"
+     }
+    },
+    {
+     "name": "ステンレススープジャー 200ml（SW-NA20）",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/sw-na%402x.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bento/soup_jar/sw-na/",
+     "src_name": "象印",
+     "tags": [
+      "1（スープジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "0.2L"
+      ],
+      [
+       "🍱 段数",
+       "1（スープジャー）"
+      ],
+      [
+       "🧽 食洗機",
+       "すべてのパーツ（せん・本体）OK"
+      ],
+      [
+       "✨ その他",
+       "洗うのは2点（せんとパッキン一体）、保温62℃以上・保冷10℃以下（6時間）、約0.15kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 22位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "お弁当に1杯のスープをたしたい園児・小学生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "shou",
+      "hoon",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "youji",
+      "low",
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 46,
+      "url": "https://www.amazon.co.jp/dp/B0HBJ636NZ",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "朝のスープが昼まで熱々",
+       "小さなかばんにも入るサイズ"
+      ]
+     },
+     "newf": {
+      "date": "2026-09-01",
+      "feature": "200mLの小容量で6時間後も62℃以上、洗うのは2点",
+      "src": "https://prtimes.jp/main/html/rd/p/000000291.000006490.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0HBJ636NZ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SW-NA20/"
+     }
+    },
+    {
+     "name": "ステンレススープジャー 400ml シームレスせん（SW-LA40）",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/sw-la%402x.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bento/soup_jar/sw-la/",
+     "src_name": "象印",
+     "tags": [
+      "1（スープジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "0.4L"
+      ],
+      [
+       "🍱 段数",
+       "1（スープジャー）"
+      ],
+      [
+       "🧽 食洗機",
+       "全パーツOK"
+      ],
+      [
+       "✨ その他",
+       "シームレスせん、保温67℃以上・保冷9℃以下（6時間）、0.31kg"
+      ],
+      [
+       "💴 値段",
+       "オープン価格"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 1位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "スープや麺を温かく食べたい高学年〜中学生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "chuu",
+      "hoon",
+      "new"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 684,
+      "url": "https://www.amazon.co.jp/dp/B0FJXMKF34",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "とん汁を入れても漏れず熱々",
+       "分解して洗うのがラク"
+      ]
+     },
+     "newf": {
+      "date": "2025-09",
+      "feature": "シームレスせん＆全パーツ食洗機対応、2025年従来品より保温アップ",
+      "src": "https://www.zojirushi.co.jp/syohin/bento/soup_jar/sw-na/"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FJXMKF34",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SW-LA40/"
+     }
+    },
+    {
+     "name": "保温弁当箱 茶わん約1.8杯分（SZ-MB04）",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/SZ-MB04_sz-mb%402x.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bento/Insulatedlunchbox/sz-mb/",
+     "src_name": "象印",
+     "tags": [
+      "3容器",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "ごはん0.36L＋おかず0.3L×2"
+      ],
+      [
+       "🍱 段数",
+       "3容器"
+      ],
+      [
+       "🔥 電子レンジ",
+       "ごはん容器・おかず容器はOK（フタは外す）"
+      ],
+      [
+       "🧼 抗菌",
+       "Ag＋抗菌（ごはん容器・ふた・おかず容器）"
+      ],
+      [
+       "✨ その他",
+       "保温54℃以上（ポーチ入り56℃以上・6時間）、おかず容器は汁もれしにくい角丸型、約0.5kg"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示"
+      ]
+     ],
+     "rank": [],
+     "fit": "温かいごはんが好きな高学年〜中学生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 973,
+      "url": "https://www.amazon.co.jp/dp/B013S7Z6KU",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "縦に入るスリム型で持ち運びやすい",
+       "おかずを入れすぎるとフタが閉まらない"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B013S7Z6KU",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SZ-MB04/"
+     }
+    },
+    {
+     "name": "ステンレスランチジャー 茶わん約1.5杯分（SL-NC09）",
+     "maker": "象印",
+     "img": "https://www.zojirushi.co.jp/syohin/assets/cms/materials/SL-NC09_sl-nc%402x.png",
+     "url": "https://www.zojirushi.co.jp/syohin/bento/lunchbox/sl-nc/",
+     "src_name": "象印",
+     "tags": [
+      "3容器（縦型ジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "ごはん0.31L＋おかず0.33L＋スープ0.2L"
+      ],
+      [
+       "🍱 段数",
+       "3容器（縦型ジャー）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "ごはん・おかず・スープ容器はOK（ふたは除く）"
+      ],
+      [
+       "✨ その他",
+       "保温65℃以上（6時間）、内面フッ素コート、バッグ付き、0.7kg（バッグなし）"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 25位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "冬の部活・塾弁に（ごはんもスープも温かい）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "hoon"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 1568,
+      "url": "https://www.amazon.co.jp/dp/B000UEO9ZS",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "真冬でも昼まで温かいという声",
+       "ごはんの量はやや少なめとの声"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B000UEO9ZS",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E8%B1%A1%E5%8D%B0%20SL-NC09/"
+     }
+    },
+    {
+     "name": "真空断熱フードジャー 750ml（MKL-W075）",
+     "maker": "タイガー",
+     "img": "https://www.tiger-corporation.com/wp-content/uploads/2025/08/mkl-w-ogp-bf20e01d783a539907165c9e5172f1ae.jpg",
+     "url": "https://www.tiger-corporation.com/ja/jpn/product/vacuum-insulated-products/mkl-w/",
+     "src_name": "タイガー",
+     "tags": [
+      "1（フードジャー）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "0.75L"
+      ],
+      [
+       "🍱 段数",
+       "1（フードジャー）"
+      ],
+      [
+       "🧽 食洗機",
+       "中せん・本体ともOK"
+      ],
+      [
+       "✨ その他",
+       "パッキン一体型せん「らくらくキャップ」、保温73℃以上・保冷8℃以下（6時間）、0.41kg、中国製"
+      ],
+      [
+       "💴 値段",
+       "公式オンラインストア 4,180円〜（サイズによる）"
+      ]
+     ],
+     "rank": [
+      "Amazon 保温ランチジャー 9位（2026-12-22 14:09 JST）"
+     ],
+     "fit": "丼やカレーをたっぷり温かく食べたい部活生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "hoon",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.4,
+      "count": 169,
+      "url": "https://www.amazon.co.jp/dp/B0FGD635KK",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "750mlで量に大満足という声",
+       "少し重く、フタが洗いにくい声も"
+      ]
+     },
+     "newf": {
+      "date": "2025-09-01",
+      "feature": "同社フードジャー初のパッキン一体せん＆食洗機対応、最大750ml",
+      "src": "https://prtimes.jp/main/html/rd/p/000000364.000027804.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0FGD635KK",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC%20MKL-W075/"
+     }
+    },
+    {
+     "name": "ランチボックス WTL-500C トイ・ストーリー エイリアン（TS-A25）",
+     "maker": "アスベル",
+     "img": "https://www.asvel.co.jp/assets/documents/products/lunchbox/3900_sn.jpg",
+     "url": "https://www.asvel.co.jp/product/item/a3900",
+     "src_name": "アスベル",
+     "tags": [
+      "500ml",
+      "1段",
+      "レンジOK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "500ml"
+      ],
+      [
+       "🍱 段数",
+       "1段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "OK（レンジ加熱OK）"
+      ],
+      [
+       "🧽 食洗機",
+       "食洗機対応モデル"
+      ],
+      [
+       "🧼 抗菌",
+       "抗菌配合"
+      ],
+      [
+       "✨ その他",
+       "冷凍OK、フタ一体型パッキン、幅17.8×奥行10.8×高さ6.3cm"
+      ],
+      [
+       "💴 値段",
+       "参考価格 998円（税込）"
+      ]
+     ],
+     "rank": [],
+     "fit": "トイ・ストーリー好きの低学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "new"
+     ],
+     "age": [
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 25,
+      "url": "https://www.amazon.co.jp/dp/B0G4CKMGJ8",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "7歳にちょうどいいサイズという声",
+       "丸みがあり詰めやすい"
+      ]
+     },
+     "newf": {
+      "date": "2026-02",
+      "feature": "トイ・ストーリーデザインのランチグッズとして新発売",
+      "src": "https://www.asvel.co.jp/news/posts/20260306/"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0G4CKMGJ8",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B9%E3%83%99%E3%83%AB%20WTL-500C%20%E3%83%88%E3%82%A4%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC/"
+     }
+    },
+    {
+     "name": "クロミ ランチボックス 360mL ドーム形（2026年）",
+     "maker": "サンリオ",
+     "img": "https://shop.sanrio.co.jp/photo/item/2608145785/zz-2608145785_KU_--1.jpg",
+     "url": "https://shop.sanrio.co.jp/item/detail/1_1_2608145785_1/KU_-/-",
+     "src_name": "サンリオ",
+     "tags": [
+      "360ml",
+      "1段（中子付き）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "約360mL"
+      ],
+      [
+       "🍱 段数",
+       "1段（中子付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（食器乾燥機も可）"
+      ],
+      [
+       "✨ その他",
+       "ドーム形フタ、止め具をかけずに温蔵庫OK、ご飯は子ども用茶碗約1杯分、日本製"
+      ],
+      [
+       "💴 値段",
+       "公式 1,595円"
+      ]
+     ],
+     "rank": [],
+     "fit": "園の温蔵庫も使いたい年中〜年長さんに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-08-19",
+      "feature": "食洗機OK・温蔵庫OKのドーム形（公式ショップの販売開始日）",
+      "src": "https://shop.sanrio.co.jp/item/detail/1_1_2608145785_1/KU_-/-"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20%E3%83%A9%E3%83%B3%E3%83%81%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%AF%E3%83%AD%E3%83%9F%20360",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20%E3%83%A9%E3%83%B3%E3%83%81%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%AF%E3%83%AD%E3%83%9F%20360/"
+     }
+    },
+    {
+     "name": "ハローキティ アルミランチボックス 350ml",
+     "maker": "サンリオ",
+     "img": "https://shop.sanrio.co.jp/photo/item/2308024911/zz-2308024911_KT_--1.jpg",
+     "url": "https://shop.sanrio.co.jp/item/detail/1_1_2308024911_1/KT_-/-",
+     "src_name": "サンリオ",
+     "tags": [
+      "350ml",
+      "1段（中仕切1個）",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "350ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中仕切1個）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "不可"
+      ],
+      [
+       "🧽 食洗機",
+       "不可（食器乾燥機も不可）"
+      ],
+      [
+       "🧼 抗菌",
+       "抗菌"
+      ],
+      [
+       "✨ その他",
+       "温蔵庫OK（ベルトを付けたままでも可）、内側フッ素加工、名前シール付き、日本製"
+      ],
+      [
+       "💴 値段",
+       "公式 2,530円"
+      ]
+     ],
+     "rank": [],
+     "fit": "温蔵庫のある園に通う子に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 39,
+      "url": "https://www.amazon.co.jp/dp/B0CDG5Y7L6",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。件数が少なめ（39件）",
+      "points": [
+       "3歳にちょうどいい大きさ",
+       "件数はまだ少なめ"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CDG5Y7L6",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%A9%E3%83%B3%E3%83%81%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%AD%E3%83%86%E3%82%A3/"
+     }
+    },
+    {
+     "name": "アンパンマン 抗菌 ロック式 おべんとう箱 360mL",
+     "maker": "レック",
+     "img": "https://lecinc.itembox.cloud/product/021/000000002155/000000002155-01.jpg",
+     "url": "https://www.lec-online.com/c/03babykids/4903320163966",
+     "src_name": "レック",
+     "tags": [
+      "360ml",
+      "1段（中子付き）",
+      "レンジOK",
+      "食洗機OK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "360ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中子付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "OK（フタを取る）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（フタを取る）"
+      ],
+      [
+       "🧼 抗菌",
+       "抗菌（商品名に記載）"
+      ],
+      [
+       "✨ その他",
+       "ロック式、フタが開けやすいエア調節弁、ご飯は子供用茶碗約1杯分、日本製"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示"
+      ]
+     ],
+     "rank": [],
+     "fit": "280mLを卒業した年中〜年長さんに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 72,
+      "url": "https://www.amazon.co.jp/dp/B0CWV5WSRL",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "中のカップ仕切りが使いやすい",
+       "入園から1年使っても問題なし"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CWV5WSRL",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%83%83%E3%82%AF%20%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%20%E3%81%8A%E3%81%B9%E3%82%93%E3%81%A8%E3%81%86%E7%AE%B1%20360/"
+     }
+    },
+    {
+     "name": "盛り付けしやすい弁当箱 ドームマン 400",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-47/01.jpg",
+     "url": "https://cb-j.com/products/006-47-2/",
+     "src_name": "シービージャパン",
+     "tags": [
+      "400ml",
+      "1段（中仕切り一体）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "400ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中仕切り一体）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（食洗器・乾燥機使用可）"
+      ],
+      [
+       "✨ その他",
+       "ドーム蓋、4点ロック＋ダブルシーリング、パーツ2つ、145g"
+      ],
+      [
+       "💴 値段",
+       "公式ページに表示"
+      ]
+     ],
+     "rank": [],
+     "fit": "年長さん〜低学年の遠足に（汁もれしにくい）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "shou",
+      "kinou"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 3.9,
+      "count": 341,
+      "url": "https://www.amazon.co.jp/dp/B0CVN7Q8GQ",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件。表示はドームマン400・600をまとめた件数",
+      "points": [
+       "ご飯とおかずが分かれて汁が移らない",
+       "高さがあり面積は小さめ"
+      ]
+     },
+     "newf": null,
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0CVN7Q8GQ",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20%E3%83%89%E3%83%BC%E3%83%A0%E3%83%9E%E3%83%B3%20400/"
+     }
+    },
+    {
+     "name": "薄型弁当箱 抗菌フードマン 700",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-81/01.jpg",
+     "url": "https://cb-j.com/products/006-81/",
+     "src_name": "シービージャパン",
+     "tags": [
+      "700ml",
+      "1段（中仕切り一体）",
+      "食洗機OK",
+      "抗菌"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "700ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中仕切り一体）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "🧼 抗菌",
+       "本体・フタ・パッキンすべて抗菌"
+      ],
+      [
+       "✨ その他",
+       "立てて運べる薄型（高さ38mm）、パッキン一体、角が丸く洗いやすい、330g"
+      ],
+      [
+       "💴 値段",
+       "公式 2,200円（税込）"
+      ]
+     ],
+     "rank": [],
+     "fit": "かばんに立てて入れたい中学生に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "chuu",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "high",
+      "jhs"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.6,
+      "count": 95,
+      "url": "https://www.amazon.co.jp/dp/B0GR4PFQ2Q",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "横向きでも汁もれしないと好評",
+       "高校男子に量がちょうどいい"
+      ]
+     },
+     "newf": {
+      "date": "2026-04",
+      "feature": "フードマンに700mlサイズが登場",
+      "src": "https://prtimes.jp/main/html/rd/p/000000368.000077335.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GR4PFQ2Q",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20%E3%83%95%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%20700/"
+     }
+    },
+    {
+     "name": "ダイカットランチボックス スター・ウォーズ ダース・ベイダー 300ml（LBD2）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/S/4973307725326_ced19da7d5a24000bb42fbe0648f28a1.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307725326/",
+     "src_name": "スケーター",
+     "tags": [
+      "300ml",
+      "1段（中子付き）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "本体300ml・中子130ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（中子付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "不可（食洗機・乾燥機は使えない）"
+      ],
+      [
+       "✨ その他",
+       "ランチベルト付き、保温庫は不可、中国製、138×140×60mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,430"
+      ]
+     ],
+     "rank": [],
+     "fit": "スター・ウォーズ好きの年中〜年長さんに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "new"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-05",
+      "feature": "キャラクターの形をした立体ダイカット",
+      "src": "https://prtimes.jp/main/html/rd/p/000000147.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GZ259PHF",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20LBD2%20%E3%83%80%E3%83%BC%E3%82%B9%E3%83%99%E3%82%A4%E3%83%80%E3%83%BC/"
+     }
+    },
+    {
+     "name": "食洗機対応 ふわっとフタ タイトランチボックス 360ml ティニピン（QAF2BA）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/qaf2ba_73591_01__sec.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307735912/",
+     "src_name": "スケーター",
+     "tags": [
+      "360ml",
+      "1段（中子付き）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "360ml（中子130ml）"
+      ],
+      [
+       "🍱 段数",
+       "1段（中子付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "ドーム型ふた、高い仕切り、名前シール付き、日本製、横148×奥行123×高さ56mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,760"
+      ]
+     ],
+     "rank": [],
+     "fit": "ティニピン好きの年中〜年長さんに",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "new"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-04",
+      "feature": "ティニピンのランチグッズシリーズとして新発売",
+      "src": "https://prtimes.jp/main/html/rd/p/000000142.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GWZQ7BKB",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20QAF2BA%20%E3%83%86%E3%82%A3%E3%83%8B%E3%83%94%E3%83%B3/"
+     }
+    },
+    {
+     "name": "ふわっと弁当箱 530ml アナ／ドレス（PFLB6）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/pflb6_72813_01__anna.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307728136/",
+     "src_name": "スケーター",
+     "tags": [
+      "530ml",
+      "1段（仕切り付き）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "530ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（仕切り付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "ドーム型フタ、4点ロック、片手で持てるスリム形、日本製、約186×108×62mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,760"
+      ]
+     ],
+     "rank": [],
+     "fit": "アナ雪好きの低〜中学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "new"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-01",
+      "feature": "アナとエルサのドレスがモチーフ",
+      "src": "https://prtimes.jp/main/html/rd/p/000000104.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GC42L9GT",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PFLB6%20%E3%82%A2%E3%83%8A%20%E3%83%89%E3%83%AC%E3%82%B9/"
+     }
+    },
+    {
+     "name": "4点ロックランチボックス 650ml スヌーピー チェックロゴ（YZFL7）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/yzfl7_66941_01__snoo.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307669415/",
+     "src_name": "スケーター",
+     "tags": [
+      "650ml",
+      "1段（仕切り付き）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "650ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（仕切り付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（業務用を除く）"
+      ],
+      [
+       "✨ その他",
+       "4点ロック、日本製、横175×奥行129×高さ58mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,980"
+      ]
+     ],
+     "rank": [],
+     "fit": "スヌーピー好きの高学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "new"
+     ],
+     "age": [
+      "high"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-04",
+      "feature": "スヌーピーの新ランチアイテムシリーズ",
+      "src": "https://prtimes.jp/main/html/rd/p/000000134.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GSVG217Q",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20YZFL7%20%E3%82%B9%E3%83%8C%E3%83%BC%E3%83%94%E3%83%BC/"
+     }
+    },
+    {
+     "name": "洗いやすい ふわっとタイトランチボックス 530ml mojojojo（PTLB6B）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/ptlb6b_73815_01__moj.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307738159/",
+     "src_name": "スケーター",
+     "tags": [
+      "530ml",
+      "1段（仕切り付き）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "530ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（仕切り付き）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "パッキン溝の幅が広く洗いやすい、角が丸く凹凸が少ない、2点ロック、ドーム型フタ、バイオマス原料使用、206×104×70mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,870"
+      ]
+     ],
+     "rank": [],
+     "fit": "パッキン洗いを楽にしたい低〜中学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "low",
+      "high"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-03",
+      "feature": "パッキン溝が広い「洗いやすい弁当箱」",
+      "src": "https://prtimes.jp/main/html/rd/p/000000118.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PTLB6B",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PTLB6B/"
+     }
+    },
+    {
+     "name": "丸型ランチボックス 2段 500ml ふたりはプリキュア（ONWR1）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/onwr1_73594_01__futa.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307735943/",
+     "src_name": "スケーター",
+     "tags": [
+      "500ml",
+      "2段"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "500ml（上段230ml・下段270ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタ・シールフタ・フォークを外してOK"
+      ],
+      [
+       "✨ その他",
+       "ごはんがつきにくい「くっつかない加工」、内蓋収納フォーク付き、パッキンなし（汁気は避ける）、日本製"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,320"
+      ]
+     ],
+     "rank": [],
+     "fit": "プリキュア好きで、おにぎり弁当の多い年長〜低学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "shou",
+      "new"
+     ],
+     "age": [
+      "youji",
+      "low"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-04",
+      "feature": "ふたりはプリキュアの水彩デザイン、ごはんがつきにくい加工",
+      "src": "https://prtimes.jp/main/html/rd/p/000000133.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GS12C49J",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20ONWR1%20%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2/"
+     }
+    },
+    {
+     "name": "2段ふわっと弁当箱 600ml おぱんちゅうさぎ（PFLW4）",
+     "maker": "スケーター",
+     "img": "https://www.skater-onlineshop.com/img/goods/L/pflw4_73674_01__opan.jpg",
+     "url": "https://www.skater-onlineshop.com/shop/g/g4973307736742/",
+     "src_name": "スケーター",
+     "tags": [
+      "600ml",
+      "2段（入れ子で1段に収納）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "600ml（上段230ml・下段370ml）"
+      ],
+      [
+       "🍱 段数",
+       "2段（入れ子で1段に収納）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "フタ・中フタを外してOK"
+      ],
+      [
+       "🧽 食洗機",
+       "OK"
+      ],
+      [
+       "✨ その他",
+       "ドーム型フタ、4点ロック、日本製、横169×奥行100×高さ90mm"
+      ],
+      [
+       "💴 値段",
+       "公式 ￥1,980"
+      ]
+     ],
+     "rank": [],
+     "fit": "おぱんちゅうさぎ好きの高学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "new"
+     ],
+     "age": [
+      "high"
+     ],
+     "review": null,
+     "newf": {
+      "date": "2026-04",
+      "feature": "「可哀想に！」氏の描きおろしアート",
+      "src": "https://prtimes.jp/main/html/rd/p/000000143.000084027.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0GXV41WF9",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC%20PFLW4%20%E3%81%8A%E3%81%B1%E3%82%93%E3%81%A1%E3%82%85%E3%81%86%E3%81%95%E3%81%8E/"
+     }
+    },
+    {
+     "name": "b.box スナックボックス 350ml",
+     "maker": "b.box",
+     "img": "https://prcdn.freetls.fastly.net/release_image/102915/220/102915-220-505efebc4846d6ae2503e40b1c3c428b-2048x2048.jpg",
+     "url": "https://bboxforkids.jp/collections/snack-box",
+     "src_name": "b.box",
+     "tags": [
+      "350ml",
+      "1段（可動式仕切り）",
+      "食洗機OK"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "350ml"
+      ],
+      [
+       "🍱 段数",
+       "1段（可動式仕切り）"
+      ],
+      [
+       "🧽 食洗機",
+       "OK（ランチボックスシリーズはパーツが少なく食洗機対応、とリリースに記載）"
+      ],
+      [
+       "✨ その他",
+       "対象年齢3歳〜、ロックは1か所で小さな手でも開けやすい、166g、耐熱120℃（本体・蓋）"
+      ],
+      [
+       "💴 値段",
+       "1,980円（リリース記載）"
+      ]
+     ],
+     "rank": [],
+     "fit": "自分でフタを開けたい年少さんに（ロック1か所）",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "youji",
+      "kinou",
+      "new"
+     ],
+     "age": [
+      "youji"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.5,
+      "count": 1253,
+      "url": "https://www.amazon.co.jp/dp/B0DK619N3F",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "コロンとした形がかわいい",
+       "少食の子の軽いランチに"
+      ]
+     },
+     "newf": {
+      "date": "2026-01-27",
+      "feature": "新色「sugar plum」「night vision」（色の追加）",
+      "src": "https://prtimes.jp/main/html/rd/p/000000220.000102915.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0DK619N3F",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/b.box%20%E3%82%B9%E3%83%8A%E3%83%83%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9/"
+     }
+    },
+    {
+     "name": "気軽に使えるボトルランチボックス ライスガール 560ml",
+     "maker": "シービージャパン",
+     "img": "https://cb-j.com/products_data/pro_image/006-86/01.jpg",
+     "url": "https://cb-j.com/products/006-86/",
+     "src_name": "シービージャパン",
+     "tags": [
+      "560ml",
+      "1（ボトル型）"
+     ],
+     "spec": [
+      [
+       "🥤 容量",
+       "560ml"
+      ],
+      [
+       "🍱 段数",
+       "1（ボトル型）"
+      ],
+      [
+       "🔥 電子レンジ",
+       "公式ページに記載なし"
+      ],
+      [
+       "🧽 食洗機",
+       "公式ページに記載なし"
+      ],
+      [
+       "✨ その他",
+       "付属の保冷剤を入れるスペースあり、158g、φ96×H158mm"
+      ],
+      [
+       "💴 値段",
+       "1,540円（リリース記載）"
+      ]
+     ],
+     "rank": [],
+     "fit": "サラダや麺の日もある中学年〜高学年に",
+     "cap": "",
+     "no": "",
+     "cats": [
+      "shou",
+      "new"
+     ],
+     "age": [
+      "high"
+     ],
+     "review": {
+      "site": "Amazon.co.jp",
+      "stars": 4.2,
+      "count": 54,
+      "url": "https://www.amazon.co.jp/dp/B0H5QF3W31",
+      "read_at": "2026-12-22",
+      "note": "件数・星は商品ページの表示。読んだのはページに出ている日本のレビュー数件",
+      "points": [
+       "サラダや麺のお弁当に便利",
+       "保冷剤のフタが開かない声も"
+      ]
+     },
+     "newf": {
+      "date": "2026-06",
+      "feature": "ご飯・麺・サラダに使えるボトル型",
+      "src": "https://prtimes.jp/main/html/rd/p/000000408.000077335.html"
+     },
+     "buy": {
+      "amazon": "https://www.amazon.co.jp/dp/B0H5QF3W31",
+      "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%93%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%20%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%AC%E3%83%BC%E3%83%AB/"
+     }
     }
    ],
    "explain": [
@@ -6534,6 +10605,41 @@
       "https://www.city.yamato.lg.jp/material/files/group/36/000163384.pdf",
       "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/024/059/2-5.pdf"
      ]
+    },
+    {
+     "q": "保温ランチジャー・スープジャーはどのくらい温かいの？",
+     "a": "メーカーの「保温効力」は、室温20℃で95℃の熱湯を入れ、6時間おいたときの温度です。例：サーモス JBG-1801 は68℃以上、象印 SW-NA20 は62℃以上、タイガー MKL-W は400ml・500ml・750mlで61・66・73℃以上。同じシリーズでも、大きいサイズほど高めです。食べ物の温度ではないので、めやすとして見てね。",
+     "src": [
+      "https://www.thermos.jp/product/detail/jbg-1801.html",
+      "https://www.zojirushi.co.jp/syohin/bento/soup_jar/sw-na/",
+      "https://www.tiger-corporation.com/ja/jpn/product/vacuum-insulated-products/mkl-w/"
+     ]
+    },
+    {
+     "q": "保温弁当と、ふつうのお弁当箱で詰め方はちがう？",
+     "a": "ふつうのお弁当箱は、ごはんやおかずを冷ましてから詰めるのが基本（温かいうちだと蒸気が水分になり、傷みの原因に）。保温ランチジャーやスープジャーは「温かいまま食べる」ための道具なので、使い方は取扱説明書にそってね。どちらも、おかずは中心までしっかり加熱し、作り置きは詰める直前に再加熱（めやす75℃以上）。調理したものを室温に長く置かないことも大切です。",
+     "src": [
+      "https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/lunchbox.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00008.html"
+     ]
+    },
+    {
+     "q": "夏の保冷はどうする？",
+     "a": "長く持ち歩く日は、保冷剤や保冷バッグを使うのがおすすめ（農林水産省）。フタに保冷剤を入れられるお弁当箱も便利です。スープジャーには「保冷効力」もあり、象印 SW-NA20 は4℃の冷水が6時間後に10℃以下。ちなみに冷蔵庫のめやすは10℃以下（厚生労働省）。",
+     "src": [
+      "https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/lunchbox.html",
+      "https://www.zojirushi.co.jp/syohin/bento/soup_jar/sw-na/",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00008.html"
+     ]
+    },
+    {
+     "q": "「食洗機OK」はどう見分ける？",
+     "a": "メーカーの商品ページの「食洗機」の書き方を見てね。「全パーツOK」「せん・本体ともOK」なら全部入れられます。保温ランチジャーは「中の容器だけOK・保温容器は手洗い」が多く、キャラクターのフタやアルミ弁当箱は「不可」もあります。「業務用は除く」と書かれたものも。レンジも「フタを外してOK」「フタをしたままOK」とちがいがあるので、いっしょに確かめると安心です。",
+     "src": [
+      "https://www.zojirushi.co.jp/syohin/bento/soup_jar/sw-na/",
+      "https://www.thermos.jp/product/detail/jbg-1801.html",
+      "https://www.skater-onlineshop.com/shop/g/g4973307496288/"
+     ]
     }
    ],
    "guide": [
@@ -6566,7 +10672,7 @@
      "val": "800ml／900ml（大和市）"
     }
    ],
-   "note": "ランキング：Amazon 売れ筋ランキング「弁当箱」(1〜30位)（2026-12-22）／Amazon 売れ筋ランキング「弁当箱」2ページ目（2026-12-22）。メーカーの公式ページ・公的機関の資料をもとに Wollyがまとめたよ（2026-12-22 確認）。値段・順位は変わるので、買う前にたしかめてね。"
+   "note": "ランキング：Amazon 売れ筋ランキング「弁当箱」1〜50位（2026-12-22）／Amazon 売れ筋ランキング「弁当箱」51〜100位（2026-12-22）／Amazon 売れ筋ランキング「保温ランチジャー」1〜100位（2026-12-22）。メーカーの公式ページ・公的機関の資料をもとに Wollyがまとめたよ（2026-12-22 確認）。値段・順位は変わるので、買う前にたしかめてね。"
   }
  ]
 }
