@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:40:00+09:00",
+ "updatedAt": "2026-12-23T19:10:00+09:00",
  "events": [
   {
    "id": "e-kurashi-plaza-okane-1222",
@@ -12,19 +12,6 @@
    "url": "https://www.kurashi-plaza.jp/event/7178",
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-kurashi-plaza-okane-1222.jpg",
    "ai": true,
-   "added": "2026-12-21T19:30:00+09:00"
-  },
-  {
-   "id": "e-sakuratown-light-2026",
-   "kind": "free",
-   "title": "サクラタウンの冬ライトアップ（〜1/31）無料",
-   "desc": "大きなプレゼント箱など光のフォトスポット。17〜22時だよ",
-   "date": "2026-12-22",
-   "area": "所沢市",
-   "src": "ジョルダン",
-   "url": "https://sp.jorudan.co.jp/illumi/news/jrd_261201_3.html",
-   "img": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261201_3_1.jpg",
-   "ai": false,
    "added": "2026-12-21T19:30:00+09:00"
   },
   {
@@ -41,45 +28,6 @@
    "added": "2026-12-22T07:55:00+09:00"
   },
   {
-   "id": "e-mallage-mellchan-1223",
-   "title": "モラージュ菖蒲でメルちゃん撮影会（12/23）無料",
-   "desc": "家族で記念撮影できるよ。整理券は朝10時から先着順",
-   "date": "2026-12-23",
-   "kind": "mall",
-   "area": "久喜市",
-   "url": "https://www.mallage-shobu.com/event/detail/?id=618",
-   "src": "モラージュ菖蒲",
-   "img": "https://www.mallage-shobu.com/img_save/event/00000618/main/6b1bc0fdc457c.jpg",
-   "ai": false,
-   "added": "2026-12-21T19:30:00+09:00"
-  },
-  {
-   "id": "e-ecute-omiya-jre-2x",
-   "title": "エキュート大宮はJRE POINT2倍（12/23・30）",
-   "desc": "毎週水曜はポイント2倍。年末の買い物にどうぞ",
-   "date": "2026-12-23",
-   "kind": "point",
-   "area": "さいたま市大宮区",
-   "url": "https://www.ecute.jp/omiya/campaign/1998",
-   "src": "エキュート大宮",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-ecute-omiya-jre-2x.jpg",
-   "ai": true,
-   "added": "2026-12-21T19:30:00+09:00"
-  },
-  {
-   "id": "e-kitamoto-winter-birdwatching",
-   "kind": "kids",
-   "title": "北本自然観察公園 冬の野鳥かんさつ（12/24・25）",
-   "desc": "スタッフと公園を歩いて冬の鳥さがし。1人100円・電話で申込。",
-   "date": "2026-12-24",
-   "area": "北本市",
-   "src": "埼玉県（北本自然観察公園）",
-   "url": "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0812-5.html",
-   "img": "https://www.pref.saitama.lg.jp/shared/images/sns/logo.png",
-   "ai": false,
-   "added": "2026-12-23T08:40:00+09:00"
-  },
-  {
    "id": "e-omiya-lib-akachan-1",
    "kind": "deadline",
    "title": "大宮図書館の赤ちゃんおはなし会 〆12/25",
@@ -91,19 +39,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-omiya-lib-akachan-1.jpg",
    "ai": true,
    "added": "2026-12-18T18:55:00+09:00"
-  },
-  {
-   "id": "e-kuki-library-winter-movie",
-   "kind": "facility",
-   "title": "久喜図書館 冬休みムーミン映画会（12/25）無料",
-   "desc": "冬のムーミンのアニメを上映。申込なし・先着140名だよ。",
-   "date": "2026-12-25",
-   "area": "久喜市",
-   "src": "埼玉県（県立久喜図書館）",
-   "url": "https://www.pref.saitama.lg.jp/g2208/library-info/0812-07.html",
-   "img": "https://www.pref.saitama.lg.jp/shared/images/sns/logo.png",
-   "ai": false,
-   "added": "2026-12-23T08:40:00+09:00"
   },
   {
    "id": "e-kadomachi-kodomo-ws-2026",
@@ -127,8 +62,8 @@
    "area": "戸田市",
    "src": "イオンモール北戸田",
    "url": "https://www.aeon.jp/sc/kitatoda/event/event_e95643_as.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-kitatoda-jitensha-1226.jpg",
+   "ai": true,
    "added": "2026-12-21T08:20:00+09:00"
   },
   {
@@ -223,6 +158,32 @@
    "added": "2026-12-21T19:30:00+09:00"
   },
   {
+   "id": "e-aeon-kawaguchi-kakekko-1229",
+   "kind": "mall",
+   "title": "イオンモール川口でかけっこ＆なわとび教室（12/29）",
+   "desc": "冬休みに走り方となわとびを教わろう。くわしくは公式ページで見てね。",
+   "date": "2026-12-29",
+   "area": "川口市",
+   "src": "イオンモール川口",
+   "url": "https://kawaguchi.aeonmall.jp/event/abcbf005-63f1-4a64-9c20-6d6cd0f1f7a5",
+   "img": "https://image-cdn.aeonmall.jp/uploads/51dc2cb6-af96-4d38-bed4-3d9203e09602.png?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
+   "ai": false,
+   "added": "2026-12-23T19:10:00+09:00"
+  },
+  {
+   "id": "e-ecute-omiya-jre-2x",
+   "title": "エキュート大宮はJRE POINT2倍（12/23・30）",
+   "desc": "毎週水曜はポイント2倍。年末の買い物にどうぞ",
+   "date": "2026-12-30",
+   "kind": "point",
+   "area": "さいたま市大宮区",
+   "url": "https://www.ecute.jp/omiya/campaign/1998",
+   "src": "エキュート大宮",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-ecute-omiya-jre-2x.jpg",
+   "ai": true,
+   "added": "2026-12-21T19:30:00+09:00"
+  },
+  {
    "id": "e-omiya-lib-oshogatsu-2027",
    "kind": "facility",
    "title": "大宮図書館のお正月 謎ときとボードゲーム",
@@ -234,19 +195,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-omiya-lib-oshogatsu-2027.jpg",
    "ai": true,
    "added": "2026-12-19T18:55:00+09:00"
-  },
-  {
-   "id": "e-itabashi-pay-winter-15-percent",
-   "kind": "point",
-   "title": "いたばしPay 冬の大還元祭 最大15%（〆12/31）",
-   "desc": "板橋区の対象店でコイン払いが最大15%還元。予算で早く終わることも。",
-   "date": "2026-12-31",
-   "area": "東京都板橋区",
-   "src": "いたばしPay",
-   "url": "https://itabashipay.jp/news/news20261126",
-   "img": "https://storage.googleapis.com/production-os-assets/assets/9da0272e-de21-4f11-846f-3a9370204c6a",
-   "ai": false,
-   "added": "2026-12-23T08:40:00+09:00"
   },
   {
    "id": "e-aeon-kawaguchi-bluey-0101",
@@ -590,18 +538,6 @@
    "added": "2026-12-22T07:55:00+09:00"
   },
   {
-   "id": "s-kura-sushi-urawa-corso",
-   "kind": "open",
-   "title": "くら寿司が浦和コルソにオープン（12/3）",
-   "desc": "浦和コルソ7階に回転寿司。1皿145円から、ビッくらポン！も楽しめるよ。",
-   "date": "2026-12-03",
-   "src": "さいたま浦和大宮グルメなび",
-   "url": "https://saitama-omiya-urawa.blog.jp/1084596384",
-   "img": "https://livedoor.blogimg.jp/bbookk20112012-saitama/imgs/6/2/62c424aa-s.jpg",
-   "ai": false,
-   "added": "2026-12-23T08:40:00+09:00"
-  },
-  {
    "id": "s-billy-the-kid-neo-omiya",
    "kind": "open",
    "title": "ビリーザキッドが大宮西口に復活（1/8）",
@@ -636,6 +572,18 @@
    "img": "https://www.cocooncity.jp/winter-bargain_2027/img/ogp.jpg",
    "ai": false,
    "added": "2026-12-23T08:40:00+09:00"
+  },
+  {
+   "id": "s-subway-omiya-soniccity",
+   "kind": "open",
+   "title": "サブウェイが大宮ソニックシティ前に（1月下旬）",
+   "desc": "大宮駅西口のサクラスクエアモールに出店予定だよ。",
+   "date": "2027-01",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/subway-omiya-soniccity-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/77e79a343f2fb8a936c48b542829551e-768x616.png",
+   "ai": false,
+   "added": "2026-12-23T19:10:00+09:00"
   }
  ],
  "news": [
