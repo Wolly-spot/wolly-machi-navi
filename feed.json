@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T08:05:57+09:00",
+ "updatedAt": "2026-12-24T19:20:00+09:00",
  "events": [
   {
    "id": "e-kurashi-plaza-okane-1222",
@@ -145,17 +145,17 @@
    "added": "2026-12-18T08:10:00+09:00"
   },
   {
-   "id": "e-hanyu-mario-1227",
+   "id": "e-lalag-kawaguchi-kidsfurima-0109",
    "kind": "mall",
-   "title": "イオンモール羽生でマリオと写真（12/27）無料",
-   "desc": "マリオとの撮影会。各回40組、カメラは持ってきてね。",
+   "title": "ララガーデン川口 キッズフリマ出店 〆12/27",
+   "desc": "子どもだけで売り買いする体験（1/9・10）。出店は小3〜6年・抽選で1ブース300円だよ",
    "date": "2026-12-27",
-   "area": "羽生市",
-   "src": "イオンモール羽生",
-   "url": "https://hanyu.aeonmall.jp/event/391602ce-4eab-4e1e-97d5-87f001a384cc",
-   "img": "https://image-cdn.aeonmall.jp/uploads/d4d78c1f-48bf-4b3b-918a-7195d640ddfa.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
+   "area": "川口市",
+   "src": "ララガーデン川口",
+   "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3714907.html",
+   "img": "",
    "ai": false,
-   "added": "2026-12-21T08:20:00+09:00"
+   "added": "2026-12-24T19:20:00+09:00"
   },
   {
    "id": "e-buntama-point-2x",
@@ -275,19 +275,6 @@
    "added": "2026-12-24T08:05:57+09:00"
   },
   {
-   "id": "e-ariowashinomiya-anpanman-0102",
-   "kind": "mall",
-   "title": "アリオ鷲宮 アンパンマンショー（1/2）",
-   "desc": "お正月にアンパンマンのショーがあります。満席のときは立ち見になります。",
-   "date": "2027-01-02",
-   "area": "久喜市",
-   "src": "アリオ鷲宮",
-   "url": "https://washinomiya.ario.jp/event/1900012317",
-   "img": "https://washinomiya.ario.jp/app/19/img/event/1900012317/img_3ska76eh0gyso.jpg",
-   "ai": false,
-   "added": "2026-12-24T08:05:57+09:00"
-  },
-  {
    "id": "e-tobuzoo-shishimai-0102",
    "kind": "kids",
    "title": "東武動物公園で獅子舞とヒツジのお出迎え（1/2・3）",
@@ -351,6 +338,19 @@
    "img": "",
    "ai": false,
    "added": "2026-12-23T08:40:00+09:00"
+  },
+  {
+   "id": "e-elumi-zatsugi-0103",
+   "kind": "mall",
+   "title": "エルミこうのすで中国雑技団ショー（1/3）",
+   "desc": "椅子倒立やフラフープの技を目の前で見られるよ。13時と15時の2回",
+   "date": "2027-01-03",
+   "area": "鴻巣市",
+   "src": "エルミこうのすショッピングモール",
+   "url": "https://elumikonosu.com/event/detail/107",
+   "img": "https://www.elumikonosu.com/theme/elumi/assets/img/ogp.png",
+   "ai": false,
+   "added": "2026-12-24T19:20:00+09:00"
   },
   {
    "id": "e-kawaguchi-nursery-february-apply-deadline",
@@ -417,18 +417,6 @@
    "img": "https://prcdn.freetls.fastly.net/release_image/192192/2/192192-2-c7eba69ad356c6aa23cfb1784e98f3f7-3900x2041.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "ai": false,
    "added": "2026-12-12T08:05:00+09:00"
-  },
-  {
-   "id": "s-cocoon-xmas-market-2026",
-   "kind": "event",
-   "title": "コクーンのクリスマスマーケット（〜12/25）",
-   "desc": "新都心駅すぐで入場無料。ココアのトッピング選びも楽しいよ",
-   "date": "2026-12-25",
-   "src": "レッツエンジョイ東京",
-   "url": "https://www.enjoytokyo.jp/event/2088262/",
-   "img": "https://rstatic.enjoytokyo.jp/assets/images/event/8f/2088262/img_1.jpg?1791876416&p=t&w=1200",
-   "ai": false,
-   "added": "2026-12-21T19:30:00+09:00"
   },
   {
    "id": "s-omiya-shijo-nenmatsu-2026",
@@ -597,6 +585,18 @@
    "img": "https://www.jrtk.jp/common/img/ogp.jpg",
    "ai": false,
    "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "s-mybasket-omiya-kitabukuro",
+   "kind": "open",
+   "title": "まいばすけっと大宮北袋町2丁目店（1/15予定）",
+   "desc": "小さなスーパーが大宮区北袋町にできるよ。ちょっとした買い物に便利そう",
+   "date": "2027-01-15",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/mybasket-omiya-kitafukuro2/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/055B2A9B-48AD-46CA-8792-099867314550-768x575.jpeg",
+   "ai": false,
+   "added": "2026-12-24T19:20:00+09:00"
   }
  ],
  "news": [
