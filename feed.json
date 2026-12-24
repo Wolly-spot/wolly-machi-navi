@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:20:00+09:00",
+ "updatedAt": "2026-12-25T08:20:00+09:00",
  "events": [
   {
    "id": "e-kurashi-plaza-okane-1222",
@@ -26,19 +26,6 @@
    "img": "https://www.railway-museum.jp/img/common/ogp_image.jpg",
    "ai": false,
    "added": "2026-12-22T07:55:00+09:00"
-  },
-  {
-   "id": "e-stellar-sarumawashi-1224",
-   "kind": "mall",
-   "title": "ステラタウン 猿まわし（12/24・25）",
-   "desc": "日光さる軍団の一門による猿まわし。11時から18時まで1時間ごとに2Fで。",
-   "date": "2026-12-24",
-   "area": "さいたま市北区",
-   "src": "ステラタウン",
-   "url": "https://www.stellartown.com/stellar/event/3703306.html",
-   "img": "",
-   "ai": false,
-   "added": "2026-12-24T08:05:57+09:00"
   },
   {
    "id": "e-kagakukan-doboku-ten",
@@ -132,6 +119,32 @@
    "added": "2026-12-24T08:05:57+09:00"
   },
   {
+   "id": "e-lalaport-fujimi-cocacola-1226",
+   "kind": "mall",
+   "title": "ららぽーと富士見でコカ・コーラのラベル作り（12/26）",
+   "desc": "自分だけのラベル作りと歳末の大抽選会。1F屋内広場で10〜17時。",
+   "date": "2026-12-26",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844/image1.jpg",
+   "ai": false,
+   "added": "2026-12-25T08:20:00+09:00"
+  },
+  {
+   "id": "e-iruma-outlet-pointup-1226",
+   "kind": "point",
+   "title": "入間アウトレットでポイントアップデー（12/26・27）",
+   "desc": "三井ショッピングパークの会員はポイントがいつもより多くつくよ。",
+   "date": "2026-12-26",
+   "area": "入間市",
+   "src": "三井アウトレットパーク 入間",
+   "url": "https://mitsui-shopping-park.com/mop/iruma/event/3722840.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-iruma-outlet-pointup-1226.jpg",
+   "ai": true,
+   "added": "2026-12-25T08:20:00+09:00"
+  },
+  {
    "id": "e-kawagoe-suijo-flea",
    "kind": "free",
    "title": "川越水上公園のビッグフリマ（12/27）入場無料",
@@ -143,19 +156,6 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1766179/normal.jpg?1791225220",
    "ai": false,
    "added": "2026-12-18T08:10:00+09:00"
-  },
-  {
-   "id": "e-lalag-kawaguchi-kidsfurima-0109",
-   "kind": "mall",
-   "title": "ララガーデン川口 キッズフリマ出店 〆12/27",
-   "desc": "子どもだけで売り買いする体験（1/9・10）。出店は小3〜6年・抽選で1ブース300円だよ",
-   "date": "2026-12-27",
-   "area": "川口市",
-   "src": "ララガーデン川口",
-   "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3714907.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-lalag-kawaguchi-kidsfurima-0109.jpg",
-   "ai": true,
-   "added": "2026-12-24T19:20:00+09:00"
   },
   {
    "id": "e-buntama-point-2x",
@@ -234,6 +234,19 @@
    "img": "",
    "ai": false,
    "added": "2026-12-23T08:40:00+09:00"
+  },
+  {
+   "id": "e-benibana-shishimai-0101",
+   "kind": "mall",
+   "title": "ベニバナウォーク桶川で獅子舞（1/1）",
+   "desc": "元日に獅子舞が館内をねり歩くよ。11時・13時・15時の3回。",
+   "date": "2027-01-01",
+   "area": "桶川市",
+   "src": "ベニバナウォーク桶川",
+   "url": "https://walk-uny.com/benibana-walk/event/entry-46386.html",
+   "img": "https://walk-uny.com/media/010/202307/ogp-benibana_230711_193217.png",
+   "ai": false,
+   "added": "2026-12-25T08:20:00+09:00"
   },
   {
    "id": "e-rekimin-oshogatsu-2027",
