@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:10:00+09:00",
+ "updatedAt": "2026-12-24T08:05:57+09:00",
  "events": [
   {
    "id": "e-kurashi-plaza-okane-1222",
@@ -26,6 +26,32 @@
    "img": "https://www.railway-museum.jp/img/common/ogp_image.jpg",
    "ai": false,
    "added": "2026-12-22T07:55:00+09:00"
+  },
+  {
+   "id": "e-stellar-sarumawashi-1224",
+   "kind": "mall",
+   "title": "ステラタウン 猿まわし（12/24・25）",
+   "desc": "日光さる軍団の一門による猿まわし。11時から18時まで1時間ごとに2Fで。",
+   "date": "2026-12-24",
+   "area": "さいたま市北区",
+   "src": "ステラタウン",
+   "url": "https://www.stellartown.com/stellar/event/3703306.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "e-kagakukan-doboku-ten",
+   "kind": "facility",
+   "title": "宇宙科学館で土木の科学展（〜2/7）無料",
+   "desc": "紙の橋づくりやラジコン重機の体験ができるよ。12/28〜1/4は休館なので気をつけてね。",
+   "date": "2026-12-24",
+   "area": "さいたま市浦和区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135328.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
   },
   {
    "id": "e-omiya-lib-akachan-1",
@@ -93,30 +119,17 @@
    "added": "2026-12-21T19:30:00+09:00"
   },
   {
-   "id": "e-yoshikawaminami-marche-1226",
+   "id": "e-aeonageo-shimenawa-1226",
    "kind": "mall",
-   "title": "イオンタウン吉川美南で冬休みマルシェ（12/26・27）",
-   "desc": "手づくり雑貨の販売や、ケーキライト作りなどのワークショップがあるよ",
+   "title": "イオンモール上尾 しめ縄リース作り（12/26）",
+   "desc": "好きなお花を選んでお正月のしめ縄リースを作れます。参加費500円、整理券あり。",
    "date": "2026-12-26",
-   "area": "吉川市",
-   "src": "イオンタウン吉川美南",
-   "url": "https://www.aeontown.co.jp/yoshikawaminami/event/detail/261219_4.html",
-   "img": "https://www.aeontown.co.jp/assets-common/images/ogp.png",
+   "area": "上尾市",
+   "src": "イオンモール上尾",
+   "url": "https://ageo.aeonmall.jp/event/1173e013-f868-459a-9c40-2859b7169c9b",
+   "img": "https://image-cdn.aeonmall.jp/uploads/59ca6894-0778-4a8c-96de-5570c3d75e1f.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
    "ai": false,
-   "added": "2026-12-22T07:56:00+09:00"
-  },
-  {
-   "id": "e-lalagarden-kawaguchi-kpop-random-dance",
-   "kind": "kids",
-   "title": "ララガーデン川口 K-POPランダムダンス（12/26）無料",
-   "desc": "小学生までの子が対象。当日飛び入りで踊って楽しめるよ。",
-   "date": "2026-12-26",
-   "area": "川口市",
-   "src": "ララガーデン川口",
-   "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3724290.html",
-   "img": "",
-   "ai": false,
-   "added": "2026-12-23T08:40:00+09:00"
+   "added": "2026-12-24T08:05:57+09:00"
   },
   {
    "id": "e-kawagoe-suijo-flea",
@@ -210,19 +223,6 @@
    "added": "2026-12-21T08:20:00+09:00"
   },
   {
-   "id": "e-aeon-ageo-anpanman-0101",
-   "kind": "mall",
-   "title": "イオンモール上尾でアンパンマンショー（1/1）無料",
-   "desc": "元日に2回。整理券は朝8時40分から（各回30組）。",
-   "date": "2027-01-01",
-   "area": "上尾市",
-   "src": "イオンモール上尾",
-   "url": "https://ageo.aeonmall.jp/event/2c4adda7-7182-42b7-98a2-623ecfcbdaca",
-   "img": "https://image-cdn.aeonmall.jp/uploads/948629e6-9d0c-4297-8ed8-a460c7384b51.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
-   "ai": false,
-   "added": "2026-12-21T08:20:00+09:00"
-  },
-  {
    "id": "e-lalagarden-kawaguchi-new-year-sarumawashi",
    "kind": "free",
    "title": "ララガーデン川口 新春猿回し（1/1・2）観覧無料",
@@ -232,32 +232,6 @@
    "src": "ララガーデン川口",
    "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3717732.html",
    "img": "",
-   "ai": false,
-   "added": "2026-12-23T08:40:00+09:00"
-  },
-  {
-   "id": "e-fujimino-mochitsuki-0101",
-   "kind": "mall",
-   "title": "イオンタウンふじみ野でお子さま餅つき（1/1）",
-   "desc": "杵と臼で餅つき体験。各回50名、専門店1,000円以上のレシートで参加できるよ",
-   "date": "2027-01-01",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261217_2.html",
-   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261217/img2.jpg",
-   "ai": false,
-   "added": "2026-12-23T08:40:00+09:00"
-  },
-  {
-   "id": "e-fujimino-waon10-0101",
-   "kind": "point",
-   "title": "イオンタウンふじみ野 専門店でWAON POINT10倍（1/1〜3）",
-   "desc": "お正月の3日間、専門店でのお買い物がポイント10倍になるよ",
-   "date": "2027-01-01",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261218_1.html",
-   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261218/img1.jpg",
    "ai": false,
    "added": "2026-12-23T08:40:00+09:00"
   },
@@ -275,19 +249,6 @@
    "added": "2026-12-21T08:20:00+09:00"
   },
   {
-   "id": "e-yono-anpanman-0102",
-   "kind": "mall",
-   "title": "イオンモール与野でアンパンマンショー（1/2）無料",
-   "desc": "11時と14時の2回。当日朝に整理券を配るよ（各回50組）。",
-   "date": "2027-01-02",
-   "area": "さいたま市中央区",
-   "src": "イオンモール与野",
-   "url": "https://www.aeon.jp/sc/yono/event/event_e98034_as.html",
-   "img": "",
-   "ai": false,
-   "added": "2026-12-21T08:20:00+09:00"
-  },
-  {
    "id": "e-kasukabe-pandorobou-0102",
    "kind": "mall",
    "title": "イオンモール春日部にパンどろぼう（1/2）無料",
@@ -299,6 +260,45 @@
    "img": "https://image-cdn.aeonmall.jp/uploads/952f2e52-e2dc-4e38-b8c6-d51fe61abd3c.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
    "ai": false,
    "added": "2026-12-21T08:20:00+09:00"
+  },
+  {
+   "id": "e-ariokawaguchi-balloon-0102",
+   "kind": "mall",
+   "title": "アリオ川口 バルーンアートショー（1/2）",
+   "desc": "バルーンアートの世界チャンピオンのショー。11時と14時、1Fセンターコートで。",
+   "date": "2027-01-02",
+   "area": "川口市",
+   "src": "アリオ川口",
+   "url": "https://kawaguchi.ario.jp/event/1700012687",
+   "img": "https://kawaguchi.ario.jp/app/17/img/event/1700012687/syanwa6_1.jpg",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "e-ariowashinomiya-anpanman-0102",
+   "kind": "mall",
+   "title": "アリオ鷲宮 アンパンマンショー（1/2）",
+   "desc": "お正月にアンパンマンのショーがあります。満席のときは立ち見になります。",
+   "date": "2027-01-02",
+   "area": "久喜市",
+   "src": "アリオ鷲宮",
+   "url": "https://washinomiya.ario.jp/event/1900012317",
+   "img": "https://washinomiya.ario.jp/app/19/img/event/1900012317/img_3ska76eh0gyso.jpg",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "e-tobuzoo-shishimai-0102",
+   "kind": "kids",
+   "title": "東武動物公園で獅子舞とヒツジのお出迎え（1/2・3）",
+   "desc": "ヒツジとポニーが門でお出迎え。獅子舞が園内をまわるよ。絵馬づくりは1枚100円。",
+   "date": "2027-01-02",
+   "area": "宮代町",
+   "src": "東武動物公園",
+   "url": "https://www.tobuzoo.com/event/13921.html",
+   "img": "https://www.tobuzoo.com/development/img/common/ogp.png",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
   },
   {
    "id": "e-ario-ageo-chiikawa-0103",
@@ -366,6 +366,19 @@
    "added": "2026-12-23T08:40:00+09:00"
   },
   {
+   "id": "e-kagakukan-feb-kyoshitsu-deadline",
+   "kind": "deadline",
+   "title": "宇宙科学館 2月の親子教室 〆1/10",
+   "desc": "ロボットや望遠鏡づくりの教室。生涯学習情報システムから申込んで、多いと抽選だよ。",
+   "date": "2027-01-10",
+   "area": "さいたま市浦和区",
+   "src": "さいたま市青少年宇宙科学館",
+   "url": "https://www.city.saitama.lg.jp/kagakukan/category/003/p093653.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
    "id": "e-saitama-nursery-february-apply-deadline",
    "kind": "deadline",
    "title": "さいたま市 保育施設2月入所の申込（〆1/12）",
@@ -394,42 +407,6 @@
  ],
  "shops": [
   {
-   "id": "s-nenrinya-ecute-omiya",
-   "kind": "event",
-   "title": "ねんりん家がエキュート大宮に期間限定（〜1/11）",
-   "desc": "冬だけのブラウニー味や、紅白の新春バームが買えるよ。",
-   "date": "2026-12-14",
-   "src": "Bestcalendar（PR TIMES）",
-   "url": "https://bestcalendar.jp/press/172429",
-   "img": "",
-   "ai": false,
-   "added": "2026-12-21T08:20:00+09:00"
-  },
-  {
-   "id": "s-mcd-higashiurawa-ekimae",
-   "kind": "open",
-   "title": "東浦和駅前のマクドナルドが移転オープン（12/21）",
-   "desc": "駅の向かいから移って広くなったよ",
-   "date": "2026-12-21",
-   "src": "さいたマガジン",
-   "url": "https://www.saitama-e.com/mcdonalds-higashi-urawa-ekimae/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/mcdonalds-higashi-urawa-eye.jpg",
-   "ai": false,
-   "added": "2026-12-02T20:55:00+09:00"
-  },
-  {
-   "id": "s-torikizoku-kitaurawa",
-   "kind": "open",
-   "title": "鳥貴族 北浦和店が12/23オープン予定",
-   "desc": "北浦和駅西口のすぐ近く。開店日が12/16から12/23に変わったよ。",
-   "date": "2026-12-23",
-   "src": "さいたまイベント情報",
-   "url": "https://www.saitama-e.com/torikizoku-kitaurawa/",
-   "img": "https://www.saitama-e.com/wp-content/uploads/2026/11/torikizoku-kitaurawa-eyecatch.jpg",
-   "ai": false,
-   "added": "2026-11-23T08:40:00+09:00"
-  },
-  {
    "id": "s-menya-musashi-urawa",
    "kind": "open",
    "title": "浦和に「麺屋武蔵 獨行」12/23オープン",
@@ -440,18 +417,6 @@
    "img": "https://prcdn.freetls.fastly.net/release_image/192192/2/192192-2-c7eba69ad356c6aa23cfb1784e98f3f7-3900x2041.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "ai": false,
    "added": "2026-12-12T08:05:00+09:00"
-  },
-  {
-   "id": "s-mcd-frespo-yono",
-   "kind": "open",
-   "title": "マクドナルド フレスポ与野店（12/23開店）",
-   "desc": "フレスポ与野の中に新しくできるよ。7時〜23時",
-   "date": "2026-12-23",
-   "src": "ゆるなご",
-   "url": "https://yurunago.or.jp/spot/monthly-brand-mcdonalds-202612/",
-   "img": "https://yurunago.or.jp/wp-content/uploads/2026/10/b2edc81b-d1c2-4e1b-baa8-7f5b2c6893f7.jpg",
-   "ai": false,
-   "added": "2026-12-21T19:30:00+09:00"
   },
   {
    "id": "s-cocoon-xmas-market-2026",
@@ -584,6 +549,54 @@
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/77e79a343f2fb8a936c48b542829551e-768x616.png",
    "ai": false,
    "added": "2026-12-23T19:10:00+09:00"
+  },
+  {
+   "id": "s-butters-cocoon-2026",
+   "kind": "open",
+   "title": "コクーンにバターの焼き菓子Butters（12/25〜）",
+   "desc": "バターミルクケーキなどの焼き菓子のお店。1/11までの期間限定だよ。",
+   "date": "2026-12-25",
+   "src": "コクーンシティ",
+   "url": "https://www.cocooncity.jp/shopchange/index#sc_list_1021",
+   "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "s-cocoon-shinshun-lottery-2027",
+   "kind": "coupon",
+   "title": "コクーンの新春開運抽選会（1/1・1/2）",
+   "desc": "3,000円以上のレシート1枚で1回。旅行券やお買物券が当たるかも。",
+   "date": "2027-01-01",
+   "src": "コクーンシティ",
+   "url": "https://www.cocooncity.jp/event/detail/2919",
+   "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "s-cocoon-tomica-plarail-popup",
+   "kind": "event",
+   "title": "トミカ・プラレールの体験ショップ（1/9〜17）",
+   "desc": "白いトミカにお絵かきやジオラマ展示、クイズラリーも。コクーン1階で。",
+   "date": "2027-01-09",
+   "src": "コクーンシティ",
+   "url": "https://www.cocooncity.jp/event/detail/2938",
+   "img": "https://www.cocooncity.jp/theme/cocooncity/resources/images/ogp.png",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "s-musaura-marche-17",
+   "kind": "event",
+   "title": "むさうら駅前マルシェで餅つき（1/16・17）",
+   "desc": "武蔵浦和駅の通路で雑貨やキッチンカー。17日は餅つき体験もあるよ。",
+   "date": "2027-01-16",
+   "src": "ジェイアール東日本都市開発",
+   "url": "https://www.jrtk.jp/topics/archives/?id=4377",
+   "img": "https://www.jrtk.jp/common/img/ogp.jpg",
+   "ai": false,
+   "added": "2026-12-24T08:05:57+09:00"
   }
  ],
  "news": [
@@ -719,40 +732,14 @@
   {
    "id": "n-flu-advisory-saitama-city",
    "kind": "safety",
-   "title": "インフルエンザ注意報レベル続く（12/16）",
+   "title": "インフルエンザ注意報レベル続く（12/23）",
    "desc": "市内の患者が増え入院も多め。手洗いと早めの休養を心がけてね。",
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "src": "さいたま市公式",
    "url": "https://www.city.saitama.lg.jp/002/001/008/001/007/002/p133713.html",
    "img": "",
    "ai": false,
    "important": true,
-   "added": "2026-12-23T08:40:00+09:00"
-  },
-  {
-   "id": "n-minna-app-signup-paused",
-   "kind": "safety",
-   "title": "みんなのアプリ 新規登録を一時停止（12/18）",
-   "desc": "セキュリティ対策のため。登録済みの人はそのまま使えるよ。",
-   "date": "2026-12-18",
-   "src": "さいたま市公式",
-   "url": "https://www.city.saitama.lg.jp/001/154/009/002/p136005.html",
-   "img": "",
-   "ai": false,
-   "important": false,
-   "added": "2026-12-23T08:40:00+09:00"
-  },
-  {
-   "id": "n-new-school-parent-briefing",
-   "kind": "kosodate",
-   "title": "来春入学の保護者説明会の日程（12/18）",
-   "desc": "市立小・中学校ごとの日程表を公開。変更がないか学校HPも確認を。",
-   "date": "2026-12-18",
-   "src": "さいたま市公式",
-   "url": "https://www.city.saitama.lg.jp/003/002/011/p032765.html",
-   "img": "",
-   "ai": false,
-   "important": false,
    "added": "2026-12-23T08:40:00+09:00"
   },
   {
@@ -767,6 +754,32 @@
    "ai": false,
    "important": false,
    "added": "2026-12-23T08:40:00+09:00"
+  },
+  {
+   "id": "n-hitorioya-pc-koshu-2027",
+   "kind": "mama",
+   "title": "ひとり親のパソコン講座 無料（〆12/28・1/3）",
+   "desc": "南浦和でWordやExcelを学べるよ。Word基礎の2次は12/28、応用は1/3必着。",
+   "date": "2026-12-18",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/007/002/006/p019299.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "n-kamikizaki-nobinobi-end",
+   "kind": "kosodate",
+   "title": "上木崎のびのびルームが3月で終了",
+   "desc": "浦和区の上木崎のびのびルームは3月中旬でおわり。それまではいつもどおり使えるよ。",
+   "date": "2026-12-24",
+   "src": "さいたま子育てWEB",
+   "url": "https://www.city.saitama.lg.jp/kosodate/oshirase/p134549.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-24T08:05:57+09:00"
   }
  ]
 }
