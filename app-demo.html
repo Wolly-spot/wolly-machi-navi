@@ -10201,7 +10201,7 @@ function tools(){
 }
 function render(){
   if(!D)return;
-  if(D.err==="noline"){shell(msg('💚','お仕事は、LINEで開くと使えるよ','エントリー・出勤・退勤は、LINEの中でできるよ。','<a class="wk-big" href="'+NAVI+"/app-demo.html?to=work">LINEで開く</a>'));return}
+  if(D.err==="noline"){shell(msg('💚','お仕事は、LINEで開くと使えるよ','エントリー・出勤・退勤は、LINEの中でできるよ。','<a class="wk-big" href="'+NAVI+'/app-demo.html?to=work">LINEで開く</a>'));return}
   if(D.err){shell(msg('🌧️','読みこめなかったよ',esc(D.err),'<button class="wk-big" data-wk="re">もう一度読みこむ</button>'));return}
   if(!D.user||!D.user.registered){shell(msg('📝','まずはお仕事の登録をしてね','1回登録すると、あとはエントリーのボタンを押すだけだよ。','<button type="button" class="wk-big" data-mpw>お仕事の登録をする</button>')+jobs()+tools());return}
   shell(todayCard()+sched()+jobs()+tools());
@@ -10236,7 +10236,7 @@ async function mpWorkDraw(){
     try{WU=await call("getUser")}catch(e){WU={err:e.code==="noline"?"noline":(e.message||"うまくいかなかったよ")}}}
   var steps='<ol class="mpw-st"><li><span>1</span>お仕事の登録<small>はじめに1回</small></li><li><span>2</span>お仕事に<br>エントリー<small>ボタンだけ</small></li><li><span>3</span>結果が<br>LINEに届く<small>採用・不採用</small></li></ol>';
   var safe='<div class="mpw-safe"><b>🔒 安心してね</b><p>登録した内容は、Wollyの運営だけが見るよ。<br>お仕事先には、採用が決まったときだけ、名前・電話番号などが伝わるよ。<br>生年月日・メールアドレスは、お仕事先には伝えないよ。</p></div>';
-  if(WU.err==="noline"){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">💚</div><b>お仕事の登録は、LINEで開くとできるよ</b>'+steps+'<a class="wk-big" href="'+NAVI+"/app-demo.html?to=work">LINEで開く</a></section>'+safe;return}
+  if(WU.err==="noline"){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">💚</div><b>お仕事の登録は、LINEで開くとできるよ</b>'+steps+'<a class="wk-big" href="'+NAVI+'/app-demo.html?to=work">LINEで開く</a></section>'+safe;return}
   if(WU.err){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">🌧️</div><b>読みこめなかったよ</b><p>'+esc(WU.err)+'</p><button type="button" class="wk-big" data-mpre>もう一度読みこむ</button></section>';return}
   if(WU.registered){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">✅</div><b>お仕事の登録ずみだよ</b><p>会員ID：'+esc(WU.memberId)+'<br>'+esc(WU.name)+' さん</p><a class="wk-big" href="'+mu("page=u00")+'">登録した内容を見る・変える</a><button type="button" class="wk-sub" data-mpgo>お仕事タブで、お仕事をさがす ›</button></section>'+safe;return}
   b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">💼</div><b>お仕事をしたい人は、<br>ここから登録してね</b><p>登録しなくても、街ナビはぜんぶ使えるよ。</p>'+steps+'<a class="wk-big" href="'+mu("page=u00")+'">お仕事の登録をする</a></section>'+safe;
