@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:06:54+09:00",
+ "updatedAt": "2026-12-26T18:55:32+09:00",
  "events": [
   {
    "id": "e-kurashi-plaza-okane-1222",
@@ -26,19 +26,6 @@
    "img": "https://www.saitama-e.com/wp-content/uploads/2026/12/kodomo-workshop-fes-omiya-eyecatch-2.jpg",
    "ai": false,
    "added": "2026-12-16T19:05:00+09:00"
-  },
-  {
-   "id": "e-stellar-kids-movie-1226",
-   "title": "ステラタウンでキッズ映画上映会（12/26・27）",
-   "desc": "2階のキッズスクエアで『SING』。小学生以下に先着でお菓子も",
-   "date": "2026-12-26",
-   "kind": "mall",
-   "area": "さいたま市北区",
-   "url": "https://www.stellartown.com/stellar/event/3720249.html",
-   "src": "ステラタウン",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-stellar-kids-movie-1226.jpg",
-   "ai": true,
-   "added": "2026-12-21T19:30:00+09:00"
   },
   {
    "id": "e-midori-mochitsuki-1226",
@@ -88,8 +75,8 @@
    "area": "さいたま市浦和区",
    "src": "さいたま市青少年宇宙科学館",
    "url": "https://www.city.saitama.lg.jp/kagakukan/event/p089213.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-kagakukan-taiyo-1227.jpg",
+   "ai": true,
    "added": "2026-12-26T08:06:54+09:00"
   },
   {
@@ -171,19 +158,6 @@
    "added": "2026-12-21T08:20:00+09:00"
   },
   {
-   "id": "e-benibana-shishimai-0101",
-   "kind": "mall",
-   "title": "ベニバナウォーク桶川で獅子舞（1/1）",
-   "desc": "元日に獅子舞が館内をねり歩くよ。11時・13時・15時の3回。",
-   "date": "2027-01-01",
-   "area": "桶川市",
-   "src": "ベニバナウォーク桶川",
-   "url": "https://walk-uny.com/benibana-walk/event/entry-46386.html",
-   "img": "https://walk-uny.com/media/010/202307/ogp-benibana_230711_193217.png",
-   "ai": false,
-   "added": "2026-12-25T08:20:00+09:00"
-  },
-  {
    "id": "e-aeontown-fujimino-mochitsuki-0101",
    "kind": "mall",
    "title": "イオンタウンふじみ野 お子さま餅つき（1/1）",
@@ -195,6 +169,32 @@
    "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000083/000083/2bc44f4e.png",
    "ai": false,
    "added": "2026-12-26T08:06:54+09:00"
+  },
+  {
+   "id": "e-wakaba-anpanman-0101",
+   "kind": "mall",
+   "title": "ワカバウォークでアンパンマンショー（1/1）",
+   "desc": "元日の11時と14時、イベント広場でショーがあるよ。",
+   "date": "2027-01-01",
+   "area": "鶴ヶ島市",
+   "src": "ワカバウォーク",
+   "url": "https://www.wakaba-walk.com/event/",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-26T18:55:32+09:00"
+  },
+  {
+   "id": "e-maekawa-mochitsuki-0101",
+   "kind": "mall",
+   "title": "イオンモール川口前川でこども餅つき（1/1）",
+   "desc": "元日に子どもが参加できる餅つき大会があるよ。",
+   "date": "2027-01-01",
+   "area": "川口市",
+   "src": "イオンモール川口前川",
+   "url": "https://kawaguchimaekawa.aeonmall.jp/event/19e8c645-a341-4b39-88a9-919b161de95f",
+   "img": "https://image-cdn.aeonmall.jp/uploads/4a5d8ce3-8e79-4567-8f2c-809bcb27e027.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
+   "ai": false,
+   "added": "2026-12-26T18:55:32+09:00"
   },
   {
    "id": "e-rekimin-oshogatsu-2027",
