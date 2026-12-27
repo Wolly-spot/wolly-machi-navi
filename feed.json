@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:25:00+09:00",
+ "updatedAt": "2026-12-28T08:45:00+09:00",
  "events": [
   {
    "id": "e-midori-mochitsuki-1226",
@@ -26,32 +26,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-shiyakusho-yasai-1228.jpg",
    "ai": true,
    "added": "2026-12-26T08:06:54+09:00"
-  },
-  {
-   "id": "e-ario-kawaguchi-fuwafuwa-1228",
-   "kind": "mall",
-   "title": "アリオ川口にふわふわランド（12/28・29）",
-   "desc": "ふわふわのすべり台と恐竜の遊び場。1回300〜400円。",
-   "date": "2026-12-28",
-   "area": "川口市",
-   "src": "アリオ川口",
-   "url": "https://kawaguchi.ario.jp/event/1700012790",
-   "img": "https://kawaguchi.ario.jp/app/17/img/event/1700012790/img_3sm7rxlltd6ok.png",
-   "ai": false,
-   "added": "2026-12-27T08:01:00+09:00"
-  },
-  {
-   "id": "e-aeon-kawaguchi-kakekko-1229",
-   "kind": "mall",
-   "title": "イオンモール川口でかけっこ＆なわとび教室（12/29）",
-   "desc": "冬休みに走り方となわとびを教わろう。くわしくは公式ページで見てね。",
-   "date": "2026-12-29",
-   "area": "川口市",
-   "src": "イオンモール川口",
-   "url": "https://kawaguchi.aeonmall.jp/event/abcbf005-63f1-4a64-9c20-6d6cd0f1f7a5",
-   "img": "https://image-cdn.aeonmall.jp/uploads/51dc2cb6-af96-4d38-bed4-3d9203e09602.png?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
-   "ai": false,
-   "added": "2026-12-23T19:10:00+09:00"
   },
   {
    "id": "e-omiya-lib-oshogatsu-2027",
@@ -106,19 +80,6 @@
    "added": "2026-12-26T08:06:54+09:00"
   },
   {
-   "id": "e-maekawa-mochitsuki-0101",
-   "kind": "mall",
-   "title": "イオンモール川口前川でこども餅つき（1/1）",
-   "desc": "元日に子どもが参加できる餅つき大会があるよ。",
-   "date": "2027-01-01",
-   "area": "川口市",
-   "src": "イオンモール川口前川",
-   "url": "https://kawaguchimaekawa.aeonmall.jp/event/19e8c645-a341-4b39-88a9-919b161de95f",
-   "img": "https://image-cdn.aeonmall.jp/uploads/4a5d8ce3-8e79-4567-8f2c-809bcb27e027.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
-   "ai": false,
-   "added": "2026-12-26T18:55:32+09:00"
-  },
-  {
    "id": "e-aeonmall-ageo-anpanman-0101",
    "kind": "mall",
    "title": "イオンモール上尾でアンパンマンショー（1/1）無料",
@@ -130,6 +91,19 @@
    "img": "https://image-cdn.aeonmall.jp/uploads/948629e6-9d0c-4297-8ed8-a460c7384b51.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
    "ai": false,
    "added": "2026-12-27T08:01:00+09:00"
+  },
+  {
+   "id": "e-lalag-kawaguchi-sarumawashi-0101",
+   "kind": "mall",
+   "title": "ララガーデン川口 新春の猿回し（1/1）無料",
+   "desc": "元日と2日、外の広場でおさるの芸が見られるよ。",
+   "date": "2027-01-01",
+   "area": "川口市",
+   "src": "ララガーデン川口",
+   "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3717732.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-lalag-kawaguchi-sarumawashi-0101.jpg",
+   "ai": true,
+   "added": "2026-12-28T08:45:00+09:00"
   },
   {
    "id": "e-rekimin-oshogatsu-2027",
@@ -249,6 +223,19 @@
    "added": "2026-12-27T08:01:00+09:00"
   },
   {
+   "id": "e-aeontown-yoshikawa-mochitsuki-0104",
+   "kind": "mall",
+   "title": "イオンタウン吉川美南 新春お餅つき（1/4）",
+   "desc": "パティシエと餅つき体験。先着でひとくち餅もあるよ。",
+   "date": "2027-01-04",
+   "area": "吉川市",
+   "src": "イオンタウン吉川美南",
+   "url": "https://www.aeontown.co.jp/yoshikawaminami/event/detail/?id=023279",
+   "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000044/000044/8c583d3f.jpg",
+   "ai": false,
+   "added": "2026-12-28T08:45:00+09:00"
+  },
+  {
    "id": "e-kawaguchi-nursery-february-apply-deadline",
    "kind": "deadline",
    "title": "川口市 保育施設2月利用の申込（〆1/5）",
@@ -353,6 +340,32 @@
    "added": "2026-12-27T08:01:00+09:00"
   },
   {
+   "id": "e-urawa-turkish-lamp-0110",
+   "kind": "kids",
+   "title": "浦和でミニトルコランプ作り（1/10）",
+   "desc": "親子でキラキラのランプ作り。子ども3,000円、〆1/5。",
+   "date": "2027-01-10",
+   "area": "さいたま市浦和区",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/621084",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1800427/normal.png?1797482476",
+   "ai": false,
+   "added": "2026-12-28T08:30:00+09:00"
+  },
+  {
+   "id": "e-benibana-kakizome-0110",
+   "kind": "mall",
+   "title": "ベニバナウォーク 親子で書き初め（1/10）無料",
+   "desc": "今年の目標を1文字で。小さい子はひらがなや絵でもOK。",
+   "date": "2027-01-10",
+   "area": "桶川市",
+   "src": "ベニバナウォーク桶川",
+   "url": "https://walk-uny.com/benibana-walk/event/entry-46928.html",
+   "img": "https://walk-uny.com/media/010/202307/ogp-benibana_230711_193217.png",
+   "ai": false,
+   "added": "2026-12-28T08:45:00+09:00"
+  },
+  {
    "id": "e-saitama-nursery-february-apply-deadline",
    "kind": "deadline",
    "title": "さいたま市 保育施設2月入所の申込（〆1/12）",
@@ -403,18 +416,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/s-omiya-shijo-nenmatsu-2026.jpg",
    "ai": true,
    "added": "2026-12-19T18:55:00+09:00"
-  },
-  {
-   "id": "s-omiya-marui-kanshasai",
-   "kind": "coupon",
-   "title": "大宮マルイの閉店感謝セール（12/26〜）",
-   "desc": "3/14の閉店まで、感謝のセールが12/26から始まるよ。",
-   "date": "2026-12-26",
-   "src": "宮原大宮ドットコム",
-   "url": "https://miyahara-kitaku.com/omiya-marui-closing/",
-   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/IMG_6187-768x576.jpg",
-   "ai": false,
-   "added": "2026-12-21T08:20:00+09:00"
   },
   {
    "id": "s-burgerking-homes-yono",
@@ -549,18 +550,6 @@
    "added": "2026-12-27T08:01:00+09:00"
   },
   {
-   "id": "s-kurasushi-urawa-corso",
-   "kind": "open",
-   "title": "浦和コルソにくら寿司（12/3オープン）",
-   "desc": "ベビーカーで入れて、おむつ替え台もあるよ。",
-   "date": "2026-12-03",
-   "src": "さいたま浦和大宮グルメなび",
-   "url": "https://saitama-omiya-urawa.blog.jp/1084596384",
-   "img": "https://livedoor.blogimg.jp/bbookk20112012-saitama/imgs/6/2/62c424aa-s.jpg",
-   "ai": false,
-   "added": "2026-12-27T08:01:00+09:00"
-  },
-  {
    "id": "s-fukui-bussanten-0106",
    "kind": "event",
    "title": "区役所でふくい物産展（1/6〜8）",
@@ -571,6 +560,30 @@
    "img": "",
    "ai": false,
    "added": "2026-12-27T08:01:00+09:00"
+  },
+  {
+   "id": "s-mybasket-kitafukuro2",
+   "kind": "open",
+   "title": "北袋町にまいばすけっと（1/15オープン）",
+   "desc": "与野駅と新都心の間の住宅街に、小さなスーパーができるよ。",
+   "date": "2027-01-15",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/mybasket-omiya-kitafukuro2/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/055B2A9B-48AD-46CA-8792-099867314550-768x575.jpeg",
+   "ai": false,
+   "added": "2026-12-28T08:30:00+09:00"
+  },
+  {
+   "id": "s-subway-omiya-sakura-square",
+   "kind": "open",
+   "title": "大宮西口にサブウェイ（1月下旬予定）",
+   "desc": "サクラスクエアモールに、具をえらべるサンドの店が出るよ。",
+   "date": "2027-01",
+   "src": "宮原大宮ドットコム",
+   "url": "https://miyahara-kitaku.com/subway-omiya-soniccity-open/",
+   "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/77e79a343f2fb8a936c48b542829551e-768x616.png",
+   "ai": false,
+   "added": "2026-12-28T08:30:00+09:00"
   }
  ],
  "news": [
@@ -741,6 +754,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-27T08:01:00+09:00"
+  },
+  {
+   "id": "n-kodomo-jishu-space-fuyu",
+   "kind": "kids",
+   "title": "冬休みの子ども自習スペース 無料（〜1/6）",
+   "desc": "市内5か所のコミセンで小中高生が勉強・読書できるよ。予約なし。",
+   "date": "2026-12-25",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/013/005/p135418.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-28T08:30:00+09:00"
   }
  ]
 }
