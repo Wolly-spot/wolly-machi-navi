@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:01:00+09:00",
+ "updatedAt": "2026-12-27T19:25:00+09:00",
  "events": [
   {
    "id": "e-midori-mochitsuki-1226",
@@ -13,19 +13,6 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1800543/normal.jpg?1797498077",
    "ai": false,
    "added": "2026-12-21T19:30:00+09:00"
-  },
-  {
-   "id": "e-kawagoe-suijo-flea",
-   "kind": "free",
-   "title": "川越水上公園のビッグフリマ（12/27）入場無料",
-   "desc": "家族で宝さがし気分。雨の日は中止、駐車場も広いよ。",
-   "date": "2026-12-27",
-   "area": "川越市",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/605792",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1766179/normal.jpg?1791225220",
-   "ai": false,
-   "added": "2026-12-18T08:10:00+09:00"
   },
   {
    "id": "e-shiyakusho-yasai-1228",
@@ -171,19 +158,6 @@
    "added": "2026-12-21T08:20:00+09:00"
   },
   {
-   "id": "e-ariokawaguchi-balloon-0102",
-   "kind": "mall",
-   "title": "アリオ川口 バルーンアートショー（1/2）",
-   "desc": "バルーンアートの世界チャンピオンのショー。11時と14時、1Fセンターコートで。",
-   "date": "2027-01-02",
-   "area": "川口市",
-   "src": "アリオ川口",
-   "url": "https://kawaguchi.ario.jp/event/1700012687",
-   "img": "https://kawaguchi.ario.jp/app/17/img/event/1700012687/syanwa6_1.jpg",
-   "ai": false,
-   "added": "2026-12-24T08:05:57+09:00"
-  },
-  {
    "id": "e-tobuzoo-shishimai-0102",
    "kind": "kids",
    "title": "東武動物公園で獅子舞とヒツジのお出迎え（1/2・3）",
@@ -195,6 +169,19 @@
    "img": "https://www.tobuzoo.com/development/img/common/ogp.png",
    "ai": false,
    "added": "2026-12-24T08:05:57+09:00"
+  },
+  {
+   "id": "e-ario-washinomiya-anpanman-0102",
+   "kind": "mall",
+   "title": "アリオ鷲宮でアンパンマンショー（1/2）無料",
+   "desc": "11時30分と15時の2回。見るのは無料だよ。",
+   "date": "2027-01-02",
+   "area": "久喜市",
+   "src": "アリオ鷲宮",
+   "url": "https://washinomiya.ario.jp/event/1900012317",
+   "img": "https://washinomiya.ario.jp/app/19/img/event/1900012317/img_3ska76eh0gyso.jpg",
+   "ai": false,
+   "added": "2026-12-27T19:25:00+09:00"
   },
   {
    "id": "e-ario-ageo-chiikawa-0103",
@@ -314,17 +301,17 @@
    "added": "2026-12-26T08:06:54+09:00"
   },
   {
-   "id": "e-marui-shiki-yarnbombing-0109",
+   "id": "e-mallage-shobu-doctoryellow-0109",
    "kind": "mall",
-   "title": "マルイファミリー志木 やーんぼみんぐ祭（1/9）",
-   "desc": "巨大こたつやボンボン作り、キッズ英会話も。10日まで店頭広場で。",
+   "title": "モラージュ菖蒲にミニ新幹線ドクターイエロー（1/9・10）",
+   "desc": "小学生以下が乗れるよ。各日先着700名。",
    "date": "2027-01-09",
-   "area": "志木市",
-   "src": "マルイファミリー志木",
-   "url": "https://www.0101.co.jp/079/event/detail.html?article_seq=146494&article_type=sto",
-   "img": "https://www.0101.co.jp/contents2/storenews/079/30294b59b1c266a07415f6267ebd138a_02_01.jpg",
+   "area": "久喜市",
+   "src": "モラージュ菖蒲",
+   "url": "https://www.mallage-shobu.com/event/detail/?id=625",
+   "img": "https://www.mallage-shobu.com/img_save/event/00000625/main/6b236498cba14.jpg",
    "ai": false,
-   "added": "2026-12-26T08:06:54+09:00"
+   "added": "2026-12-27T19:25:00+09:00"
   },
   {
    "id": "e-kagakukan-feb-kyoshitsu-deadline",
@@ -612,19 +599,6 @@
    "ai": true,
    "important": false,
    "added": "2026-12-17T08:05:00+09:00"
-  },
-  {
-   "id": "n-kyujitsu-madoguchi-1227",
-   "kind": "mama",
-   "title": "区役所の休日窓口が12/27（日）に開くよ",
-   "desc": "住民票や戸籍の手続きが日曜もできるよ。8:30〜17:15。",
-   "date": "2026-12-27",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/001/007/p016829.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-kyujitsu-madoguchi-1227.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-10T08:45:00+09:00"
   },
   {
    "id": "n-kodomo-kyukan-nenmatsu",
