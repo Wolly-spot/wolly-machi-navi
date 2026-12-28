@@ -1,32 +1,6 @@
 {
- "updatedAt": "2026-12-28T08:45:00+09:00",
+ "updatedAt": "2026-12-28T18:55:14+09:00",
  "events": [
-  {
-   "id": "e-midori-mochitsuki-1226",
-   "kind": "kids",
-   "title": "親子で餅つき＆しめ縄づくり（12/26〜28）",
-   "desc": "子ども3,000円でお雑煮つき。前日までに予約してね",
-   "date": "2026-12-26",
-   "area": "さいたま市緑区",
-   "src": "いこーよ",
-   "url": "https://iko-yo.net/events/621138",
-   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1800543/normal.jpg?1797498077",
-   "ai": false,
-   "added": "2026-12-21T19:30:00+09:00"
-  },
-  {
-   "id": "e-shiyakusho-yasai-1228",
-   "kind": "free",
-   "title": "市役所で新鮮野菜の即売会（12/28）",
-   "desc": "若手農家さんの野菜や花を直接買えるよ。お正月の準備に。",
-   "date": "2026-12-28",
-   "area": "さいたま市浦和区",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135612.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-shiyakusho-yasai-1228.jpg",
-   "ai": true,
-   "added": "2026-12-26T08:06:54+09:00"
-  },
   {
    "id": "e-omiya-lib-oshogatsu-2027",
    "kind": "facility",
@@ -205,8 +179,8 @@
    "area": "さいたま市中央区",
    "src": "さいたま市中央区 区報12月号",
    "url": "https://www.city.saitama.lg.jp/chuo/003/p135410_d/fil/kuban20261201-2.pdf",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-yono-shichifukujin-parade.jpg",
+   "ai": true,
    "added": "2026-12-23T08:40:00+09:00"
   },
   {
@@ -588,19 +562,6 @@
  ],
  "news": [
   {
-   "id": "n-minna-hiroba-r9",
-   "kind": "kosodate",
-   "title": "放課後みんなのひろば 4月分の申込み（〆12/28）",
-   "desc": "11/13から受付。市内35校で実施、申込みは各運営事業者へ。",
-   "date": "2026-11-13",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/003/001/013/p116546.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/n-minna-hiroba-r9.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-12T19:30:00+09:00"
-  },
-  {
    "id": "n-omiya-3sai-kussetsu",
    "kind": "kosodate",
    "title": "大宮区で3歳児の目の検査（1/14）",
@@ -689,19 +650,6 @@
    "ai": false,
    "important": false,
    "added": "2026-12-24T08:05:57+09:00"
-  },
-  {
-   "id": "n-famisapo-phone-1228",
-   "kind": "safety",
-   "title": "ファミサポの電話が一時不通（12/28）",
-   "desc": "15時〜16時ごろはつながらないよ。子育て支援課へ連絡してね。",
-   "date": "2026-12-28",
-   "src": "さいたま子育てWEB",
-   "url": "https://www.city.saitama.lg.jp/kosodate/oshirase/p136056.html",
-   "img": "",
-   "ai": false,
-   "important": false,
-   "added": "2026-12-26T08:06:54+09:00"
   },
   {
    "id": "n-midori-kodomo-kaiga",
