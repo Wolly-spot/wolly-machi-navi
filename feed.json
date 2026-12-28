@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T18:55:14+09:00",
+ "updatedAt": "2026-12-29T08:30:00+09:00",
  "events": [
   {
    "id": "e-omiya-lib-oshogatsu-2027",
@@ -41,19 +41,6 @@
    "added": "2026-12-21T08:20:00+09:00"
   },
   {
-   "id": "e-aeontown-fujimino-mochitsuki-0101",
-   "kind": "mall",
-   "title": "イオンタウンふじみ野 お子さま餅つき（1/1）",
-   "desc": "杵と臼で餅つき体験。各回先着50名、専門店レシート1,000円以上で参加。",
-   "date": "2027-01-01",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=023308",
-   "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000083/000083/2bc44f4e.png",
-   "ai": false,
-   "added": "2026-12-26T08:06:54+09:00"
-  },
-  {
    "id": "e-aeonmall-ageo-anpanman-0101",
    "kind": "mall",
    "title": "イオンモール上尾でアンパンマンショー（1/1）無料",
@@ -65,19 +52,6 @@
    "img": "https://image-cdn.aeonmall.jp/uploads/948629e6-9d0c-4297-8ed8-a460c7384b51.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
    "ai": false,
    "added": "2026-12-27T08:01:00+09:00"
-  },
-  {
-   "id": "e-lalag-kawaguchi-sarumawashi-0101",
-   "kind": "mall",
-   "title": "ララガーデン川口 新春の猿回し（1/1）無料",
-   "desc": "元日と2日、外の広場でおさるの芸が見られるよ。",
-   "date": "2027-01-01",
-   "area": "川口市",
-   "src": "ララガーデン川口",
-   "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3717732.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-lalag-kawaguchi-sarumawashi-0101.jpg",
-   "ai": true,
-   "added": "2026-12-28T08:45:00+09:00"
   },
   {
    "id": "e-rekimin-oshogatsu-2027",
@@ -119,17 +93,30 @@
    "added": "2026-12-24T08:05:57+09:00"
   },
   {
-   "id": "e-ario-washinomiya-anpanman-0102",
+   "id": "e-urawamisono-ennichi-0102",
    "kind": "mall",
-   "title": "アリオ鷲宮でアンパンマンショー（1/2）無料",
-   "desc": "11時30分と15時の2回。見るのは無料だよ。",
+   "title": "浦和美園 1/2〜新春わくわく縁日",
+   "desc": "射的やわなげなど7つの遊び。1回200円でお菓子かおもちゃがもらえるよ。",
    "date": "2027-01-02",
-   "area": "久喜市",
-   "src": "アリオ鷲宮",
-   "url": "https://washinomiya.ario.jp/event/1900012317",
-   "img": "https://washinomiya.ario.jp/app/19/img/event/1900012317/img_3ska76eh0gyso.jpg",
+   "area": "さいたま市緑区",
+   "src": "イオンモール浦和美園",
+   "url": "https://www.aeon.jp/sc/urawamisono/event/event_e98355_as.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-urawamisono-ennichi-0102.jpg",
+   "ai": true,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "e-yono-anpanman-0102",
+   "kind": "mall",
+   "title": "イオンモール与野 1/2 アンパンマンショー無料",
+   "desc": "1階ローズコートで11時と14時。整理券は当日9時半から配るよ。",
+   "date": "2027-01-02",
+   "area": "さいたま市中央区",
+   "src": "イオンモール与野",
+   "url": "https://www.aeon.jp/sc/yono/event/event_e98034_as.html",
+   "img": "",
    "ai": false,
-   "added": "2026-12-27T19:25:00+09:00"
+   "added": "2026-12-29T08:30:00+09:00"
   },
   {
    "id": "e-ario-ageo-chiikawa-0103",
@@ -184,30 +171,30 @@
    "added": "2026-12-23T08:40:00+09:00"
   },
   {
-   "id": "e-lalaport-shinmisato-ennichi-0103",
+   "id": "e-kawaguchimaekawa-kagamimochi-0104",
    "kind": "mall",
-   "title": "ららぽーと新三郷でこども縁日（1/3〜1/11）",
-   "desc": "スーパーボールすくいやヨーヨー釣りで遊べるよ。",
-   "date": "2027-01-03",
-   "area": "三郷市",
-   "src": "ららぽーと新三郷",
-   "url": "https://mitsui-shopping-park.com/lalaport/shinmisato/event/3716364.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/shinmisato/event/3716364/image1.jpg",
+   "title": "川口前川 1/4 鏡餅スクイーズ作り",
+   "desc": "本物みたいな鏡餅のスクイーズを作ろう。アプリと1,000円以上のレシートで参加。",
+   "date": "2027-01-04",
+   "area": "川口市",
+   "src": "イオンモール川口前川",
+   "url": "https://kawaguchimaekawa.aeonmall.jp/event/dabbc8e4-f286-4fa4-bd23-dcd930f0de55",
+   "img": "https://image-cdn.aeonmall.jp/uploads/4e598a0b-ec62-42ff-9a2b-3b25215f8a5d.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
    "ai": false,
-   "added": "2026-12-27T08:01:00+09:00"
+   "added": "2026-12-29T08:30:00+09:00"
   },
   {
-   "id": "e-aeontown-yoshikawa-mochitsuki-0104",
-   "kind": "mall",
-   "title": "イオンタウン吉川美南 新春お餅つき（1/4）",
-   "desc": "パティシエと餅つき体験。先着でひとくち餅もあるよ。",
+   "id": "e-minnanohiroba-niji-moushikomi",
+   "kind": "deadline",
+   "title": "放課後みんなのひろば4月2次申込（1/4〜〆2/12）",
+   "desc": "小学校で放課後をすごす場の申込。今年使っている人も申込しなおしだよ。",
    "date": "2027-01-04",
-   "area": "吉川市",
-   "src": "イオンタウン吉川美南",
-   "url": "https://www.aeontown.co.jp/yoshikawaminami/event/detail/?id=023279",
-   "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000044/000044/8c583d3f.jpg",
+   "area": "さいたま市",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/003/001/013/p116546.html",
+   "img": "",
    "ai": false,
-   "added": "2026-12-28T08:45:00+09:00"
+   "added": "2026-12-29T08:30:00+09:00"
   },
   {
    "id": "e-kawaguchi-nursery-february-apply-deadline",
@@ -223,6 +210,19 @@
    "added": "2026-12-23T08:40:00+09:00"
   },
   {
+   "id": "e-rakuten-manga-nyusen-ten",
+   "kind": "free",
+   "title": "漫画大賞の入選作品展（1/5〜1/24）無料",
+   "desc": "テーマ「あま〜い」の漫画42点を漫画会館で見られるよ。1/4まではお休み。",
+   "date": "2027-01-05",
+   "area": "さいたま市北区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135302.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
    "id": "e-kagakukan-doboku-nu-0106",
    "kind": "facility",
    "title": "宇宙科学館にヌゥが来る（1/6）入館無料",
@@ -236,56 +236,56 @@
    "added": "2026-12-27T08:01:00+09:00"
   },
   {
-   "id": "e-lalaport-shinmisato-pointup",
-   "kind": "point",
-   "title": "ららぽーと新三郷 ポイントアップ（1/8〜1/11）",
-   "desc": "三井ショッピングパークポイントがいつもより多くたまるよ。",
-   "date": "2027-01-08",
-   "area": "三郷市",
-   "src": "ららぽーと新三郷",
-   "url": "https://mitsui-shopping-park.com/lalaport/shinmisato/event/3719020.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/shinmisato/event/3719020/image1.jpg",
-   "ai": false,
-   "added": "2026-12-26T08:06:54+09:00"
-  },
-  {
-   "id": "e-kuki-library-ohanashi-0109",
-   "kind": "facility",
-   "title": "県立久喜図書館おはなし会（1/9）無料",
-   "desc": "絵本や紙しばいを楽しもう。申しこみなしで参加できるよ。",
-   "date": "2027-01-09",
-   "area": "久喜市",
-   "src": "埼玉県",
-   "url": "https://www.pref.saitama.lg.jp/g2208/library-info/0901-01.html",
-   "img": "https://www.pref.saitama.lg.jp/shared/images/sns/logo.png",
-   "ai": false,
-   "added": "2026-12-26T08:06:54+09:00"
-  },
-  {
-   "id": "e-mallage-shobu-doctoryellow-0109",
+   "id": "e-shiki-yarnbombing-0109",
    "kind": "mall",
-   "title": "モラージュ菖蒲にミニ新幹線ドクターイエロー（1/9・10）",
-   "desc": "小学生以下が乗れるよ。各日先着700名。",
+   "title": "マルイファミリー志木 1/9〜毛糸のおまつり",
+   "desc": "店の前で毛糸の作品展示やボンボン作りの工作、キッズ英会話も。1/10まで。",
    "date": "2027-01-09",
-   "area": "久喜市",
-   "src": "モラージュ菖蒲",
-   "url": "https://www.mallage-shobu.com/event/detail/?id=625",
-   "img": "https://www.mallage-shobu.com/img_save/event/00000625/main/6b236498cba14.jpg",
+   "area": "志木市",
+   "src": "マルイファミリー志木",
+   "url": "https://www.0101.co.jp/079/event/detail.html?article_seq=146494&article_type=sto",
+   "img": "https://www.0101.co.jp/contents2/storenews/079/30294b59b1c266a07415f6267ebd138a_02_01.jpg",
    "ai": false,
-   "added": "2026-12-27T19:25:00+09:00"
+   "added": "2026-12-29T08:30:00+09:00"
   },
   {
-   "id": "e-kagakukan-feb-kyoshitsu-deadline",
-   "kind": "deadline",
-   "title": "宇宙科学館 2月の親子教室 〆1/10",
-   "desc": "ロボットや望遠鏡づくりの教室。生涯学習情報システムから申込んで、多いと抽選だよ。",
-   "date": "2027-01-10",
-   "area": "さいたま市浦和区",
-   "src": "さいたま市青少年宇宙科学館",
-   "url": "https://www.city.saitama.lg.jp/kagakukan/category/003/p093653.html",
+   "id": "e-kitatoda-darumaotoshi-0109",
+   "kind": "mall",
+   "title": "北戸田 1/9 巨大だるま落とし無料",
+   "desc": "小学生以下が大きなだるま落としにちょうせん。参加すると景品ももらえるよ。",
+   "date": "2027-01-09",
+   "area": "戸田市",
+   "src": "イオンモール北戸田",
+   "url": "https://www.aeon.jp/sc/kitatoda/event/event_e97687_as.html",
    "img": "",
    "ai": false,
-   "added": "2026-12-24T08:05:57+09:00"
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "e-kitamoto-fuyu-orienteering",
+   "kind": "free",
+   "title": "冬の自然観察オリエンテーリング（1/9〜11）無料",
+   "desc": "地図をもって公園をめぐり、鳥や冬芽のクイズに答えるよ。申込いらず。",
+   "date": "2027-01-09",
+   "area": "北本市",
+   "src": "埼玉県",
+   "url": "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0901-2.html",
+   "img": "https://www.pref.saitama.lg.jp/shared/images/sns/logo.png",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "e-shiritsu-hakubutsukan-mukashi",
+   "kind": "facility",
+   "title": "市立博物館 むかしのくらし展で紙しばい（1/9〜）無料",
+   "desc": "昔の道具やおもちゃにさわれるよ。1/9から土日は紙しばいも。1/4まで休館。",
+   "date": "2027-01-09",
+   "area": "さいたま市大宮区",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/004/005/004/005/008/004/p134367.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
   },
   {
    "id": "e-anpanman-housingplaza-urawa-0110",
@@ -327,17 +327,43 @@
    "added": "2026-12-28T08:30:00+09:00"
   },
   {
-   "id": "e-benibana-kakizome-0110",
+   "id": "e-seibutokorozawa-kuma-0110",
    "kind": "mall",
-   "title": "ベニバナウォーク 親子で書き初め（1/10）無料",
-   "desc": "今年の目標を1文字で。小さい子はひらがなや絵でもOK。",
+   "title": "西武所沢 1/10・1/11 おかいものクマと写真",
+   "desc": "おかいものクマがやってくるよ。5階で14時と16時、いっしょに写真をとろう。",
    "date": "2027-01-10",
-   "area": "桶川市",
-   "src": "ベニバナウォーク桶川",
-   "url": "https://walk-uny.com/benibana-walk/event/entry-46928.html",
-   "img": "https://walk-uny.com/media/010/202307/ogp-benibana_230711_193217.png",
+   "area": "所沢市",
+   "src": "西武所沢S.C.",
+   "url": "https://www.sogo-seibu.jp/tokorozawa/topics/fuyuichi-2027",
+   "img": "",
    "ai": false,
-   "added": "2026-12-28T08:45:00+09:00"
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "e-laketown-precure-0111",
+   "kind": "mall",
+   "title": "イオンレイクタウン 1/11 プリキュアショー無料",
+   "desc": "moriの木の広場で名探偵プリキュアのショー。11時と14時の2回だよ。",
+   "date": "2027-01-11",
+   "area": "越谷市",
+   "src": "イオンレイクタウン",
+   "url": "https://laketown.aeonmall.jp/event/ca85ddc0-abab-4a30-9548-c9f4617f4607",
+   "img": "https://image-cdn.aeonmall.jp/uploads/a9a775c7-8901-4e52-a0d7-27110a00da75.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "e-teppaku-toretanz-10th",
+   "kind": "kids",
+   "title": "鉄道博物館 とれたんず10周年フェス（〜1/11）",
+   "desc": "館内の文字あつめラリーやフォトスポット。参加は無料、入館料が要るよ。",
+   "date": "2027-01-11",
+   "area": "さいたま市大宮区",
+   "src": "いこーよ",
+   "url": "https://report.iko-yo.net/articles/35961",
+   "img": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36227/normal.jpg?1795605007",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
   },
   {
    "id": "e-saitama-nursery-february-apply-deadline",
@@ -368,18 +394,6 @@
  ],
  "shops": [
   {
-   "id": "s-menya-musashi-urawa",
-   "kind": "open",
-   "title": "浦和に「麺屋武蔵 獨行」12/23オープン",
-   "desc": "人気ラーメン店が埼玉に初出店。浦和だけの「デビルら〜麺」があるよ。",
-   "date": "2026-12-23",
-   "src": "PR TIMES",
-   "url": "https://prtimes.jp/main/html/rd/p/000000002.000192192.html",
-   "img": "https://prcdn.freetls.fastly.net/release_image/192192/2/192192-2-c7eba69ad356c6aa23cfb1784e98f3f7-3900x2041.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "ai": false,
-   "added": "2026-12-12T08:05:00+09:00"
-  },
-  {
    "id": "s-omiya-shijo-nenmatsu-2026",
    "kind": "event",
    "title": "大宮市場の年末大開放（12/26〜30）",
@@ -392,18 +406,6 @@
    "added": "2026-12-19T18:55:00+09:00"
   },
   {
-   "id": "s-burgerking-homes-yono",
-   "kind": "open",
-   "title": "ホームズ与野にバーガーキング（12/28予定）",
-   "desc": "中央区新中里のホームズ与野1階に新しくオープン予定だよ。",
-   "date": "2026-12-28",
-   "src": "PR TIMES",
-   "url": "https://prtimes.jp/main/html/rd/p/000000446.000038980.html",
-   "img": "https://prcdn.freetls.fastly.net/release_image/38980/446/38980-446-312c1b892d9247748190029f9852ad63-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "ai": false,
-   "added": "2026-12-12T08:05:00+09:00"
-  },
-  {
    "id": "s-chiikawa-sogo-omiya",
    "kind": "event",
    "title": "そごう大宮にちいかわのお店（〜1/12）",
@@ -411,7 +413,7 @@
    "date": "2026-12-18",
    "src": "そごう大宮店",
    "url": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
-   "img": "",
+   "img": "https://static.wixstatic.com/media/4fd7f2_37b6fe52aa4d47eda5ac8a2e09cd185f~mv2.jpg/v1/fill/w_1040,h_1040,al_c,q_85/1218_%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F.jpg",
    "ai": false,
    "added": "2026-12-22T07:55:00+09:00"
   },
@@ -524,18 +526,6 @@
    "added": "2026-12-27T08:01:00+09:00"
   },
   {
-   "id": "s-fukui-bussanten-0106",
-   "kind": "event",
-   "title": "区役所でふくい物産展（1/6〜8）",
-   "desc": "焼き鯖寿司や羽二重餅など。1/6は浦和、1/7・8は大宮。",
-   "date": "2027-01-06",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135691.html",
-   "img": "",
-   "ai": false,
-   "added": "2026-12-27T08:01:00+09:00"
-  },
-  {
    "id": "s-mybasket-kitafukuro2",
    "kind": "open",
    "title": "北袋町にまいばすけっと（1/15オープン）",
@@ -558,6 +548,42 @@
    "img": "https://miyahara-kitaku.com/wp-content/uploads/2026/12/77e79a343f2fb8a936c48b542829551e-768x616.png",
    "ai": false,
    "added": "2026-12-28T08:30:00+09:00"
+  },
+  {
+   "id": "s-sogo-omiya-shinshun-2027",
+   "kind": "event",
+   "title": "そごう大宮 和太鼓と羊の撮影会（1/2・1/3）",
+   "desc": "2日は和太鼓の演奏と体験、3日は羊といっしょに写真がとれるよ（先着）。",
+   "date": "2027-01-02",
+   "src": "PR TIMES（そごう大宮店）",
+   "url": "https://prtimes.jp/main/html/rd/p/000002583.000031382.html",
+   "img": "https://prcdn.freetls.fastly.net/release_image/31382/2583/31382-2583-0fe4b3aae3604ffb775507b97952ca04-3830x2553.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "s-burger-terrace-fukubukuro-2027",
+   "kind": "coupon",
+   "title": "バーガーテラス大宮の福袋1,000円（1/1〜3）",
+   "desc": "あんぱん3個とソフトなどの引換券入り。各日先着100セットだよ。",
+   "date": "2027-01-01",
+   "src": "PR TIMES（デコボコベース）",
+   "url": "https://prtimes.jp/main/html/rd/p/000000128.000049508.html",
+   "img": "https://prcdn.freetls.fastly.net/release_image/49508/128/49508-128-bc466d84d49512869c90e3895855afc1-2720x1530.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "s-royalpines-newyear-buffet-2027",
+   "kind": "event",
+   "title": "ロイヤルパインズ浦和 お正月ビュッフェ（1/1）",
+   "desc": "獅子舞やこども餅つき、マジックつき。0〜2歳は無料、小学生3,500円。",
+   "date": "2027-01-01",
+   "src": "レッツエンジョイ東京",
+   "url": "https://www.royalpines.co.jp/event_plan/28490",
+   "img": "https://www.royalpines.co.jp/wp/wp-content/uploads/2026/09/268ee3ed53ffc6762474da73789eb555.jpg",
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
   }
  ],
  "news": [
@@ -626,19 +652,6 @@
    "added": "2026-12-22T07:55:00+09:00"
   },
   {
-   "id": "n-flu-advisory-saitama-city",
-   "kind": "safety",
-   "title": "インフルエンザ注意報レベル続く（12/23）",
-   "desc": "市内の患者が増え入院も多め。手洗いと早めの休養を心がけてね。",
-   "date": "2026-12-23",
-   "src": "さいたま市公式",
-   "url": "https://www.city.saitama.lg.jp/002/001/008/001/007/002/p133713.html",
-   "img": "",
-   "ai": false,
-   "important": true,
-   "added": "2026-12-23T08:40:00+09:00"
-  },
-  {
    "id": "n-hitorioya-pc-koshu-2027",
    "kind": "mama",
    "title": "ひとり親のパソコン講座 無料（〆12/28・1/3）",
@@ -663,19 +676,6 @@
    "ai": false,
    "important": false,
    "added": "2026-12-26T08:06:54+09:00"
-  },
-  {
-   "id": "n-minna-app-register-resume",
-   "kind": "safety",
-   "title": "みんなのアプリ 新規登録が再開したよ",
-   "desc": "Google・Appleでの登録はまだお休み。個人情報はもれていないって。",
-   "date": "2026-12-25",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/001/154/009/002/p136005.html",
-   "img": "",
-   "ai": false,
-   "important": true,
-   "added": "2026-12-27T08:01:00+09:00"
   },
   {
    "id": "n-hoiku-r9-niji-0218",
@@ -715,6 +715,58 @@
    "ai": false,
    "important": false,
    "added": "2026-12-28T08:30:00+09:00"
+  },
+  {
+   "id": "n-urawareds-osusume-ichisatsu",
+   "kind": "kids",
+   "title": "レッズ選手のおすすめ本の冊子を配布中",
+   "desc": "浦和レッズの選手やコーチがすすめる本の冊子を、市の図書館25館でもらえるよ。",
+   "date": "2026-12-01",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135035.html",
+   "img": "",
+   "important": false,
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "n-omiya-shodobutsuen-toriinflu",
+   "kind": "safety",
+   "title": "大宮公園小動物園 鳥のケージ通りぬけ休止",
+   "desc": "県内の鳥インフルエンザのため、当面フライングケージに入れないよ。",
+   "date": "2026-12-05",
+   "src": "さいたまの公園（埼玉県公園緑地協会）",
+   "url": "https://www.parks.or.jp/omiyazoo/guide/009/009463.html",
+   "img": "",
+   "important": false,
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "n-hitorioya-shugaku-shitakukin",
+   "kind": "kosodate",
+   "title": "ひとり親の中学入学支度金（〆2/26）",
+   "desc": "4月に中学へ入る子に1万円。区役所の支援課へ。おくれると受けつけないよ。",
+   "date": "2027-02-26",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/002/003/005/p001918.html",
+   "img": "",
+   "important": false,
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "n-bousai-mail-rouei-saishuhou",
+   "kind": "safety",
+   "title": "防災メールの情報もれ 最終の報告（12/9）",
+   "desc": "委託先に不正アクセス。会社の外へもれた様子はないと市が報告したよ。",
+   "date": "2026-12-09",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135573.html",
+   "img": "",
+   "important": true,
+   "ai": false,
+   "added": "2026-12-29T08:30:00+09:00"
   }
  ]
 }
