@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T18:56:00+09:00",
+ "updatedAt": "2026-12-31T08:30:00+09:00",
  "events": [
   {
    "id": "e-omiya-lib-oshogatsu-2027",
@@ -13,19 +13,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-omiya-lib-oshogatsu-2027.jpg",
    "ai": true,
    "added": "2026-12-19T18:55:00+09:00"
-  },
-  {
-   "id": "e-aeon-ooi-waon10-1231",
-   "kind": "point",
-   "title": "イオン大井 WAON POINT基本の10倍（12/31）",
-   "desc": "大みそかは埼玉などのイオン限定でポイント10倍だよ。",
-   "date": "2026-12-31",
-   "area": "ふじみ野市",
-   "src": "イオン大井店",
-   "url": "https://www.aeon.com/store/%E3%82%A4%E3%82%AA%E3%83%B3/%E3%82%A4%E3%82%AA%E3%83%B3%E5%A4%A7%E4%BA%95%E5%BA%97/archive/2939401/",
-   "img": "https://assets-aeoncom-store-public.e-aeon.com/img/article-THUMBNAIL_PC-1127840.png",
-   "ai": false,
-   "added": "2026-12-26T08:06:54+09:00"
   },
   {
    "id": "e-aeon-kawaguchi-bluey-0101",
@@ -54,19 +41,6 @@
    "added": "2026-12-27T08:01:00+09:00"
   },
   {
-   "id": "e-stellartown-shinshun-sale-2027",
-   "kind": "mall",
-   "title": "ステラタウンの新春セール（1/1〜11）",
-   "desc": "ステラモールのお店で新春セール。1/2・3はお買物券の抽選会もあるよ。",
-   "date": "2027-01-01",
-   "area": "さいたま市北区",
-   "src": "ステラタウン",
-   "url": "https://www.stellartown.com/stellar/event/3708907.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-stellartown-shinshun-sale-2027.jpg",
-   "ai": true,
-   "added": "2026-12-30T07:59:00+09:00"
-  },
-  {
    "id": "e-lalag-kawaguchi-sarumawashi-0101",
    "kind": "mall",
    "title": "ララガーデン川口で新春の猿回し（1/1・2）無料",
@@ -78,6 +52,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-lalag-kawaguchi-sarumawashi-0101.jpg",
    "ai": true,
    "added": "2026-12-30T18:56:00+09:00"
+  },
+  {
+   "id": "e-craftcafe-urawa-taiyaki",
+   "kind": "kids",
+   "title": "浦和でたい焼き作り体験（1/1〜3）",
+   "desc": "家族で交代しながら12匹焼いて持ち帰れるよ。予約制。",
+   "date": "2027-01-01",
+   "area": "さいたま市浦和区",
+   "src": "ウォーカープラス",
+   "url": "https://www.walkerplus.com/event/ar0311e628134/",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/34/l2/628134.jpg",
+   "ai": false,
+   "added": "2026-12-31T08:00:00+09:00"
   },
   {
    "id": "e-rekimin-oshogatsu-2027",
@@ -244,8 +231,8 @@
    "area": "さいたま市",
    "src": "さいたま市",
    "url": "https://www.city.saitama.lg.jp/003/001/013/p116546.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-minnanohiroba-niji-moushikomi.jpg",
+   "ai": true,
    "added": "2026-12-29T08:30:00+09:00"
   },
   {
@@ -275,6 +262,19 @@
    "added": "2026-12-29T08:30:00+09:00"
   },
   {
+   "id": "e-kawaguchi-kagakukan-nou-fushigi",
+   "kind": "facility",
+   "title": "川口市立科学館「脳のフシギ」科学展（1/5〜）",
+   "desc": "錯覚や思いこみを体験して遊べる特別展。〜2/7まで。",
+   "date": "2027-01-05",
+   "area": "川口市",
+   "src": "ウォーカープラス",
+   "url": "https://www.walkerplus.com/event/ar0311e625600/",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/00/l2/625600.jpg",
+   "ai": false,
+   "added": "2026-12-31T08:00:00+09:00"
+  },
+  {
    "id": "e-kagakukan-doboku-nu-0106",
    "kind": "facility",
    "title": "宇宙科学館にヌゥが来る（1/6）入館無料",
@@ -286,6 +286,19 @@
    "img": "",
    "ai": false,
    "added": "2026-12-27T08:01:00+09:00"
+  },
+  {
+   "id": "e-lalaport-fujimi-gundam-0107",
+   "kind": "mall",
+   "title": "ららぽーと富士見でガンダムベースPOP-UP（1/7〜）",
+   "desc": "ガンプラのイベントが埼玉に初登場。入場無料で2/15まで。",
+   "date": "2027-01-07",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3700133.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3700133/image1.jpg",
+   "ai": false,
+   "added": "2026-12-31T08:30:00+09:00"
   },
   {
    "id": "e-shiritsu-hakubutsukan-mukashi",
@@ -338,6 +351,19 @@
    "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1800427/normal.png?1797482476",
    "ai": false,
    "added": "2026-12-28T08:30:00+09:00"
+  },
+  {
+   "id": "e-benibana-kakizome-0110",
+   "kind": "mall",
+   "title": "ベニバナウォーク桶川で親子の書き初め（1/10）無料",
+   "desc": "今年の目標を1文字で書こう。小さい子は絵でもOK、先着120名。",
+   "date": "2027-01-10",
+   "area": "桶川市",
+   "src": "ベニバナウォーク桶川",
+   "url": "https://walk-uny.com/benibana-walk/event/entry-46928.html",
+   "img": "https://walk-uny.com/media/010/202612/0110%E6%9B%B8%E3%81%8D%E5%88%9D%E3%82%81.png?v=20261223220757",
+   "ai": false,
+   "added": "2026-12-31T08:30:00+09:00"
   },
   {
    "id": "e-laketown-precure-0111",
@@ -588,32 +614,6 @@
  ],
  "news": [
   {
-   "id": "n-omiya-shodobutsuen-toriinflu",
-   "kind": "safety",
-   "title": "大宮公園小動物園 鳥のケージ通りぬけ休止",
-   "desc": "県内の鳥インフルエンザのため、当面フライングケージに入れないよ。",
-   "date": "2026-12-05",
-   "src": "さいたまの公園（埼玉県公園緑地協会）",
-   "url": "https://www.parks.or.jp/omiyazoo/guide/009/009463.html",
-   "img": "",
-   "important": false,
-   "ai": false,
-   "added": "2026-12-29T08:30:00+09:00"
-  },
-  {
-   "id": "n-hitorioya-pc-koshu-2027",
-   "kind": "mama",
-   "title": "ひとり親のパソコン講座 無料（〆12/28・1/3）",
-   "desc": "南浦和でWordやExcelを学べるよ。Word基礎の2次は12/28、応用は1/3必着。",
-   "date": "2026-12-18",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/007/002/006/p019299.html",
-   "img": "",
-   "ai": false,
-   "important": false,
-   "added": "2026-12-24T08:05:57+09:00"
-  },
-  {
    "id": "n-omiya-3sai-kussetsu",
    "kind": "kosodate",
    "title": "大宮区で3歳児の目の検査（1/14）",
@@ -767,6 +767,32 @@
    "important": false,
    "ai": false,
    "added": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "id": "n-minna-app-touroku-saikai",
+   "kind": "safety",
+   "title": "みんなのアプリ 新規登録が再開したよ",
+   "desc": "メンテナンス後に再開。Google・Appleでの登録はまだお休み。",
+   "date": "2026-12-25",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/001/154/009/002/p136005.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-31T08:00:00+09:00"
+  },
+  {
+   "id": "n-normalization-cup-blind-soccer",
+   "kind": "kids",
+   "title": "小学生のブラインドサッカー体験（2/20）無料",
+   "desc": "障害の有無を問わず小学生ならOK。申込は1/6〜2/12。",
+   "date": "2027-02-20",
+   "src": "さいたま市",
+   "url": "https://www.city.saitama.lg.jp/002/003/004/001/009/002/p135319.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-31T08:00:00+09:00"
   }
  ]
 }
