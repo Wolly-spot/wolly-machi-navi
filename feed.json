@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T07:59:00+09:00",
+ "updatedAt": "2026-12-30T18:56:00+09:00",
  "events": [
   {
    "id": "e-omiya-lib-oshogatsu-2027",
@@ -67,6 +67,19 @@
    "added": "2026-12-30T07:59:00+09:00"
   },
   {
+   "id": "e-lalag-kawaguchi-sarumawashi-0101",
+   "kind": "mall",
+   "title": "ララガーデン川口で新春の猿回し（1/1・2）無料",
+   "desc": "屋外のどんぐり広場で1日4回。見た人には手形のプレゼントもあるよ。",
+   "date": "2027-01-01",
+   "area": "川口市",
+   "src": "ララガーデン川口",
+   "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3717732.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-lalag-kawaguchi-sarumawashi-0101.jpg",
+   "ai": true,
+   "added": "2026-12-30T18:56:00+09:00"
+  },
+  {
    "id": "e-rekimin-oshogatsu-2027",
    "kind": "facility",
    "title": "れきみんの「博物館でお正月」（1/2・3）",
@@ -130,19 +143,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-yono-anpanman-0102.jpg",
    "ai": true,
    "added": "2026-12-29T08:30:00+09:00"
-  },
-  {
-   "id": "e-ario-washinomiya-anpanman-0102",
-   "kind": "mall",
-   "title": "アリオ鷲宮でアンパンマンショー（1/2）無料",
-   "desc": "1階の太陽の広場で11時30分と15時の2回。見るのは無料だよ。",
-   "date": "2027-01-02",
-   "area": "久喜市",
-   "src": "アリオ鷲宮",
-   "url": "https://washinomiya.ario.jp/event/1900012317",
-   "img": "https://washinomiya.ario.jp/app/19/img/event/1900012317/img_3ska76eh0gyso.jpg",
-   "ai": false,
-   "added": "2026-12-30T07:59:00+09:00"
   },
   {
    "id": "e-musashinomura-pony-yabusame",
@@ -223,17 +223,17 @@
    "added": "2026-12-29T19:30:00+09:00"
   },
   {
-   "id": "e-kawaguchimaekawa-kagamimochi-0104",
+   "id": "e-elumi-konosu-zatsugi-0103",
    "kind": "mall",
-   "title": "川口前川 1/4 鏡餅スクイーズ作り",
-   "desc": "本物みたいな鏡餅のスクイーズを作ろう。アプリと1,000円以上のレシートで参加。",
-   "date": "2027-01-04",
-   "area": "川口市",
-   "src": "イオンモール川口前川",
-   "url": "https://kawaguchimaekawa.aeonmall.jp/event/dabbc8e4-f286-4fa4-bd23-dcd930f0de55",
-   "img": "https://image-cdn.aeonmall.jp/uploads/4e598a0b-ec62-42ff-9a2b-3b25215f8a5d.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
+   "title": "エルミこうのすで中国雑技団のショー（1/3）",
+   "desc": "椅子の上で逆立ちやフラフープの大技。13時と15時の2回だよ。",
+   "date": "2027-01-03",
+   "area": "鴻巣市",
+   "src": "エルミこうのすショッピングモール",
+   "url": "https://elumikonosu.com/event/detail/107",
+   "img": "https://www.elumikonosu.com/theme/elumi/assets/img/ogp.png",
    "ai": false,
-   "added": "2026-12-29T08:30:00+09:00"
+   "added": "2026-12-30T18:56:00+09:00"
   },
   {
    "id": "e-minnanohiroba-niji-moushikomi",
@@ -588,19 +588,6 @@
  ],
  "news": [
   {
-   "id": "n-urawareds-osusume-ichisatsu",
-   "kind": "kids",
-   "title": "レッズ選手のおすすめ本の冊子を配布中",
-   "desc": "浦和レッズの選手やコーチがすすめる本の冊子を、市の図書館25館でもらえるよ。",
-   "date": "2026-12-01",
-   "src": "さいたま市",
-   "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135035.html",
-   "img": "",
-   "important": false,
-   "ai": false,
-   "added": "2026-12-29T08:30:00+09:00"
-  },
-  {
    "id": "n-omiya-shodobutsuen-toriinflu",
    "kind": "safety",
    "title": "大宮公園小動物園 鳥のケージ通りぬけ休止",
@@ -690,6 +677,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-19T18:55:00+09:00"
+  },
+  {
+   "id": "n-haihai-race-urawa-0116",
+   "kind": "kids",
+   "title": "浦和でハイハイレース（1/16）無料",
+   "desc": "1歳2か月ごろまでの赤ちゃん向け。予約が必要で〆1/15だよ。",
+   "date": "2027-01-16",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/613123",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1783521/normal.png?1794180063",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-30T18:56:00+09:00"
   },
   {
    "id": "n-midori-kodomo-kaiga",
