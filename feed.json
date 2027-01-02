@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T08:30:00+09:00",
+ "updatedAt": "2027-01-02T19:10:00+09:00",
  "events": [
   {
    "id": "e-craftcafe-urawa-taiyaki",
@@ -28,19 +28,6 @@
    "added": "2026-12-21T08:20:00+09:00"
   },
   {
-   "id": "e-kasukabe-pandorobou-0102",
-   "kind": "mall",
-   "title": "イオンモール春日部にパンどろぼう（1/2）無料",
-   "desc": "写真撮影会だよ。アプリを見せて整理券をもらってね。",
-   "date": "2027-01-02",
-   "area": "春日部市",
-   "src": "イオンモール春日部",
-   "url": "https://kasukabe.aeonmall.jp/event/fafdfb37-7a5f-4dd1-b8c7-3190275e3250",
-   "img": "https://image-cdn.aeonmall.jp/uploads/952f2e52-e2dc-4e38-b8c6-d51fe61abd3c.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
-   "ai": false,
-   "added": "2026-12-21T08:20:00+09:00"
-  },
-  {
    "id": "e-tobuzoo-shishimai-0102",
    "kind": "kids",
    "title": "東武動物公園で獅子舞とヒツジのお出迎え（1/2・3）",
@@ -63,19 +50,6 @@
    "src": "イオンモール浦和美園",
    "url": "https://www.aeon.jp/sc/urawamisono/event/event_e98355_as.html",
    "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-urawamisono-ennichi-0102.jpg",
-   "ai": true,
-   "added": "2026-12-29T08:30:00+09:00"
-  },
-  {
-   "id": "e-yono-anpanman-0102",
-   "kind": "mall",
-   "title": "イオンモール与野 1/2 アンパンマンショー無料",
-   "desc": "1階ローズコートで11時と14時。整理券は当日9時半から配るよ。",
-   "date": "2027-01-02",
-   "area": "さいたま市中央区",
-   "src": "イオンモール与野",
-   "url": "https://www.aeon.jp/sc/yono/event/event_e98034_as.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-yono-anpanman-0102.jpg",
    "ai": true,
    "added": "2026-12-29T08:30:00+09:00"
   },
@@ -184,6 +158,19 @@
    "added": "2027-01-01T08:20:00+09:00"
   },
   {
+   "id": "e-shinkoshigaya-varie-point5-0102",
+   "kind": "point",
+   "title": "新越谷ヴァリエでTOBU POINT5倍（〜1/5）",
+   "desc": "新春のポイントアップだよ。初売りや福袋のおかいものでためてね。",
+   "date": "2027-01-05",
+   "area": "越谷市",
+   "src": "新越谷ヴァリエ",
+   "url": "https://www.tobu-varie.com/shinkoshi/news/point5_2701/",
+   "img": "",
+   "ai": false,
+   "added": "2027-01-02T19:10:00+09:00"
+  },
+  {
    "id": "e-lalaport-fujimi-pointup-0108",
    "kind": "point",
    "title": "ららぽーと富士見 ポイントアップ（1/8〜11）",
@@ -273,6 +260,45 @@
    "img": "",
    "ai": false,
    "added": "2027-01-02T08:30:00+09:00"
+  },
+  {
+   "id": "e-lalag-kasukabe-toys-0109",
+   "kind": "mall",
+   "title": "ララガーデン春日部でおもちゃ大集合（1/9〜11）",
+   "desc": "3連休に期間限定のおもちゃ売り場が出るよ。お年玉のおかいものにも。",
+   "date": "2027-01-09",
+   "area": "春日部市",
+   "src": "ララガーデン春日部",
+   "url": "https://mitsui-shopping-park.com/lalag-kasukabe/event/3718754.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi/img/feed/e-lalag-kasukabe-toys-0109.jpg",
+   "ai": true,
+   "added": "2027-01-02T19:10:00+09:00"
+  },
+  {
+   "id": "e-lalag-kawaguchi-kidsflea-0109",
+   "kind": "mall",
+   "title": "ララガーデン川口でキッズフリマ（1/9・10）",
+   "desc": "売るのも買うのも子どもだけのフリマだよ。おかいもの体験にぴったり。",
+   "date": "2027-01-09",
+   "area": "川口市",
+   "src": "ララガーデン川口",
+   "url": "https://mitsui-shopping-park.com/lalag-kawaguchi/event/3706235.html",
+   "img": "",
+   "ai": false,
+   "added": "2027-01-02T19:10:00+09:00"
+  },
+  {
+   "id": "e-benibana-asobi-kousaku-0109",
+   "kind": "mall",
+   "title": "ベニバナウォーク桶川で日本のあそび工作（1/9）",
+   "desc": "お正月らしい日本のあそびを、えらんで作れる工作イベントだよ。",
+   "date": "2027-01-09",
+   "area": "桶川市",
+   "src": "ベニバナウォーク桶川",
+   "url": "https://walk-uny.com/benibana-walk/event/entry-46387.html",
+   "img": "https://walk-uny.com/media/010/202307/ogp-benibana_230711_193217.png",
+   "ai": false,
+   "added": "2027-01-02T19:10:00+09:00"
   },
   {
    "id": "e-anpanman-housingplaza-urawa-0110",
